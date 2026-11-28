@@ -3,3 +3,7 @@ models/
 frames/
 out/
 audio/
+qa/stills/
+qa/sheet_frames/
+qa/render.log
+qa/x264_2pass*
