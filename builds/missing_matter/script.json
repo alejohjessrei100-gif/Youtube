@@ -1,0 +1,2309 @@
+{
+  "slug": "missing_matter",
+  "title": {
+    "text": "Half of all normal matter went missing.",
+    "key_word": "Half",
+    "lines": [
+      "HALF of all normal",
+      "matter went missing"
+    ]
+  },
+  "shape": "puzzle",
+  "hook_and_retention": [
+    "0.0 s: bold claim on screen from frame 1 (title = line 1, not captioned while shown)",
+    "~2.4 s: stakes made personal ('the stuff you're made of')",
+    "~5.8 s: impossible fact (Big Bang math vs. half not there)",
+    "~9.8 s: hinge question 'So where did it go?' (open loop)",
+    "running counter top left climbs 10% -> 18% -> 60% -> 100%: a progress bar the viewer waits to see filled",
+    "three failed ideas with rising numbers, then 'hot gas' guess, then two tests (2018 X-ray, 2020 radio)",
+    "payoff at ~59 s: counter hits 100%, white flash, sunburst",
+    "last line flips the title ('It never went missing') and returns to the first picture to loop"
+  ],
+  "words_total": 190,
+  "est_seconds_speech": 64.4,
+  "est_seconds_file": 65.4,
+  "wpm_plan": 177,
+  "lines": [
+    {
+      "id": 1,
+      "show": "Half of all | normal matter | went missing.",
+      "say": "Half of all | normal matter | went missing."
+    },
+    {
+      "id": 2,
+      "show": "This is the stuff | you're made of, | not dark matter.",
+      "say": "This is the stuff | you're made of, | not dark matter."
+    },
+    {
+      "id": 3,
+      "show": "Big Bang math says | how much should exist, | but half | wasn't there.",
+      "say": "Big Bang math says | how much should exist, | but half | wasn't there."
+    },
+    {
+      "id": 4,
+      "show": "So where | did it go?",
+      "say": "So where | did it go?"
+    },
+    {
+      "id": 5,
+      "show": "First, astronomers counted | every star | and the gas | between them.",
+      "say": "First, astronomers counted | every star | and the gas | between them."
+    },
+    {
+      "id": 6,
+      "show": "That's only about | a tenth | of what should exist.",
+      "say": "That's only about | a tenth | of what should exist."
+    },
+    {
+      "id": 7,
+      "show": "Add the gas | around galaxies | and inside giant clusters, | and it's still | under a fifth.",
+      "say": "Add the gas | around galaxies | and inside giant clusters, | and it's still | under a fifth."
+    },
+    {
+      "id": 8,
+      "show": "Every other trick | in the book | got it to | about 6 in 10.",
+      "say": "Every other trick | in the book | got it to | about six in ten."
+    },
+    {
+      "id": 9,
+      "show": "The rest | had to be hiding | where we couldn't see.",
+      "say": "The rest | had to be hiding | where we couldn't see."
+    },
+    {
+      "id": 10,
+      "show": "The best guess | was hot gas, | spread thin | between the galaxies.",
+      "say": "The best guess | was hot gas, | spread thin | between the galaxies."
+    },
+    {
+      "id": 11,
+      "show": "So one team | pointed an X-ray telescope | at a distant quasar.",
+      "say": "So one team | pointed an X-ray telescope | at a distant quasar."
+    },
+    {
+      "id": 12,
+      "show": "They stared at it | for 18 days, | the longest X-ray | look ever | at such a source.",
+      "say": "They stared at it | for eighteen days, | the longest X-ray | look ever | at such a source."
+    },
+    {
+      "id": 13,
+      "show": "And oxygen | in the hot gas | left a fingerprint | in its light.",
+      "say": "And oxygen | in the hot gas | left a fingerprint | in its light."
+    },
+    {
+      "id": 14,
+      "show": "Twice, at 2 | places along the way.",
+      "say": "Twice, at two | places along the way."
+    },
+    {
+      "id": 15,
+      "show": "Then in 2020, | a radio telescope | weighed it | a different way.",
+      "say": "Then in twenty-twenty, | a radio telescope | weighed it | a different way."
+    },
+    {
+      "id": 16,
+      "show": "Flashes called | fast radio bursts | became cosmic | weigh stations.",
+      "say": "Flashes called | fast radio bursts | became cosmic | weigh stations."
+    },
+    {
+      "id": 17,
+      "show": "Just 6 bursts | were enough | to find all | of the missing matter.",
+      "say": "Just six bursts | were enough | to find all | of the missing matter."
+    },
+    {
+      "id": 18,
+      "show": "It never | went missing. | It was hiding | between the galaxies.",
+      "say": "It never | went missing. | It was hiding | between the galaxies."
+    }
+  ],
+  "words": [
+    {
+      "i": 0,
+      "show": "Half",
+      "say": "Half",
+      "cue": "half"
+    },
+    {
+      "i": 1,
+      "show": "of",
+      "say": "of",
+      "cue": "of"
+    },
+    {
+      "i": 2,
+      "show": "all",
+      "say": "all",
+      "cue": "all"
+    },
+    {
+      "i": 3,
+      "show": "normal",
+      "say": "normal",
+      "cue": "normal"
+    },
+    {
+      "i": 4,
+      "show": "matter",
+      "say": "matter",
+      "cue": "matter"
+    },
+    {
+      "i": 5,
+      "show": "went",
+      "say": "went",
+      "cue": "went"
+    },
+    {
+      "i": 6,
+      "show": "missing.",
+      "say": "missing.",
+      "cue": "missing"
+    },
+    {
+      "i": 7,
+      "show": "This",
+      "say": "This",
+      "cue": "this"
+    },
+    {
+      "i": 8,
+      "show": "is",
+      "say": "is",
+      "cue": "is"
+    },
+    {
+      "i": 9,
+      "show": "the",
+      "say": "the",
+      "cue": "the"
+    },
+    {
+      "i": 10,
+      "show": "stuff",
+      "say": "stuff",
+      "cue": "stuff"
+    },
+    {
+      "i": 11,
+      "show": "you're",
+      "say": "you're",
+      "cue": "you're"
+    },
+    {
+      "i": 12,
+      "show": "made",
+      "say": "made",
+      "cue": "made"
+    },
+    {
+      "i": 13,
+      "show": "of,",
+      "say": "of,",
+      "cue": "of#2"
+    },
+    {
+      "i": 14,
+      "show": "not",
+      "say": "not",
+      "cue": "not"
+    },
+    {
+      "i": 15,
+      "show": "dark",
+      "say": "dark",
+      "cue": "dark"
+    },
+    {
+      "i": 16,
+      "show": "matter.",
+      "say": "matter.",
+      "cue": "matter#2"
+    },
+    {
+      "i": 17,
+      "show": "Big",
+      "say": "Big",
+      "cue": "big"
+    },
+    {
+      "i": 18,
+      "show": "Bang",
+      "say": "Bang",
+      "cue": "bang"
+    },
+    {
+      "i": 19,
+      "show": "math",
+      "say": "math",
+      "cue": "math"
+    },
+    {
+      "i": 20,
+      "show": "says",
+      "say": "says",
+      "cue": "says"
+    },
+    {
+      "i": 21,
+      "show": "how",
+      "say": "how",
+      "cue": "how"
+    },
+    {
+      "i": 22,
+      "show": "much",
+      "say": "much",
+      "cue": "much"
+    },
+    {
+      "i": 23,
+      "show": "should",
+      "say": "should",
+      "cue": "should"
+    },
+    {
+      "i": 24,
+      "show": "exist,",
+      "say": "exist,",
+      "cue": "exist"
+    },
+    {
+      "i": 25,
+      "show": "but",
+      "say": "but",
+      "cue": "but"
+    },
+    {
+      "i": 26,
+      "show": "half",
+      "say": "half",
+      "cue": "half#2"
+    },
+    {
+      "i": 27,
+      "show": "wasn't",
+      "say": "wasn't",
+      "cue": "wasn't"
+    },
+    {
+      "i": 28,
+      "show": "there.",
+      "say": "there.",
+      "cue": "there"
+    },
+    {
+      "i": 29,
+      "show": "So",
+      "say": "So",
+      "cue": "so"
+    },
+    {
+      "i": 30,
+      "show": "where",
+      "say": "where",
+      "cue": "where"
+    },
+    {
+      "i": 31,
+      "show": "did",
+      "say": "did",
+      "cue": "did"
+    },
+    {
+      "i": 32,
+      "show": "it",
+      "say": "it",
+      "cue": "it"
+    },
+    {
+      "i": 33,
+      "show": "go?",
+      "say": "go?",
+      "cue": "go"
+    },
+    {
+      "i": 34,
+      "show": "First,",
+      "say": "First,",
+      "cue": "first"
+    },
+    {
+      "i": 35,
+      "show": "astronomers",
+      "say": "astronomers",
+      "cue": "astronomers"
+    },
+    {
+      "i": 36,
+      "show": "counted",
+      "say": "counted",
+      "cue": "counted"
+    },
+    {
+      "i": 37,
+      "show": "every",
+      "say": "every",
+      "cue": "every"
+    },
+    {
+      "i": 38,
+      "show": "star",
+      "say": "star",
+      "cue": "star"
+    },
+    {
+      "i": 39,
+      "show": "and",
+      "say": "and",
+      "cue": "and"
+    },
+    {
+      "i": 40,
+      "show": "the",
+      "say": "the",
+      "cue": "the#2"
+    },
+    {
+      "i": 41,
+      "show": "gas",
+      "say": "gas",
+      "cue": "gas"
+    },
+    {
+      "i": 42,
+      "show": "between",
+      "say": "between",
+      "cue": "between"
+    },
+    {
+      "i": 43,
+      "show": "them.",
+      "say": "them.",
+      "cue": "them"
+    },
+    {
+      "i": 44,
+      "show": "That's",
+      "say": "That's",
+      "cue": "that's"
+    },
+    {
+      "i": 45,
+      "show": "only",
+      "say": "only",
+      "cue": "only"
+    },
+    {
+      "i": 46,
+      "show": "about",
+      "say": "about",
+      "cue": "about"
+    },
+    {
+      "i": 47,
+      "show": "a",
+      "say": "a",
+      "cue": "a"
+    },
+    {
+      "i": 48,
+      "show": "tenth",
+      "say": "tenth",
+      "cue": "tenth"
+    },
+    {
+      "i": 49,
+      "show": "of",
+      "say": "of",
+      "cue": "of#3"
+    },
+    {
+      "i": 50,
+      "show": "what",
+      "say": "what",
+      "cue": "what"
+    },
+    {
+      "i": 51,
+      "show": "should",
+      "say": "should",
+      "cue": "should#2"
+    },
+    {
+      "i": 52,
+      "show": "exist.",
+      "say": "exist.",
+      "cue": "exist#2"
+    },
+    {
+      "i": 53,
+      "show": "Add",
+      "say": "Add",
+      "cue": "add"
+    },
+    {
+      "i": 54,
+      "show": "the",
+      "say": "the",
+      "cue": "the#3"
+    },
+    {
+      "i": 55,
+      "show": "gas",
+      "say": "gas",
+      "cue": "gas#2"
+    },
+    {
+      "i": 56,
+      "show": "around",
+      "say": "around",
+      "cue": "around"
+    },
+    {
+      "i": 57,
+      "show": "galaxies",
+      "say": "galaxies",
+      "cue": "galaxies"
+    },
+    {
+      "i": 58,
+      "show": "and",
+      "say": "and",
+      "cue": "and#2"
+    },
+    {
+      "i": 59,
+      "show": "inside",
+      "say": "inside",
+      "cue": "inside"
+    },
+    {
+      "i": 60,
+      "show": "giant",
+      "say": "giant",
+      "cue": "giant"
+    },
+    {
+      "i": 61,
+      "show": "clusters,",
+      "say": "clusters,",
+      "cue": "clusters"
+    },
+    {
+      "i": 62,
+      "show": "and",
+      "say": "and",
+      "cue": "and#3"
+    },
+    {
+      "i": 63,
+      "show": "it's",
+      "say": "it's",
+      "cue": "it's"
+    },
+    {
+      "i": 64,
+      "show": "still",
+      "say": "still",
+      "cue": "still"
+    },
+    {
+      "i": 65,
+      "show": "under",
+      "say": "under",
+      "cue": "under"
+    },
+    {
+      "i": 66,
+      "show": "a",
+      "say": "a",
+      "cue": "a#2"
+    },
+    {
+      "i": 67,
+      "show": "fifth.",
+      "say": "fifth.",
+      "cue": "fifth"
+    },
+    {
+      "i": 68,
+      "show": "Every",
+      "say": "Every",
+      "cue": "every#2"
+    },
+    {
+      "i": 69,
+      "show": "other",
+      "say": "other",
+      "cue": "other"
+    },
+    {
+      "i": 70,
+      "show": "trick",
+      "say": "trick",
+      "cue": "trick"
+    },
+    {
+      "i": 71,
+      "show": "in",
+      "say": "in",
+      "cue": "in"
+    },
+    {
+      "i": 72,
+      "show": "the",
+      "say": "the",
+      "cue": "the#4"
+    },
+    {
+      "i": 73,
+      "show": "book",
+      "say": "book",
+      "cue": "book"
+    },
+    {
+      "i": 74,
+      "show": "got",
+      "say": "got",
+      "cue": "got"
+    },
+    {
+      "i": 75,
+      "show": "it",
+      "say": "it",
+      "cue": "it#2"
+    },
+    {
+      "i": 76,
+      "show": "to",
+      "say": "to",
+      "cue": "to"
+    },
+    {
+      "i": 77,
+      "show": "about",
+      "say": "about",
+      "cue": "about#2"
+    },
+    {
+      "i": 78,
+      "show": "6",
+      "say": "six",
+      "cue": "6"
+    },
+    {
+      "i": 79,
+      "show": "in",
+      "say": "in",
+      "cue": "in#2"
+    },
+    {
+      "i": 80,
+      "show": "10.",
+      "say": "ten.",
+      "cue": "10"
+    },
+    {
+      "i": 81,
+      "show": "The",
+      "say": "The",
+      "cue": "the#5"
+    },
+    {
+      "i": 82,
+      "show": "rest",
+      "say": "rest",
+      "cue": "rest"
+    },
+    {
+      "i": 83,
+      "show": "had",
+      "say": "had",
+      "cue": "had"
+    },
+    {
+      "i": 84,
+      "show": "to",
+      "say": "to",
+      "cue": "to#2"
+    },
+    {
+      "i": 85,
+      "show": "be",
+      "say": "be",
+      "cue": "be"
+    },
+    {
+      "i": 86,
+      "show": "hiding",
+      "say": "hiding",
+      "cue": "hiding"
+    },
+    {
+      "i": 87,
+      "show": "where",
+      "say": "where",
+      "cue": "where#2"
+    },
+    {
+      "i": 88,
+      "show": "we",
+      "say": "we",
+      "cue": "we"
+    },
+    {
+      "i": 89,
+      "show": "couldn't",
+      "say": "couldn't",
+      "cue": "couldn't"
+    },
+    {
+      "i": 90,
+      "show": "see.",
+      "say": "see.",
+      "cue": "see"
+    },
+    {
+      "i": 91,
+      "show": "The",
+      "say": "The",
+      "cue": "the#6"
+    },
+    {
+      "i": 92,
+      "show": "best",
+      "say": "best",
+      "cue": "best"
+    },
+    {
+      "i": 93,
+      "show": "guess",
+      "say": "guess",
+      "cue": "guess"
+    },
+    {
+      "i": 94,
+      "show": "was",
+      "say": "was",
+      "cue": "was"
+    },
+    {
+      "i": 95,
+      "show": "hot",
+      "say": "hot",
+      "cue": "hot"
+    },
+    {
+      "i": 96,
+      "show": "gas,",
+      "say": "gas,",
+      "cue": "gas#3"
+    },
+    {
+      "i": 97,
+      "show": "spread",
+      "say": "spread",
+      "cue": "spread"
+    },
+    {
+      "i": 98,
+      "show": "thin",
+      "say": "thin",
+      "cue": "thin"
+    },
+    {
+      "i": 99,
+      "show": "between",
+      "say": "between",
+      "cue": "between#2"
+    },
+    {
+      "i": 100,
+      "show": "the",
+      "say": "the",
+      "cue": "the#7"
+    },
+    {
+      "i": 101,
+      "show": "galaxies.",
+      "say": "galaxies.",
+      "cue": "galaxies#2"
+    },
+    {
+      "i": 102,
+      "show": "So",
+      "say": "So",
+      "cue": "so#2"
+    },
+    {
+      "i": 103,
+      "show": "one",
+      "say": "one",
+      "cue": "one"
+    },
+    {
+      "i": 104,
+      "show": "team",
+      "say": "team",
+      "cue": "team"
+    },
+    {
+      "i": 105,
+      "show": "pointed",
+      "say": "pointed",
+      "cue": "pointed"
+    },
+    {
+      "i": 106,
+      "show": "an",
+      "say": "an",
+      "cue": "an"
+    },
+    {
+      "i": 107,
+      "show": "X-ray",
+      "say": "X-ray",
+      "cue": "x-ray"
+    },
+    {
+      "i": 108,
+      "show": "telescope",
+      "say": "telescope",
+      "cue": "telescope"
+    },
+    {
+      "i": 109,
+      "show": "at",
+      "say": "at",
+      "cue": "at"
+    },
+    {
+      "i": 110,
+      "show": "a",
+      "say": "a",
+      "cue": "a#3"
+    },
+    {
+      "i": 111,
+      "show": "distant",
+      "say": "distant",
+      "cue": "distant"
+    },
+    {
+      "i": 112,
+      "show": "quasar.",
+      "say": "quasar.",
+      "cue": "quasar"
+    },
+    {
+      "i": 113,
+      "show": "They",
+      "say": "They",
+      "cue": "they"
+    },
+    {
+      "i": 114,
+      "show": "stared",
+      "say": "stared",
+      "cue": "stared"
+    },
+    {
+      "i": 115,
+      "show": "at",
+      "say": "at",
+      "cue": "at#2"
+    },
+    {
+      "i": 116,
+      "show": "it",
+      "say": "it",
+      "cue": "it#3"
+    },
+    {
+      "i": 117,
+      "show": "for",
+      "say": "for",
+      "cue": "for"
+    },
+    {
+      "i": 118,
+      "show": "18",
+      "say": "eighteen",
+      "cue": "18"
+    },
+    {
+      "i": 119,
+      "show": "days,",
+      "say": "days,",
+      "cue": "days"
+    },
+    {
+      "i": 120,
+      "show": "the",
+      "say": "the",
+      "cue": "the#8"
+    },
+    {
+      "i": 121,
+      "show": "longest",
+      "say": "longest",
+      "cue": "longest"
+    },
+    {
+      "i": 122,
+      "show": "X-ray",
+      "say": "X-ray",
+      "cue": "x-ray#2"
+    },
+    {
+      "i": 123,
+      "show": "look",
+      "say": "look",
+      "cue": "look"
+    },
+    {
+      "i": 124,
+      "show": "ever",
+      "say": "ever",
+      "cue": "ever"
+    },
+    {
+      "i": 125,
+      "show": "at",
+      "say": "at",
+      "cue": "at#3"
+    },
+    {
+      "i": 126,
+      "show": "such",
+      "say": "such",
+      "cue": "such"
+    },
+    {
+      "i": 127,
+      "show": "a",
+      "say": "a",
+      "cue": "a#4"
+    },
+    {
+      "i": 128,
+      "show": "source.",
+      "say": "source.",
+      "cue": "source"
+    },
+    {
+      "i": 129,
+      "show": "And",
+      "say": "And",
+      "cue": "and#4"
+    },
+    {
+      "i": 130,
+      "show": "oxygen",
+      "say": "oxygen",
+      "cue": "oxygen"
+    },
+    {
+      "i": 131,
+      "show": "in",
+      "say": "in",
+      "cue": "in#3"
+    },
+    {
+      "i": 132,
+      "show": "the",
+      "say": "the",
+      "cue": "the#9"
+    },
+    {
+      "i": 133,
+      "show": "hot",
+      "say": "hot",
+      "cue": "hot#2"
+    },
+    {
+      "i": 134,
+      "show": "gas",
+      "say": "gas",
+      "cue": "gas#4"
+    },
+    {
+      "i": 135,
+      "show": "left",
+      "say": "left",
+      "cue": "left"
+    },
+    {
+      "i": 136,
+      "show": "a",
+      "say": "a",
+      "cue": "a#5"
+    },
+    {
+      "i": 137,
+      "show": "fingerprint",
+      "say": "fingerprint",
+      "cue": "fingerprint"
+    },
+    {
+      "i": 138,
+      "show": "in",
+      "say": "in",
+      "cue": "in#4"
+    },
+    {
+      "i": 139,
+      "show": "its",
+      "say": "its",
+      "cue": "its"
+    },
+    {
+      "i": 140,
+      "show": "light.",
+      "say": "light.",
+      "cue": "light"
+    },
+    {
+      "i": 141,
+      "show": "Twice,",
+      "say": "Twice,",
+      "cue": "twice"
+    },
+    {
+      "i": 142,
+      "show": "at",
+      "say": "at",
+      "cue": "at#4"
+    },
+    {
+      "i": 143,
+      "show": "2",
+      "say": "two",
+      "cue": "2"
+    },
+    {
+      "i": 144,
+      "show": "places",
+      "say": "places",
+      "cue": "places"
+    },
+    {
+      "i": 145,
+      "show": "along",
+      "say": "along",
+      "cue": "along"
+    },
+    {
+      "i": 146,
+      "show": "the",
+      "say": "the",
+      "cue": "the#10"
+    },
+    {
+      "i": 147,
+      "show": "way.",
+      "say": "way.",
+      "cue": "way"
+    },
+    {
+      "i": 148,
+      "show": "Then",
+      "say": "Then",
+      "cue": "then"
+    },
+    {
+      "i": 149,
+      "show": "in",
+      "say": "in",
+      "cue": "in#5"
+    },
+    {
+      "i": 150,
+      "show": "2020,",
+      "say": "twenty-twenty,",
+      "cue": "2020"
+    },
+    {
+      "i": 151,
+      "show": "a",
+      "say": "a",
+      "cue": "a#6"
+    },
+    {
+      "i": 152,
+      "show": "radio",
+      "say": "radio",
+      "cue": "radio"
+    },
+    {
+      "i": 153,
+      "show": "telescope",
+      "say": "telescope",
+      "cue": "telescope#2"
+    },
+    {
+      "i": 154,
+      "show": "weighed",
+      "say": "weighed",
+      "cue": "weighed"
+    },
+    {
+      "i": 155,
+      "show": "it",
+      "say": "it",
+      "cue": "it#4"
+    },
+    {
+      "i": 156,
+      "show": "a",
+      "say": "a",
+      "cue": "a#7"
+    },
+    {
+      "i": 157,
+      "show": "different",
+      "say": "different",
+      "cue": "different"
+    },
+    {
+      "i": 158,
+      "show": "way.",
+      "say": "way.",
+      "cue": "way#2"
+    },
+    {
+      "i": 159,
+      "show": "Flashes",
+      "say": "Flashes",
+      "cue": "flashes"
+    },
+    {
+      "i": 160,
+      "show": "called",
+      "say": "called",
+      "cue": "called"
+    },
+    {
+      "i": 161,
+      "show": "fast",
+      "say": "fast",
+      "cue": "fast"
+    },
+    {
+      "i": 162,
+      "show": "radio",
+      "say": "radio",
+      "cue": "radio#2"
+    },
+    {
+      "i": 163,
+      "show": "bursts",
+      "say": "bursts",
+      "cue": "bursts"
+    },
+    {
+      "i": 164,
+      "show": "became",
+      "say": "became",
+      "cue": "became"
+    },
+    {
+      "i": 165,
+      "show": "cosmic",
+      "say": "cosmic",
+      "cue": "cosmic"
+    },
+    {
+      "i": 166,
+      "show": "weigh",
+      "say": "weigh",
+      "cue": "weigh"
+    },
+    {
+      "i": 167,
+      "show": "stations.",
+      "say": "stations.",
+      "cue": "stations"
+    },
+    {
+      "i": 168,
+      "show": "Just",
+      "say": "Just",
+      "cue": "just"
+    },
+    {
+      "i": 169,
+      "show": "6",
+      "say": "six",
+      "cue": "6#2"
+    },
+    {
+      "i": 170,
+      "show": "bursts",
+      "say": "bursts",
+      "cue": "bursts#2"
+    },
+    {
+      "i": 171,
+      "show": "were",
+      "say": "were",
+      "cue": "were"
+    },
+    {
+      "i": 172,
+      "show": "enough",
+      "say": "enough",
+      "cue": "enough"
+    },
+    {
+      "i": 173,
+      "show": "to",
+      "say": "to",
+      "cue": "to#3"
+    },
+    {
+      "i": 174,
+      "show": "find",
+      "say": "find",
+      "cue": "find"
+    },
+    {
+      "i": 175,
+      "show": "all",
+      "say": "all",
+      "cue": "all#2"
+    },
+    {
+      "i": 176,
+      "show": "of",
+      "say": "of",
+      "cue": "of#4"
+    },
+    {
+      "i": 177,
+      "show": "the",
+      "say": "the",
+      "cue": "the#11"
+    },
+    {
+      "i": 178,
+      "show": "missing",
+      "say": "missing",
+      "cue": "missing#2"
+    },
+    {
+      "i": 179,
+      "show": "matter.",
+      "say": "matter.",
+      "cue": "matter#3"
+    },
+    {
+      "i": 180,
+      "show": "It",
+      "say": "It",
+      "cue": "it#5"
+    },
+    {
+      "i": 181,
+      "show": "never",
+      "say": "never",
+      "cue": "never"
+    },
+    {
+      "i": 182,
+      "show": "went",
+      "say": "went",
+      "cue": "went#2"
+    },
+    {
+      "i": 183,
+      "show": "missing.",
+      "say": "missing.",
+      "cue": "missing#3"
+    },
+    {
+      "i": 184,
+      "show": "It",
+      "say": "It",
+      "cue": "it#6"
+    },
+    {
+      "i": 185,
+      "show": "was",
+      "say": "was",
+      "cue": "was#2"
+    },
+    {
+      "i": 186,
+      "show": "hiding",
+      "say": "hiding",
+      "cue": "hiding#2"
+    },
+    {
+      "i": 187,
+      "show": "between",
+      "say": "between",
+      "cue": "between#3"
+    },
+    {
+      "i": 188,
+      "show": "the",
+      "say": "the",
+      "cue": "the#12"
+    },
+    {
+      "i": 189,
+      "show": "galaxies.",
+      "say": "galaxies.",
+      "cue": "galaxies#3"
+    }
+  ],
+  "chunks": [
+    {
+      "id": 1,
+      "line": 1,
+      "show": "Half of all",
+      "say": "Half of all",
+      "first_word": 0,
+      "n_words": 3
+    },
+    {
+      "id": 2,
+      "line": 1,
+      "show": "normal matter",
+      "say": "normal matter",
+      "first_word": 3,
+      "n_words": 2
+    },
+    {
+      "id": 3,
+      "line": 1,
+      "show": "went missing.",
+      "say": "went missing.",
+      "first_word": 5,
+      "n_words": 2
+    },
+    {
+      "id": 4,
+      "line": 2,
+      "show": "This is the stuff",
+      "say": "This is the stuff",
+      "first_word": 7,
+      "n_words": 4
+    },
+    {
+      "id": 5,
+      "line": 2,
+      "show": "you're made of,",
+      "say": "you're made of,",
+      "first_word": 11,
+      "n_words": 3
+    },
+    {
+      "id": 6,
+      "line": 2,
+      "show": "not dark matter.",
+      "say": "not dark matter.",
+      "first_word": 14,
+      "n_words": 3
+    },
+    {
+      "id": 7,
+      "line": 3,
+      "show": "Big Bang math says",
+      "say": "Big Bang math says",
+      "first_word": 17,
+      "n_words": 4
+    },
+    {
+      "id": 8,
+      "line": 3,
+      "show": "how much should exist,",
+      "say": "how much should exist,",
+      "first_word": 21,
+      "n_words": 4
+    },
+    {
+      "id": 9,
+      "line": 3,
+      "show": "but half",
+      "say": "but half",
+      "first_word": 25,
+      "n_words": 2
+    },
+    {
+      "id": 10,
+      "line": 3,
+      "show": "wasn't there.",
+      "say": "wasn't there.",
+      "first_word": 27,
+      "n_words": 2
+    },
+    {
+      "id": 11,
+      "line": 4,
+      "show": "So where",
+      "say": "So where",
+      "first_word": 29,
+      "n_words": 2
+    },
+    {
+      "id": 12,
+      "line": 4,
+      "show": "did it go?",
+      "say": "did it go?",
+      "first_word": 31,
+      "n_words": 3
+    },
+    {
+      "id": 13,
+      "line": 5,
+      "show": "First, astronomers counted",
+      "say": "First, astronomers counted",
+      "first_word": 34,
+      "n_words": 3
+    },
+    {
+      "id": 14,
+      "line": 5,
+      "show": "every star",
+      "say": "every star",
+      "first_word": 37,
+      "n_words": 2
+    },
+    {
+      "id": 15,
+      "line": 5,
+      "show": "and the gas",
+      "say": "and the gas",
+      "first_word": 39,
+      "n_words": 3
+    },
+    {
+      "id": 16,
+      "line": 5,
+      "show": "between them.",
+      "say": "between them.",
+      "first_word": 42,
+      "n_words": 2
+    },
+    {
+      "id": 17,
+      "line": 6,
+      "show": "That's only about",
+      "say": "That's only about",
+      "first_word": 44,
+      "n_words": 3
+    },
+    {
+      "id": 18,
+      "line": 6,
+      "show": "a tenth",
+      "say": "a tenth",
+      "first_word": 47,
+      "n_words": 2
+    },
+    {
+      "id": 19,
+      "line": 6,
+      "show": "of what should exist.",
+      "say": "of what should exist.",
+      "first_word": 49,
+      "n_words": 4
+    },
+    {
+      "id": 20,
+      "line": 7,
+      "show": "Add the gas",
+      "say": "Add the gas",
+      "first_word": 53,
+      "n_words": 3
+    },
+    {
+      "id": 21,
+      "line": 7,
+      "show": "around galaxies",
+      "say": "around galaxies",
+      "first_word": 56,
+      "n_words": 2
+    },
+    {
+      "id": 22,
+      "line": 7,
+      "show": "and inside giant clusters,",
+      "say": "and inside giant clusters,",
+      "first_word": 58,
+      "n_words": 4
+    },
+    {
+      "id": 23,
+      "line": 7,
+      "show": "and it's still",
+      "say": "and it's still",
+      "first_word": 62,
+      "n_words": 3
+    },
+    {
+      "id": 24,
+      "line": 7,
+      "show": "under a fifth.",
+      "say": "under a fifth.",
+      "first_word": 65,
+      "n_words": 3
+    },
+    {
+      "id": 25,
+      "line": 8,
+      "show": "Every other trick",
+      "say": "Every other trick",
+      "first_word": 68,
+      "n_words": 3
+    },
+    {
+      "id": 26,
+      "line": 8,
+      "show": "in the book",
+      "say": "in the book",
+      "first_word": 71,
+      "n_words": 3
+    },
+    {
+      "id": 27,
+      "line": 8,
+      "show": "got it to",
+      "say": "got it to",
+      "first_word": 74,
+      "n_words": 3
+    },
+    {
+      "id": 28,
+      "line": 8,
+      "show": "about 6 in 10.",
+      "say": "about six in ten.",
+      "first_word": 77,
+      "n_words": 4
+    },
+    {
+      "id": 29,
+      "line": 9,
+      "show": "The rest",
+      "say": "The rest",
+      "first_word": 81,
+      "n_words": 2
+    },
+    {
+      "id": 30,
+      "line": 9,
+      "show": "had to be hiding",
+      "say": "had to be hiding",
+      "first_word": 83,
+      "n_words": 4
+    },
+    {
+      "id": 31,
+      "line": 9,
+      "show": "where we couldn't see.",
+      "say": "where we couldn't see.",
+      "first_word": 87,
+      "n_words": 4
+    },
+    {
+      "id": 32,
+      "line": 10,
+      "show": "The best guess",
+      "say": "The best guess",
+      "first_word": 91,
+      "n_words": 3
+    },
+    {
+      "id": 33,
+      "line": 10,
+      "show": "was hot gas,",
+      "say": "was hot gas,",
+      "first_word": 94,
+      "n_words": 3
+    },
+    {
+      "id": 34,
+      "line": 10,
+      "show": "spread thin",
+      "say": "spread thin",
+      "first_word": 97,
+      "n_words": 2
+    },
+    {
+      "id": 35,
+      "line": 10,
+      "show": "between the galaxies.",
+      "say": "between the galaxies.",
+      "first_word": 99,
+      "n_words": 3
+    },
+    {
+      "id": 36,
+      "line": 11,
+      "show": "So one team",
+      "say": "So one team",
+      "first_word": 102,
+      "n_words": 3
+    },
+    {
+      "id": 37,
+      "line": 11,
+      "show": "pointed an X-ray telescope",
+      "say": "pointed an X-ray telescope",
+      "first_word": 105,
+      "n_words": 4
+    },
+    {
+      "id": 38,
+      "line": 11,
+      "show": "at a distant quasar.",
+      "say": "at a distant quasar.",
+      "first_word": 109,
+      "n_words": 4
+    },
+    {
+      "id": 39,
+      "line": 12,
+      "show": "They stared at it",
+      "say": "They stared at it",
+      "first_word": 113,
+      "n_words": 4
+    },
+    {
+      "id": 40,
+      "line": 12,
+      "show": "for 18 days,",
+      "say": "for eighteen days,",
+      "first_word": 117,
+      "n_words": 3
+    },
+    {
+      "id": 41,
+      "line": 12,
+      "show": "the longest X-ray",
+      "say": "the longest X-ray",
+      "first_word": 120,
+      "n_words": 3
+    },
+    {
+      "id": 42,
+      "line": 12,
+      "show": "look ever",
+      "say": "look ever",
+      "first_word": 123,
+      "n_words": 2
+    },
+    {
+      "id": 43,
+      "line": 12,
+      "show": "at such a source.",
+      "say": "at such a source.",
+      "first_word": 125,
+      "n_words": 4
+    },
+    {
+      "id": 44,
+      "line": 13,
+      "show": "And oxygen",
+      "say": "And oxygen",
+      "first_word": 129,
+      "n_words": 2
+    },
+    {
+      "id": 45,
+      "line": 13,
+      "show": "in the hot gas",
+      "say": "in the hot gas",
+      "first_word": 131,
+      "n_words": 4
+    },
+    {
+      "id": 46,
+      "line": 13,
+      "show": "left a fingerprint",
+      "say": "left a fingerprint",
+      "first_word": 135,
+      "n_words": 3
+    },
+    {
+      "id": 47,
+      "line": 13,
+      "show": "in its light.",
+      "say": "in its light.",
+      "first_word": 138,
+      "n_words": 3
+    },
+    {
+      "id": 48,
+      "line": 14,
+      "show": "Twice, at 2",
+      "say": "Twice, at two",
+      "first_word": 141,
+      "n_words": 3
+    },
+    {
+      "id": 49,
+      "line": 14,
+      "show": "places along the way.",
+      "say": "places along the way.",
+      "first_word": 144,
+      "n_words": 4
+    },
+    {
+      "id": 50,
+      "line": 15,
+      "show": "Then in 2020,",
+      "say": "Then in twenty-twenty,",
+      "first_word": 148,
+      "n_words": 3
+    },
+    {
+      "id": 51,
+      "line": 15,
+      "show": "a radio telescope",
+      "say": "a radio telescope",
+      "first_word": 151,
+      "n_words": 3
+    },
+    {
+      "id": 52,
+      "line": 15,
+      "show": "weighed it",
+      "say": "weighed it",
+      "first_word": 154,
+      "n_words": 2
+    },
+    {
+      "id": 53,
+      "line": 15,
+      "show": "a different way.",
+      "say": "a different way.",
+      "first_word": 156,
+      "n_words": 3
+    },
+    {
+      "id": 54,
+      "line": 16,
+      "show": "Flashes called",
+      "say": "Flashes called",
+      "first_word": 159,
+      "n_words": 2
+    },
+    {
+      "id": 55,
+      "line": 16,
+      "show": "fast radio bursts",
+      "say": "fast radio bursts",
+      "first_word": 161,
+      "n_words": 3
+    },
+    {
+      "id": 56,
+      "line": 16,
+      "show": "became cosmic",
+      "say": "became cosmic",
+      "first_word": 164,
+      "n_words": 2
+    },
+    {
+      "id": 57,
+      "line": 16,
+      "show": "weigh stations.",
+      "say": "weigh stations.",
+      "first_word": 166,
+      "n_words": 2
+    },
+    {
+      "id": 58,
+      "line": 17,
+      "show": "Just 6 bursts",
+      "say": "Just six bursts",
+      "first_word": 168,
+      "n_words": 3
+    },
+    {
+      "id": 59,
+      "line": 17,
+      "show": "were enough",
+      "say": "were enough",
+      "first_word": 171,
+      "n_words": 2
+    },
+    {
+      "id": 60,
+      "line": 17,
+      "show": "to find all",
+      "say": "to find all",
+      "first_word": 173,
+      "n_words": 3
+    },
+    {
+      "id": 61,
+      "line": 17,
+      "show": "of the missing matter.",
+      "say": "of the missing matter.",
+      "first_word": 176,
+      "n_words": 4
+    },
+    {
+      "id": 62,
+      "line": 18,
+      "show": "It never",
+      "say": "It never",
+      "first_word": 180,
+      "n_words": 2
+    },
+    {
+      "id": 63,
+      "line": 18,
+      "show": "went missing.",
+      "say": "went missing.",
+      "first_word": 182,
+      "n_words": 2
+    },
+    {
+      "id": 64,
+      "line": 18,
+      "show": "It was hiding",
+      "say": "It was hiding",
+      "first_word": 184,
+      "n_words": 3
+    },
+    {
+      "id": 65,
+      "line": 18,
+      "show": "between the galaxies.",
+      "say": "between the galaxies.",
+      "first_word": 187,
+      "n_words": 3
+    }
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "start_word": 0,
+      "start_cue": "half",
+      "kind": "space",
+      "gradient": [
+        "#0b0231",
+        "#210974"
+      ],
+      "function": "title card / hook",
+      "shows": "Hero atom with a face, centre; its right half is missing (a clean flat cut, the missing half drawn as faint glowing dots drifting off). Shocked face. Title over it 18-35% down on sunburst rays. Slow push in.",
+      "pops": [],
+      "est_seconds": 2.4
+    },
+    {
+      "id": 2,
+      "start_word": 7,
+      "start_cue": "this",
+      "kind": "room",
+      "gradient": [
+        "#0098a7",
+        "#651970"
+      ],
+      "function": "stakes: it's you",
+      "shows": "The 'you' person, arms out; tiny glowing atoms twinkle across their body. A dark-matter blob (dim purple, no face) floats at right.",
+      "pops": [
+        {
+          "word_index": 11,
+          "cue": "you're",
+          "word": "you're",
+          "what": "atoms on the person glow brighter, sparkles"
+        },
+        {
+          "word_index": 14,
+          "cue": "not",
+          "word": "not",
+          "what": "red pill 'NOT dark matter' slams on the blob; blob shrinks away"
+        }
+      ],
+      "est_seconds": 3.4
+    },
+    {
+      "id": 3,
+      "start_word": 17,
+      "start_cue": "big",
+      "kind": "reaction",
+      "gradient": [
+        "#9104f9",
+        "#dd3bc4"
+      ],
+      "function": "impossible fact",
+      "shows": "A Big Bang burst at top left; a tall glass jar labelled 'should exist' fills to the top with glowing dots; then half the dots drain out through the bottom.",
+      "pops": [
+        {
+          "word_index": 17,
+          "cue": "big",
+          "word": "Big",
+          "what": "orange rectangle 'Big Bang' / white 'math'"
+        },
+        {
+          "word_index": 22,
+          "cue": "much",
+          "word": "much",
+          "what": "jar fills to the brim"
+        },
+        {
+          "word_index": 26,
+          "cue": "half#2",
+          "word": "half",
+          "what": "jar drains to half; orange counter top left '50%' / 'MISSING'"
+        }
+      ],
+      "est_seconds": 4.1
+    },
+    {
+      "id": 4,
+      "start_word": 29,
+      "start_cue": "so",
+      "kind": "night",
+      "gradient": [
+        "#4997f3",
+        "#0c0335"
+      ],
+      "function": "hinge question",
+      "shows": "The 'you' person, shocked, looks up at the half-empty jar. Fast push in.",
+      "pops": [
+        {
+          "word_index": 29,
+          "cue": "so",
+          "word": "So",
+          "what": "speech bubble 'So where did it go?'"
+        }
+      ],
+      "est_seconds": 1.7
+    },
+    {
+      "id": 5,
+      "start_word": 34,
+      "start_cue": "first",
+      "kind": "space",
+      "gradient": [
+        "#0b0231",
+        "#210974"
+      ],
+      "function": "idea that fails 1",
+      "shows": "Star field; a magnifier sweeps across, each star it passes gets a small tick; glowing gas clouds between the stars light up.",
+      "pops": [
+        {
+          "word_index": 36,
+          "cue": "counted",
+          "word": "counted",
+          "what": "tick marks start appearing on stars"
+        },
+        {
+          "word_index": 41,
+          "cue": "gas",
+          "word": "gas",
+          "what": "gas clouds between stars glow"
+        }
+      ],
+      "est_seconds": 3.4
+    },
+    {
+      "id": 6,
+      "start_word": 44,
+      "start_cue": "that's",
+      "kind": "chart",
+      "gradient": [
+        "#f7f099",
+        "#73fdd3"
+      ],
+      "function": "idea that fails 1: result",
+      "shows": "The jar again, now filled only to the bottom tenth.",
+      "pops": [
+        {
+          "word_index": 48,
+          "cue": "tenth",
+          "word": "tenth",
+          "what": "jar level rises to 10%; running counter top left becomes '10%' / 'FOUND'"
+        }
+      ],
+      "est_seconds": 3.1
+    },
+    {
+      "id": 7,
+      "start_word": 53,
+      "start_cue": "add",
+      "kind": "space",
+      "gradient": [
+        "#0b0231",
+        "#210974"
+      ],
+      "function": "idea that fails 2",
+      "shows": "A spiral galaxy; a soft halo of gas glows around it; camera pans right to a cluster of galaxies wrapped in hot gas.",
+      "pops": [
+        {
+          "word_index": 55,
+          "cue": "gas#2",
+          "word": "gas",
+          "what": "halo glow grows around the galaxy"
+        },
+        {
+          "word_index": 61,
+          "cue": "clusters",
+          "word": "clusters,",
+          "what": "cluster gas glow appears"
+        }
+      ],
+      "est_seconds": 3.1
+    },
+    {
+      "id": 8,
+      "start_word": 62,
+      "start_cue": "and#3",
+      "kind": "chart",
+      "gradient": [
+        "#f7f099",
+        "#73fdd3"
+      ],
+      "function": "idea that fails 2: result",
+      "shows": "Jar level rises a little, stops below the 20% mark.",
+      "pops": [
+        {
+          "word_index": 67,
+          "cue": "fifth",
+          "word": "fifth.",
+          "what": "counter rolls 10% -> 18%, white tag 'under 1/5'"
+        }
+      ],
+      "est_seconds": 2.0
+    },
+    {
+      "id": 9,
+      "start_word": 68,
+      "start_cue": "every#2",
+      "kind": "room",
+      "gradient": [
+        "#0098a7",
+        "#651970"
+      ],
+      "function": "idea that fails 3",
+      "shows": "A row of different telescopes with faces (radio dish, optical tube, satellite) each fires a beam; the jar fills more with each.",
+      "pops": [
+        {
+          "word_index": 70,
+          "cue": "trick",
+          "word": "trick",
+          "what": "telescopes light up one after another"
+        }
+      ],
+      "est_seconds": 2.0
+    },
+    {
+      "id": 10,
+      "start_word": 74,
+      "start_cue": "got",
+      "kind": "chart",
+      "gradient": [
+        "#f7f099",
+        "#73fdd3"
+      ],
+      "function": "idea that fails 3: result",
+      "shows": "The jar, beams from the telescopes pouring dots in; level climbs past half.",
+      "pops": [
+        {
+          "word_index": 78,
+          "cue": "6",
+          "word": "6",
+          "what": "counter rolls 18% -> '60%'; jar level stops at the 6-of-10 mark"
+        }
+      ],
+      "est_seconds": 2.4
+    },
+    {
+      "id": 11,
+      "start_word": 81,
+      "start_cue": "the#5",
+      "kind": "space",
+      "gradient": [
+        "#0b0231",
+        "#210974"
+      ],
+      "function": "the gap",
+      "shows": "Dark map of glowing dots (galaxies) with large dark gaps; the magnifier scans an empty gap and finds nothing.",
+      "pops": [
+        {
+          "word_index": 86,
+          "cue": "hiding",
+          "word": "hiding",
+          "what": "small white tag '?' bounces in the empty magnifier"
+        }
+      ],
+      "est_seconds": 3.4
+    },
+    {
+      "id": 12,
+      "start_word": 91,
+      "start_cue": "the#6",
+      "kind": "night",
+      "gradient": [
+        "#4997f3",
+        "#0c0335"
+      ],
+      "function": "what scientists think",
+      "shows": "Same map, camera pushes in: faint thin threads of hot gas appear stretched between the galaxy dots (cosmic web).",
+      "pops": [
+        {
+          "word_index": 96,
+          "cue": "gas#3",
+          "word": "gas,",
+          "what": "white tag 'hot gas'; threads begin to glow"
+        },
+        {
+          "word_index": 99,
+          "cue": "between#2",
+          "word": "between",
+          "what": "threads glow fully between the galaxies"
+        }
+      ],
+      "est_seconds": 3.7
+    },
+    {
+      "id": 13,
+      "start_word": 102,
+      "start_cue": "so#2",
+      "kind": "space",
+      "gradient": [
+        "#0b0231",
+        "#210974"
+      ],
+      "function": "the test",
+      "shows": "An X-ray telescope satellite with big round eyes turns to point at a distant quasar (bright core with two jets) at far right.",
+      "pops": [
+        {
+          "word_index": 107,
+          "cue": "x-ray",
+          "word": "X-ray",
+          "what": "purple pill 'X-ray telescope'"
+        },
+        {
+          "word_index": 112,
+          "cue": "quasar",
+          "word": "quasar.",
+          "what": "quasar flares, white tag 'quasar'"
+        }
+      ],
+      "est_seconds": 3.7
+    },
+    {
+      "id": 14,
+      "start_word": 113,
+      "start_cue": "they",
+      "kind": "space",
+      "gradient": [
+        "#0b0231",
+        "#210974"
+      ],
+      "function": "the test: effort",
+      "shows": "Close-up of the telescope's eyes, staring hard; a day counter rolls up.",
+      "pops": [
+        {
+          "word_index": 118,
+          "cue": "18",
+          "word": "18",
+          "what": "rolling counter 1 -> 18 'DAYS'"
+        }
+      ],
+      "est_seconds": 2.4
+    },
+    {
+      "id": 15,
+      "start_word": 120,
+      "start_cue": "the#8",
+      "kind": "reaction",
+      "gradient": [
+        "#9104f9",
+        "#dd3bc4"
+      ],
+      "function": "the test: record",
+      "shows": "The telescope, tired but proud, still staring at the quasar; the day counter stays at 18 in the corner; sparkles.",
+      "pops": [
+        {
+          "word_index": 121,
+          "cue": "longest",
+          "word": "longest",
+          "what": "red pill 'LONGEST EVER' with overshoot"
+        }
+      ],
+      "est_seconds": 3.1
+    },
+    {
+      "id": 16,
+      "start_word": 129,
+      "start_cue": "and#4",
+      "kind": "night",
+      "gradient": [
+        "#4997f3",
+        "#0c0335"
+      ],
+      "function": "the clue",
+      "shows": "A beam of quasar light crosses a thin gas thread toward a small Earth; under it, a rainbow spectrum bar.",
+      "pops": [
+        {
+          "word_index": 130,
+          "cue": "oxygen",
+          "word": "oxygen",
+          "what": "oxygen atom with a face pops on the gas thread"
+        },
+        {
+          "word_index": 137,
+          "cue": "fingerprint",
+          "word": "fingerprint",
+          "what": "one dark line appears in the spectrum bar, white tag 'oxygen'"
+        }
+      ],
+      "est_seconds": 4.1
+    },
+    {
+      "id": 17,
+      "start_word": 141,
+      "start_cue": "twice",
+      "kind": "night",
+      "gradient": [
+        "#4997f3",
+        "#0c0335"
+      ],
+      "function": "the clue, again",
+      "shows": "Camera pans along the beam to a second gas thread further on.",
+      "pops": [
+        {
+          "word_index": 141,
+          "cue": "twice",
+          "word": "Twice,",
+          "what": "second oxygen atom pops on the second thread"
+        },
+        {
+          "word_index": 144,
+          "cue": "places",
+          "word": "places",
+          "what": "second dark line appears in the spectrum; green pill '2 places'"
+        }
+      ],
+      "est_seconds": 2.4
+    },
+    {
+      "id": 18,
+      "start_word": 148,
+      "start_cue": "then",
+      "kind": "night",
+      "gradient": [
+        "#4997f3",
+        "#0c0335"
+      ],
+      "function": "but wait: second witness",
+      "shows": "A radio dish with a face under a night sky; a balance scale appears beside it.",
+      "pops": [
+        {
+          "word_index": 150,
+          "cue": "2020",
+          "word": "2020,",
+          "what": "orange rectangle '2020'"
+        },
+        {
+          "word_index": 154,
+          "cue": "weighed",
+          "word": "weighed",
+          "what": "scale tips down"
+        }
+      ],
+      "est_seconds": 3.7
+    },
+    {
+      "id": 19,
+      "start_word": 159,
+      "start_cue": "flashes",
+      "kind": "space",
+      "gradient": [
+        "#0b0231",
+        "#210974"
+      ],
+      "function": "how it weighs",
+      "shows": "Flashes leave distant galaxies and race to the dish; each passes through the gas threads and its wave stretches out longer.",
+      "pops": [
+        {
+          "word_index": 161,
+          "cue": "fast",
+          "word": "fast",
+          "what": "white tag 'fast radio bursts'; first flash fires"
+        },
+        {
+          "word_index": 166,
+          "cue": "weigh",
+          "word": "weigh",
+          "what": "each flash lands on a tiny scale that tips"
+        }
+      ],
+      "est_seconds": 3.1
+    },
+    {
+      "id": 20,
+      "start_word": 168,
+      "start_cue": "just",
+      "kind": "reaction",
+      "gradient": [
+        "#9104f9",
+        "#dd3bc4"
+      ],
+      "function": "payoff",
+      "shows": "Six flashes arrive one by one; the jar fills to the top; sunburst rays behind it.",
+      "pops": [
+        {
+          "word_index": 169,
+          "cue": "6#2",
+          "word": "6",
+          "what": "six flash icons tick in, counter '6 bursts'"
+        },
+        {
+          "word_index": 175,
+          "cue": "all#2",
+          "word": "all",
+          "what": "running counter rolls 60% -> 100%, jar full"
+        },
+        {
+          "word_index": 179,
+          "cue": "matter#3",
+          "word": "matter.",
+          "what": "1-3 frame white flash, sunburst rays, sparkles"
+        }
+      ],
+      "est_seconds": 4.1
+    },
+    {
+      "id": 21,
+      "start_word": 180,
+      "start_cue": "it#5",
+      "kind": "space",
+      "gradient": [
+        "#0b0231",
+        "#210974"
+      ],
+      "function": "loop to title",
+      "shows": "Back to the title picture: the hero atom, now whole and smiling; camera pulls back to reveal the glowing threads between the galaxies.",
+      "pops": [
+        {
+          "word_index": 186,
+          "cue": "hiding#2",
+          "word": "hiding",
+          "what": "camera pull-back starts; threads glow"
+        }
+      ],
+      "est_seconds": 4.4
+    }
+  ],
+  "crop_7x8": {
+    "top_y": 343,
+    "height": 1234,
+    "note": "hero, labels, counter and title stay in y 343-1577"
+  },
+  "safe": {
+    "caption_y": "78%",
+    "faces_numbers_feet_above": "74%",
+    "counter_xy": [
+      70,
+      380
+    ]
+  }
+}
