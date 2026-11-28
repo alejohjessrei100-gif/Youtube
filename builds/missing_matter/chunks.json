@@ -1,0 +1,562 @@
+[
+ {
+  "id": 1,
+  "line": 1,
+  "text": "Half of all",
+  "start": 0.0,
+  "end": 0.86,
+  "first_frame": 1
+ },
+ {
+  "id": 2,
+  "line": 1,
+  "text": "normal stuff",
+  "start": 0.86,
+  "end": 1.6,
+  "first_frame": 27
+ },
+ {
+  "id": 3,
+  "line": 1,
+  "text": "went missing.",
+  "start": 1.6,
+  "end": 2.34,
+  "first_frame": 49
+ },
+ {
+  "id": 4,
+  "line": 2,
+  "text": "It's what you,",
+  "start": 2.84,
+  "end": 3.48,
+  "first_frame": 86
+ },
+ {
+  "id": 5,
+  "line": 2,
+  "text": "your dog",
+  "start": 3.76,
+  "end": 4.28,
+  "first_frame": 114
+ },
+ {
+  "id": 6,
+  "line": 2,
+  "text": "and every star",
+  "start": 4.54,
+  "end": 5.54,
+  "first_frame": 137
+ },
+ {
+  "id": 7,
+  "line": 2,
+  "text": "are made of.",
+  "start": 5.54,
+  "end": 6.38,
+  "first_frame": 167
+ },
+ {
+  "id": 8,
+  "line": 3,
+  "text": "The Big Bang",
+  "start": 6.74,
+  "end": 7.38,
+  "first_frame": 203
+ },
+ {
+  "id": 9,
+  "line": 3,
+  "text": "made a known amount.",
+  "start": 7.38,
+  "end": 8.46,
+  "first_frame": 222
+ },
+ {
+  "id": 10,
+  "line": 4,
+  "text": "But when we looked,",
+  "start": 8.82,
+  "end": 9.64,
+  "first_frame": 266
+ },
+ {
+  "id": 11,
+  "line": 4,
+  "text": "half was gone.",
+  "start": 10.06,
+  "end": 10.7,
+  "first_frame": 303
+ },
+ {
+  "id": 12,
+  "line": 5,
+  "text": "So where",
+  "start": 11.22,
+  "end": 11.68,
+  "first_frame": 338
+ },
+ {
+  "id": 13,
+  "line": 5,
+  "text": "did it go?",
+  "start": 11.68,
+  "end": 12.22,
+  "first_frame": 351
+ },
+ {
+  "id": 14,
+  "line": 6,
+  "text": "First, scientists counted",
+  "start": 12.8,
+  "end": 14.42,
+  "first_frame": 385
+ },
+ {
+  "id": 15,
+  "line": 6,
+  "text": "every star",
+  "start": 14.42,
+  "end": 15.32,
+  "first_frame": 434
+ },
+ {
+  "id": 16,
+  "line": 6,
+  "text": "and the gas",
+  "start": 15.32,
+  "end": 15.98,
+  "first_frame": 461
+ },
+ {
+  "id": 17,
+  "line": 6,
+  "text": "between them.",
+  "start": 15.98,
+  "end": 16.7,
+  "first_frame": 480
+ },
+ {
+  "id": 18,
+  "line": 7,
+  "text": "That's only about",
+  "start": 16.94,
+  "end": 17.7,
+  "first_frame": 509
+ },
+ {
+  "id": 19,
+  "line": 7,
+  "text": "1 out of 10.",
+  "start": 17.7,
+  "end": 18.68,
+  "first_frame": 532
+ },
+ {
+  "id": 20,
+  "line": 8,
+  "text": "Add the gas",
+  "start": 19.06,
+  "end": 19.7,
+  "first_frame": 573
+ },
+ {
+  "id": 21,
+  "line": 8,
+  "text": "around galaxies,",
+  "start": 19.7,
+  "end": 20.6,
+  "first_frame": 592
+ },
+ {
+  "id": 22,
+  "line": 8,
+  "text": "and inside giant",
+  "start": 20.6,
+  "end": 21.96,
+  "first_frame": 619
+ },
+ {
+  "id": 23,
+  "line": 8,
+  "text": "galaxy groups.",
+  "start": 21.96,
+  "end": 22.88,
+  "first_frame": 660
+ },
+ {
+  "id": 24,
+  "line": 9,
+  "text": "Still less than",
+  "start": 23.24,
+  "end": 24.18,
+  "first_frame": 698
+ },
+ {
+  "id": 25,
+  "line": 9,
+  "text": "2 out of 10.",
+  "start": 24.18,
+  "end": 25.02,
+  "first_frame": 726
+ },
+ {
+  "id": 26,
+  "line": 10,
+  "text": "Every other trick",
+  "start": 25.42,
+  "end": 26.38,
+  "first_frame": 764
+ },
+ {
+  "id": 27,
+  "line": 10,
+  "text": "got to about",
+  "start": 26.38,
+  "end": 27.06,
+  "first_frame": 792
+ },
+ {
+  "id": 28,
+  "line": 10,
+  "text": "6 out of 10.",
+  "start": 27.06,
+  "end": 28.04,
+  "first_frame": 813
+ },
+ {
+  "id": 29,
+  "line": 11,
+  "text": "The rest",
+  "start": 28.04,
+  "end": 28.92,
+  "first_frame": 842
+ },
+ {
+  "id": 30,
+  "line": 11,
+  "text": "had to be hiding",
+  "start": 28.92,
+  "end": 29.82,
+  "first_frame": 869
+ },
+ {
+  "id": 31,
+  "line": 11,
+  "text": "somewhere we couldn't see.",
+  "start": 29.82,
+  "end": 31.24,
+  "first_frame": 896
+ },
+ {
+  "id": 32,
+  "line": 12,
+  "text": "The best guess:",
+  "start": 31.7,
+  "end": 32.32,
+  "first_frame": 952
+ },
+ {
+  "id": 33,
+  "line": 12,
+  "text": "super hot gas,",
+  "start": 32.76,
+  "end": 33.98,
+  "first_frame": 984
+ },
+ {
+  "id": 34,
+  "line": 12,
+  "text": "spread thin",
+  "start": 33.98,
+  "end": 34.92,
+  "first_frame": 1020
+ },
+ {
+  "id": 35,
+  "line": 12,
+  "text": "between galaxies.",
+  "start": 34.92,
+  "end": 35.88,
+  "first_frame": 1049
+ },
+ {
+  "id": 36,
+  "line": 13,
+  "text": "So a team",
+  "start": 36.44,
+  "end": 37.1,
+  "first_frame": 1094
+ },
+ {
+  "id": 37,
+  "line": 13,
+  "text": "aimed an X-ray telescope",
+  "start": 37.1,
+  "end": 38.56,
+  "first_frame": 1114
+ },
+ {
+  "id": 38,
+  "line": 13,
+  "text": "at a bright light,",
+  "start": 38.56,
+  "end": 39.66,
+  "first_frame": 1158
+ },
+ {
+  "id": 39,
+  "line": 13,
+  "text": "far away.",
+  "start": 39.66,
+  "end": 40.5,
+  "first_frame": 1191
+ },
+ {
+  "id": 40,
+  "line": 14,
+  "text": "They stared",
+  "start": 40.82,
+  "end": 41.4,
+  "first_frame": 1226
+ },
+ {
+  "id": 41,
+  "line": 14,
+  "text": "for 18 days,",
+  "start": 41.4,
+  "end": 42.7,
+  "first_frame": 1243
+ },
+ {
+  "id": 42,
+  "line": 14,
+  "text": "a new record.",
+  "start": 42.98,
+  "end": 43.72,
+  "first_frame": 1290
+ },
+ {
+  "id": 43,
+  "line": 15,
+  "text": "Its light passed",
+  "start": 44.12,
+  "end": 45.0,
+  "first_frame": 1325
+ },
+ {
+  "id": 44,
+  "line": 15,
+  "text": "through the hot gas",
+  "start": 45.0,
+  "end": 46.02,
+  "first_frame": 1351
+ },
+ {
+  "id": 45,
+  "line": 15,
+  "text": "on its way",
+  "start": 46.02,
+  "end": 46.56,
+  "first_frame": 1382
+ },
+ {
+  "id": 46,
+  "line": 15,
+  "text": "to us.",
+  "start": 46.56,
+  "end": 47.02,
+  "first_frame": 1398
+ },
+ {
+  "id": 47,
+  "line": 16,
+  "text": "Oxygen in the gas",
+  "start": 47.38,
+  "end": 48.4,
+  "first_frame": 1422
+ },
+ {
+  "id": 48,
+  "line": 16,
+  "text": "left a mark",
+  "start": 48.4,
+  "end": 49.06,
+  "first_frame": 1453
+ },
+ {
+  "id": 49,
+  "line": 16,
+  "text": "in the light,",
+  "start": 49.06,
+  "end": 49.68,
+  "first_frame": 1473
+ },
+ {
+  "id": 50,
+  "line": 16,
+  "text": "like a fingerprint.",
+  "start": 49.8,
+  "end": 50.52,
+  "first_frame": 1495
+ },
+ {
+  "id": 51,
+  "line": 17,
+  "text": "And it showed up",
+  "start": 50.96,
+  "end": 51.78,
+  "first_frame": 1530
+ },
+ {
+  "id": 52,
+  "line": 17,
+  "text": "not once,",
+  "start": 51.78,
+  "end": 52.5,
+  "first_frame": 1554
+ },
+ {
+  "id": 53,
+  "line": 17,
+  "text": "but twice.",
+  "start": 52.78,
+  "end": 53.32,
+  "first_frame": 1584
+ },
+ {
+  "id": 54,
+  "line": 18,
+  "text": "Then in 2020,",
+  "start": 53.32,
+  "end": 55.12,
+  "first_frame": 1601
+ },
+ {
+  "id": 55,
+  "line": 18,
+  "text": "scientists weighed the gas",
+  "start": 55.66,
+  "end": 56.84,
+  "first_frame": 1671
+ },
+ {
+  "id": 56,
+  "line": 18,
+  "text": "a whole new way.",
+  "start": 56.84,
+  "end": 58.02,
+  "first_frame": 1706
+ },
+ {
+  "id": 57,
+  "line": 19,
+  "text": "They used quick",
+  "start": 58.34,
+  "end": 59.08,
+  "first_frame": 1751
+ },
+ {
+  "id": 58,
+  "line": 19,
+  "text": "radio flashes",
+  "start": 59.08,
+  "end": 59.9,
+  "first_frame": 1773
+ },
+ {
+  "id": 59,
+  "line": 19,
+  "text": "from far away.",
+  "start": 59.9,
+  "end": 60.9,
+  "first_frame": 1798
+ },
+ {
+  "id": 60,
+  "line": 20,
+  "text": "The more gas",
+  "start": 61.24,
+  "end": 61.96,
+  "first_frame": 1838
+ },
+ {
+  "id": 61,
+  "line": 20,
+  "text": "a flash passes through,",
+  "start": 61.96,
+  "end": 63.2,
+  "first_frame": 1860
+ },
+ {
+  "id": 62,
+  "line": 20,
+  "text": "the more it gets",
+  "start": 63.44,
+  "end": 64.14,
+  "first_frame": 1904
+ },
+ {
+  "id": 63,
+  "line": 20,
+  "text": "spread out.",
+  "start": 64.14,
+  "end": 64.78,
+  "first_frame": 1925
+ },
+ {
+  "id": 64,
+  "line": 21,
+  "text": "Just 6 flashes",
+  "start": 65.2,
+  "end": 66.4,
+  "first_frame": 1957
+ },
+ {
+  "id": 65,
+  "line": 21,
+  "text": "found all",
+  "start": 66.4,
+  "end": 67.14,
+  "first_frame": 1993
+ },
+ {
+  "id": 66,
+  "line": 21,
+  "text": "of the missing stuff.",
+  "start": 67.14,
+  "end": 68.06,
+  "first_frame": 2015
+ },
+ {
+  "id": 67,
+  "line": 22,
+  "text": "It never",
+  "start": 68.5,
+  "end": 68.94,
+  "first_frame": 2056
+ },
+ {
+  "id": 68,
+  "line": 22,
+  "text": "went missing.",
+  "start": 68.94,
+  "end": 69.6,
+  "first_frame": 2069
+ },
+ {
+  "id": 69,
+  "line": 22,
+  "text": "It was hiding",
+  "start": 69.98,
+  "end": 70.58,
+  "first_frame": 2100
+ },
+ {
+  "id": 70,
+  "line": 22,
+  "text": "between the galaxies.",
+  "start": 70.58,
+  "end": 71.8,
+  "first_frame": 2118
+ }
+]

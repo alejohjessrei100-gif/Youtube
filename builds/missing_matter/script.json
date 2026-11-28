@@ -2334,34 +2334,19 @@
           "word_index": 140,
           "cue": "mark",
           "word": "mark",
-          "what": "one dark line appears in the rainbow bar"
-        }
-      ],
-      "est_seconds": 3.4
-    },
-    {
-      "id": 17,
-      "start_word": 144,
-      "start_cue": "like",
-      "kind": "reaction",
-      "gradient": [
-        "#9104f9",
-        "#dd3bc4"
-      ],
-      "function": "the clue: close-up",
-      "shows": "Close-up of the dark line in the rainbow bar; it curls into a fingerprint shape.",
-      "pops": [
+          "what": "one dark line appears in the rainbow bar; camera zooms in on it"
+        },
         {
           "word_index": 146,
           "cue": "fingerprint",
           "word": "fingerprint.",
-          "what": "fingerprint swirl completes; white tag 'oxygen was here!'"
+          "what": "the line curls into a fingerprint swirl; white tag 'oxygen was here!'"
         }
       ],
-      "est_seconds": 1.0
+      "est_seconds": 4.4
     },
     {
-      "id": 18,
+      "id": 17,
       "start_word": 147,
       "start_cue": "and#4",
       "kind": "night",
@@ -2388,7 +2373,7 @@
       "est_seconds": 2.7
     },
     {
-      "id": 19,
+      "id": 18,
       "start_word": 155,
       "start_cue": "then",
       "kind": "night",
@@ -2397,22 +2382,43 @@
         "#0c0335"
       ],
       "function": "but wait: second test",
-      "shows": "A radio dish with a face under the night sky; a balance scale beside it.",
+      "shows": "A radio dish with a face wakes up under the night sky; stars twinkle.",
       "pops": [
         {
           "word_index": 157,
           "cue": "2020",
           "word": "2020,",
           "what": "orange rectangle '2020'"
-        },
+        }
+      ],
+      "est_seconds": 1.4
+    },
+    {
+      "id": 19,
+      "start_word": 159,
+      "start_cue": "weighed",
+      "kind": "room",
+      "gradient": [
+        "#0098a7",
+        "#651970"
+      ],
+      "function": "but wait: weighing",
+      "shows": "A big balance scale; a puff of the hot gas drops onto one pan.",
+      "pops": [
         {
           "word_index": 159,
           "cue": "weighed",
           "word": "weighed",
-          "what": "scale tips down"
+          "what": "gas puff lands, scale tips down with a bounce"
+        },
+        {
+          "word_index": 164,
+          "cue": "new#2",
+          "word": "new",
+          "what": "green pill 'NEW WAY!'"
         }
       ],
-      "est_seconds": 3.7
+      "est_seconds": 2.4
     },
     {
       "id": 20,

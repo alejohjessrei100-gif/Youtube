@@ -1,0 +1,1856 @@
+[
+ {
+  "i": 0,
+  "show": "Half",
+  "say": "Half",
+  "cue": "half",
+  "start": 0.0,
+  "end": 0.36,
+  "frame": 1
+ },
+ {
+  "i": 1,
+  "show": "of",
+  "say": "of",
+  "cue": "of",
+  "start": 0.36,
+  "end": 0.52,
+  "frame": 12
+ },
+ {
+  "i": 2,
+  "show": "all",
+  "say": "all",
+  "cue": "all",
+  "start": 0.52,
+  "end": 0.86,
+  "frame": 17
+ },
+ {
+  "i": 3,
+  "show": "normal",
+  "say": "normal",
+  "cue": "normal",
+  "start": 0.86,
+  "end": 1.3,
+  "frame": 27
+ },
+ {
+  "i": 4,
+  "show": "stuff",
+  "say": "stuff",
+  "cue": "stuff",
+  "start": 1.3,
+  "end": 1.6,
+  "frame": 40
+ },
+ {
+  "i": 5,
+  "show": "went",
+  "say": "went",
+  "cue": "went",
+  "start": 1.6,
+  "end": 1.86,
+  "frame": 49
+ },
+ {
+  "i": 6,
+  "show": "missing.",
+  "say": "missing.",
+  "cue": "missing",
+  "start": 1.86,
+  "end": 2.34,
+  "frame": 57
+ },
+ {
+  "i": 7,
+  "show": "It's",
+  "say": "It's",
+  "cue": "it's",
+  "start": 2.84,
+  "end": 3.0,
+  "frame": 86
+ },
+ {
+  "i": 8,
+  "show": "what",
+  "say": "what",
+  "cue": "what",
+  "start": 3.0,
+  "end": 3.12,
+  "frame": 91
+ },
+ {
+  "i": 9,
+  "show": "you,",
+  "say": "you,",
+  "cue": "you",
+  "start": 3.12,
+  "end": 3.48,
+  "frame": 95
+ },
+ {
+  "i": 10,
+  "show": "your",
+  "say": "your",
+  "cue": "your",
+  "start": 3.76,
+  "end": 3.88,
+  "frame": 114
+ },
+ {
+  "i": 11,
+  "show": "dog",
+  "say": "dog",
+  "cue": "dog",
+  "start": 3.88,
+  "end": 4.28,
+  "frame": 117
+ },
+ {
+  "i": 12,
+  "show": "and",
+  "say": "and",
+  "cue": "and",
+  "start": 4.54,
+  "end": 4.66,
+  "frame": 137
+ },
+ {
+  "i": 13,
+  "show": "every",
+  "say": "every",
+  "cue": "every",
+  "start": 4.66,
+  "end": 5.1,
+  "frame": 141
+ },
+ {
+  "i": 14,
+  "show": "star",
+  "say": "star",
+  "cue": "star",
+  "start": 5.1,
+  "end": 5.54,
+  "frame": 154
+ },
+ {
+  "i": 15,
+  "show": "are",
+  "say": "are",
+  "cue": "are",
+  "start": 5.54,
+  "end": 5.8,
+  "frame": 167
+ },
+ {
+  "i": 16,
+  "show": "made",
+  "say": "made",
+  "cue": "made",
+  "start": 5.8,
+  "end": 6.0,
+  "frame": 175
+ },
+ {
+  "i": 17,
+  "show": "of.",
+  "say": "of.",
+  "cue": "of#2",
+  "start": 6.0,
+  "end": 6.38,
+  "frame": 181
+ },
+ {
+  "i": 18,
+  "show": "The",
+  "say": "The",
+  "cue": "the",
+  "start": 6.74,
+  "end": 6.84,
+  "frame": 203
+ },
+ {
+  "i": 19,
+  "show": "Big",
+  "say": "Big",
+  "cue": "big",
+  "start": 6.84,
+  "end": 7.1,
+  "frame": 206
+ },
+ {
+  "i": 20,
+  "show": "Bang",
+  "say": "Bang",
+  "cue": "bang",
+  "start": 7.1,
+  "end": 7.38,
+  "frame": 214
+ },
+ {
+  "i": 21,
+  "show": "made",
+  "say": "made",
+  "cue": "made#2",
+  "start": 7.38,
+  "end": 7.66,
+  "frame": 222
+ },
+ {
+  "i": 22,
+  "show": "a",
+  "say": "a",
+  "cue": "a",
+  "start": 7.66,
+  "end": 7.86,
+  "frame": 231
+ },
+ {
+  "i": 23,
+  "show": "known",
+  "say": "known",
+  "cue": "known",
+  "start": 7.86,
+  "end": 8.04,
+  "frame": 237
+ },
+ {
+  "i": 24,
+  "show": "amount.",
+  "say": "amount.",
+  "cue": "amount",
+  "start": 8.04,
+  "end": 8.46,
+  "frame": 242
+ },
+ {
+  "i": 25,
+  "show": "But",
+  "say": "But",
+  "cue": "but",
+  "start": 8.82,
+  "end": 8.98,
+  "frame": 266
+ },
+ {
+  "i": 26,
+  "show": "when",
+  "say": "when",
+  "cue": "when",
+  "start": 8.98,
+  "end": 9.14,
+  "frame": 270
+ },
+ {
+  "i": 27,
+  "show": "we",
+  "say": "we",
+  "cue": "we",
+  "start": 9.14,
+  "end": 9.3,
+  "frame": 275
+ },
+ {
+  "i": 28,
+  "show": "looked,",
+  "say": "looked,",
+  "cue": "looked",
+  "start": 9.3,
+  "end": 9.64,
+  "frame": 280
+ },
+ {
+  "i": 29,
+  "show": "half",
+  "say": "half",
+  "cue": "half#2",
+  "start": 10.06,
+  "end": 10.18,
+  "frame": 303
+ },
+ {
+  "i": 30,
+  "show": "was",
+  "say": "was",
+  "cue": "was",
+  "start": 10.18,
+  "end": 10.4,
+  "frame": 306
+ },
+ {
+  "i": 31,
+  "show": "gone.",
+  "say": "gone.",
+  "cue": "gone",
+  "start": 10.4,
+  "end": 10.7,
+  "frame": 313
+ },
+ {
+  "i": 32,
+  "show": "So",
+  "say": "So",
+  "cue": "so",
+  "start": 11.22,
+  "end": 11.38,
+  "frame": 338
+ },
+ {
+  "i": 33,
+  "show": "where",
+  "say": "where",
+  "cue": "where",
+  "start": 11.38,
+  "end": 11.68,
+  "frame": 342
+ },
+ {
+  "i": 34,
+  "show": "did",
+  "say": "did",
+  "cue": "did",
+  "start": 11.68,
+  "end": 11.82,
+  "frame": 351
+ },
+ {
+  "i": 35,
+  "show": "it",
+  "say": "it",
+  "cue": "it",
+  "start": 11.82,
+  "end": 11.96,
+  "frame": 356
+ },
+ {
+  "i": 36,
+  "show": "go?",
+  "say": "go?",
+  "cue": "go",
+  "start": 11.96,
+  "end": 12.22,
+  "frame": 360
+ },
+ {
+  "i": 37,
+  "show": "First,",
+  "say": "First,",
+  "cue": "first",
+  "start": 12.8,
+  "end": 13.14,
+  "frame": 385
+ },
+ {
+  "i": 38,
+  "show": "scientists",
+  "say": "scientists",
+  "cue": "scientists",
+  "start": 13.56,
+  "end": 13.92,
+  "frame": 408
+ },
+ {
+  "i": 39,
+  "show": "counted",
+  "say": "counted",
+  "cue": "counted",
+  "start": 13.92,
+  "end": 14.42,
+  "frame": 419
+ },
+ {
+  "i": 40,
+  "show": "every",
+  "say": "every",
+  "cue": "every#2",
+  "start": 14.42,
+  "end": 14.9,
+  "frame": 434
+ },
+ {
+  "i": 41,
+  "show": "star",
+  "say": "star",
+  "cue": "star#2",
+  "start": 14.9,
+  "end": 15.32,
+  "frame": 448
+ },
+ {
+  "i": 42,
+  "show": "and",
+  "say": "and",
+  "cue": "and#2",
+  "start": 15.32,
+  "end": 15.56,
+  "frame": 461
+ },
+ {
+  "i": 43,
+  "show": "the",
+  "say": "the",
+  "cue": "the#2",
+  "start": 15.56,
+  "end": 15.68,
+  "frame": 468
+ },
+ {
+  "i": 44,
+  "show": "gas",
+  "say": "gas",
+  "cue": "gas",
+  "start": 15.68,
+  "end": 15.98,
+  "frame": 471
+ },
+ {
+  "i": 45,
+  "show": "between",
+  "say": "between",
+  "cue": "between",
+  "start": 15.98,
+  "end": 16.38,
+  "frame": 480
+ },
+ {
+  "i": 46,
+  "show": "them.",
+  "say": "them.",
+  "cue": "them",
+  "start": 16.38,
+  "end": 16.7,
+  "frame": 492
+ },
+ {
+  "i": 47,
+  "show": "That's",
+  "say": "That's",
+  "cue": "that's",
+  "start": 16.94,
+  "end": 17.22,
+  "frame": 509
+ },
+ {
+  "i": 48,
+  "show": "only",
+  "say": "only",
+  "cue": "only",
+  "start": 17.22,
+  "end": 17.44,
+  "frame": 518
+ },
+ {
+  "i": 49,
+  "show": "about",
+  "say": "about",
+  "cue": "about",
+  "start": 17.44,
+  "end": 17.7,
+  "frame": 524
+ },
+ {
+  "i": 50,
+  "show": "1",
+  "say": "one",
+  "cue": "1",
+  "start": 17.7,
+  "end": 18.08,
+  "frame": 532
+ },
+ {
+  "i": 51,
+  "show": "out",
+  "say": "out",
+  "cue": "out",
+  "start": 18.08,
+  "end": 18.22,
+  "frame": 543
+ },
+ {
+  "i": 52,
+  "show": "of",
+  "say": "of",
+  "cue": "of#3",
+  "start": 18.22,
+  "end": 18.36,
+  "frame": 548
+ },
+ {
+  "i": 53,
+  "show": "10.",
+  "say": "ten.",
+  "cue": "10",
+  "start": 18.36,
+  "end": 18.68,
+  "frame": 552
+ },
+ {
+  "i": 54,
+  "show": "Add",
+  "say": "Add",
+  "cue": "add",
+  "start": 19.06,
+  "end": 19.3,
+  "frame": 573
+ },
+ {
+  "i": 55,
+  "show": "the",
+  "say": "the",
+  "cue": "the#3",
+  "start": 19.3,
+  "end": 19.46,
+  "frame": 580
+ },
+ {
+  "i": 56,
+  "show": "gas",
+  "say": "gas",
+  "cue": "gas#2",
+  "start": 19.46,
+  "end": 19.7,
+  "frame": 585
+ },
+ {
+  "i": 57,
+  "show": "around",
+  "say": "around",
+  "cue": "around",
+  "start": 19.7,
+  "end": 20.06,
+  "frame": 592
+ },
+ {
+  "i": 58,
+  "show": "galaxies,",
+  "say": "galaxies,",
+  "cue": "galaxies",
+  "start": 20.06,
+  "end": 20.6,
+  "frame": 603
+ },
+ {
+  "i": 59,
+  "show": "and",
+  "say": "and",
+  "cue": "and#3",
+  "start": 20.6,
+  "end": 21.04,
+  "frame": 619
+ },
+ {
+  "i": 60,
+  "show": "inside",
+  "say": "inside",
+  "cue": "inside",
+  "start": 21.04,
+  "end": 21.5,
+  "frame": 632
+ },
+ {
+  "i": 61,
+  "show": "giant",
+  "say": "giant",
+  "cue": "giant",
+  "start": 21.5,
+  "end": 21.96,
+  "frame": 646
+ },
+ {
+  "i": 62,
+  "show": "galaxy",
+  "say": "galaxy",
+  "cue": "galaxy",
+  "start": 21.96,
+  "end": 22.42,
+  "frame": 660
+ },
+ {
+  "i": 63,
+  "show": "groups.",
+  "say": "groups.",
+  "cue": "groups",
+  "start": 22.42,
+  "end": 22.88,
+  "frame": 674
+ },
+ {
+  "i": 64,
+  "show": "Still",
+  "say": "Still",
+  "cue": "still",
+  "start": 23.24,
+  "end": 23.64,
+  "frame": 698
+ },
+ {
+  "i": 65,
+  "show": "less",
+  "say": "less",
+  "cue": "less",
+  "start": 23.64,
+  "end": 23.88,
+  "frame": 710
+ },
+ {
+  "i": 66,
+  "show": "than",
+  "say": "than",
+  "cue": "than",
+  "start": 23.88,
+  "end": 24.18,
+  "frame": 717
+ },
+ {
+  "i": 67,
+  "show": "2",
+  "say": "two",
+  "cue": "2",
+  "start": 24.18,
+  "end": 24.44,
+  "frame": 726
+ },
+ {
+  "i": 68,
+  "show": "out",
+  "say": "out",
+  "cue": "out#2",
+  "start": 24.44,
+  "end": 24.6,
+  "frame": 734
+ },
+ {
+  "i": 69,
+  "show": "of",
+  "say": "of",
+  "cue": "of#4",
+  "start": 24.6,
+  "end": 24.74,
+  "frame": 739
+ },
+ {
+  "i": 70,
+  "show": "10.",
+  "say": "ten.",
+  "cue": "10#2",
+  "start": 24.74,
+  "end": 25.02,
+  "frame": 743
+ },
+ {
+  "i": 71,
+  "show": "Every",
+  "say": "Every",
+  "cue": "every#3",
+  "start": 25.42,
+  "end": 25.76,
+  "frame": 764
+ },
+ {
+  "i": 72,
+  "show": "other",
+  "say": "other",
+  "cue": "other",
+  "start": 25.76,
+  "end": 26.08,
+  "frame": 774
+ },
+ {
+  "i": 73,
+  "show": "trick",
+  "say": "trick",
+  "cue": "trick",
+  "start": 26.08,
+  "end": 26.38,
+  "frame": 783
+ },
+ {
+  "i": 74,
+  "show": "got",
+  "say": "got",
+  "cue": "got",
+  "start": 26.38,
+  "end": 26.64,
+  "frame": 792
+ },
+ {
+  "i": 75,
+  "show": "to",
+  "say": "to",
+  "cue": "to",
+  "start": 26.64,
+  "end": 26.82,
+  "frame": 800
+ },
+ {
+  "i": 76,
+  "show": "about",
+  "say": "about",
+  "cue": "about#2",
+  "start": 26.82,
+  "end": 27.06,
+  "frame": 806
+ },
+ {
+  "i": 77,
+  "show": "6",
+  "say": "six",
+  "cue": "6",
+  "start": 27.06,
+  "end": 27.44,
+  "frame": 813
+ },
+ {
+  "i": 78,
+  "show": "out",
+  "say": "out",
+  "cue": "out#3",
+  "start": 27.44,
+  "end": 27.64,
+  "frame": 824
+ },
+ {
+  "i": 79,
+  "show": "of",
+  "say": "of",
+  "cue": "of#5",
+  "start": 27.64,
+  "end": 27.76,
+  "frame": 830
+ },
+ {
+  "i": 80,
+  "show": "10.",
+  "say": "ten.",
+  "cue": "10#3",
+  "start": 27.76,
+  "end": 28.04,
+  "frame": 834
+ },
+ {
+  "i": 81,
+  "show": "The",
+  "say": "The",
+  "cue": "the#4",
+  "start": 28.04,
+  "end": 28.54,
+  "frame": 842
+ },
+ {
+  "i": 82,
+  "show": "rest",
+  "say": "rest",
+  "cue": "rest",
+  "start": 28.54,
+  "end": 28.92,
+  "frame": 857
+ },
+ {
+  "i": 83,
+  "show": "had",
+  "say": "had",
+  "cue": "had",
+  "start": 28.92,
+  "end": 29.28,
+  "frame": 869
+ },
+ {
+  "i": 84,
+  "show": "to",
+  "say": "to",
+  "cue": "to#2",
+  "start": 29.28,
+  "end": 29.44,
+  "frame": 879
+ },
+ {
+  "i": 85,
+  "show": "be",
+  "say": "be",
+  "cue": "be",
+  "start": 29.44,
+  "end": 29.58,
+  "frame": 884
+ },
+ {
+  "i": 86,
+  "show": "hiding",
+  "say": "hiding",
+  "cue": "hiding",
+  "start": 29.58,
+  "end": 29.82,
+  "frame": 888
+ },
+ {
+  "i": 87,
+  "show": "somewhere",
+  "say": "somewhere",
+  "cue": "somewhere",
+  "start": 29.82,
+  "end": 30.36,
+  "frame": 896
+ },
+ {
+  "i": 88,
+  "show": "we",
+  "say": "we",
+  "cue": "we#2",
+  "start": 30.36,
+  "end": 30.6,
+  "frame": 912
+ },
+ {
+  "i": 89,
+  "show": "couldn't",
+  "say": "couldn't",
+  "cue": "couldn't",
+  "start": 30.6,
+  "end": 30.92,
+  "frame": 919
+ },
+ {
+  "i": 90,
+  "show": "see.",
+  "say": "see.",
+  "cue": "see",
+  "start": 30.92,
+  "end": 31.24,
+  "frame": 929
+ },
+ {
+  "i": 91,
+  "show": "The",
+  "say": "The",
+  "cue": "the#5",
+  "start": 31.7,
+  "end": 31.76,
+  "frame": 952
+ },
+ {
+  "i": 92,
+  "show": "best",
+  "say": "best",
+  "cue": "best",
+  "start": 31.76,
+  "end": 32.04,
+  "frame": 954
+ },
+ {
+  "i": 93,
+  "show": "guess:",
+  "say": "guess:",
+  "cue": "guess",
+  "start": 32.04,
+  "end": 32.32,
+  "frame": 962
+ },
+ {
+  "i": 94,
+  "show": "super",
+  "say": "super",
+  "cue": "super",
+  "start": 32.76,
+  "end": 33.22,
+  "frame": 984
+ },
+ {
+  "i": 95,
+  "show": "hot",
+  "say": "hot",
+  "cue": "hot",
+  "start": 33.22,
+  "end": 33.46,
+  "frame": 998
+ },
+ {
+  "i": 96,
+  "show": "gas,",
+  "say": "gas,",
+  "cue": "gas#3",
+  "start": 33.46,
+  "end": 33.98,
+  "frame": 1005
+ },
+ {
+  "i": 97,
+  "show": "spread",
+  "say": "spread",
+  "cue": "spread",
+  "start": 33.98,
+  "end": 34.52,
+  "frame": 1020
+ },
+ {
+  "i": 98,
+  "show": "thin",
+  "say": "thin",
+  "cue": "thin",
+  "start": 34.52,
+  "end": 34.92,
+  "frame": 1037
+ },
+ {
+  "i": 99,
+  "show": "between",
+  "say": "between",
+  "cue": "between#2",
+  "start": 34.92,
+  "end": 35.34,
+  "frame": 1049
+ },
+ {
+  "i": 100,
+  "show": "galaxies.",
+  "say": "galaxies.",
+  "cue": "galaxies#2",
+  "start": 35.34,
+  "end": 35.88,
+  "frame": 1061
+ },
+ {
+  "i": 101,
+  "show": "So",
+  "say": "So",
+  "cue": "so#2",
+  "start": 36.44,
+  "end": 36.68,
+  "frame": 1094
+ },
+ {
+  "i": 102,
+  "show": "a",
+  "say": "a",
+  "cue": "a#2",
+  "start": 36.68,
+  "end": 36.86,
+  "frame": 1101
+ },
+ {
+  "i": 103,
+  "show": "team",
+  "say": "team",
+  "cue": "team",
+  "start": 36.86,
+  "end": 37.1,
+  "frame": 1107
+ },
+ {
+  "i": 104,
+  "show": "aimed",
+  "say": "aimed",
+  "cue": "aimed",
+  "start": 37.1,
+  "end": 37.42,
+  "frame": 1114
+ },
+ {
+  "i": 105,
+  "show": "an",
+  "say": "an",
+  "cue": "an",
+  "start": 37.42,
+  "end": 37.6,
+  "frame": 1124
+ },
+ {
+  "i": 106,
+  "show": "X-ray",
+  "say": "X-ray",
+  "cue": "x-ray",
+  "start": 37.6,
+  "end": 38.02,
+  "frame": 1129
+ },
+ {
+  "i": 107,
+  "show": "telescope",
+  "say": "telescope",
+  "cue": "telescope",
+  "start": 38.02,
+  "end": 38.56,
+  "frame": 1142
+ },
+ {
+  "i": 108,
+  "show": "at",
+  "say": "at",
+  "cue": "at",
+  "start": 38.56,
+  "end": 38.86,
+  "frame": 1158
+ },
+ {
+  "i": 109,
+  "show": "a",
+  "say": "a",
+  "cue": "a#3",
+  "start": 38.86,
+  "end": 39.04,
+  "frame": 1167
+ },
+ {
+  "i": 110,
+  "show": "bright",
+  "say": "bright",
+  "cue": "bright",
+  "start": 39.04,
+  "end": 39.26,
+  "frame": 1172
+ },
+ {
+  "i": 111,
+  "show": "light,",
+  "say": "light,",
+  "cue": "light",
+  "start": 39.26,
+  "end": 39.66,
+  "frame": 1179
+ },
+ {
+  "i": 112,
+  "show": "far",
+  "say": "far",
+  "cue": "far",
+  "start": 39.66,
+  "end": 40.08,
+  "frame": 1191
+ },
+ {
+  "i": 113,
+  "show": "away.",
+  "say": "away.",
+  "cue": "away",
+  "start": 40.08,
+  "end": 40.5,
+  "frame": 1203
+ },
+ {
+  "i": 114,
+  "show": "They",
+  "say": "They",
+  "cue": "they",
+  "start": 40.82,
+  "end": 41.04,
+  "frame": 1226
+ },
+ {
+  "i": 115,
+  "show": "stared",
+  "say": "stared",
+  "cue": "stared",
+  "start": 41.04,
+  "end": 41.4,
+  "frame": 1232
+ },
+ {
+  "i": 116,
+  "show": "for",
+  "say": "for",
+  "cue": "for",
+  "start": 41.4,
+  "end": 41.68,
+  "frame": 1243
+ },
+ {
+  "i": 117,
+  "show": "18",
+  "say": "eighteen",
+  "cue": "18",
+  "start": 41.68,
+  "end": 42.26,
+  "frame": 1251
+ },
+ {
+  "i": 118,
+  "show": "days,",
+  "say": "days,",
+  "cue": "days",
+  "start": 42.26,
+  "end": 42.7,
+  "frame": 1269
+ },
+ {
+  "i": 119,
+  "show": "a",
+  "say": "a",
+  "cue": "a#4",
+  "start": 42.98,
+  "end": 43.16,
+  "frame": 1290
+ },
+ {
+  "i": 120,
+  "show": "new",
+  "say": "new",
+  "cue": "new",
+  "start": 43.16,
+  "end": 43.34,
+  "frame": 1296
+ },
+ {
+  "i": 121,
+  "show": "record.",
+  "say": "record.",
+  "cue": "record",
+  "start": 43.34,
+  "end": 43.72,
+  "frame": 1301
+ },
+ {
+  "i": 122,
+  "show": "Its",
+  "say": "Its",
+  "cue": "its",
+  "start": 44.12,
+  "end": 44.3,
+  "frame": 1325
+ },
+ {
+  "i": 123,
+  "show": "light",
+  "say": "light",
+  "cue": "light#2",
+  "start": 44.3,
+  "end": 44.62,
+  "frame": 1330
+ },
+ {
+  "i": 124,
+  "show": "passed",
+  "say": "passed",
+  "cue": "passed",
+  "start": 44.62,
+  "end": 45.0,
+  "frame": 1340
+ },
+ {
+  "i": 125,
+  "show": "through",
+  "say": "through",
+  "cue": "through",
+  "start": 45.0,
+  "end": 45.3,
+  "frame": 1351
+ },
+ {
+  "i": 126,
+  "show": "the",
+  "say": "the",
+  "cue": "the#6",
+  "start": 45.3,
+  "end": 45.46,
+  "frame": 1360
+ },
+ {
+  "i": 127,
+  "show": "hot",
+  "say": "hot",
+  "cue": "hot#2",
+  "start": 45.46,
+  "end": 45.7,
+  "frame": 1365
+ },
+ {
+  "i": 128,
+  "show": "gas",
+  "say": "gas",
+  "cue": "gas#4",
+  "start": 45.7,
+  "end": 46.02,
+  "frame": 1372
+ },
+ {
+  "i": 129,
+  "show": "on",
+  "say": "on",
+  "cue": "on",
+  "start": 46.02,
+  "end": 46.24,
+  "frame": 1382
+ },
+ {
+  "i": 130,
+  "show": "its",
+  "say": "its",
+  "cue": "its#2",
+  "start": 46.24,
+  "end": 46.36,
+  "frame": 1388
+ },
+ {
+  "i": 131,
+  "show": "way",
+  "say": "way",
+  "cue": "way",
+  "start": 46.36,
+  "end": 46.56,
+  "frame": 1392
+ },
+ {
+  "i": 132,
+  "show": "to",
+  "say": "to",
+  "cue": "to#3",
+  "start": 46.56,
+  "end": 46.7,
+  "frame": 1398
+ },
+ {
+  "i": 133,
+  "show": "us.",
+  "say": "us.",
+  "cue": "us",
+  "start": 46.7,
+  "end": 47.02,
+  "frame": 1402
+ },
+ {
+  "i": 134,
+  "show": "Oxygen",
+  "say": "Oxygen",
+  "cue": "oxygen",
+  "start": 47.38,
+  "end": 47.82,
+  "frame": 1422
+ },
+ {
+  "i": 135,
+  "show": "in",
+  "say": "in",
+  "cue": "in",
+  "start": 47.82,
+  "end": 47.94,
+  "frame": 1436
+ },
+ {
+  "i": 136,
+  "show": "the",
+  "say": "the",
+  "cue": "the#7",
+  "start": 47.94,
+  "end": 48.08,
+  "frame": 1439
+ },
+ {
+  "i": 137,
+  "show": "gas",
+  "say": "gas",
+  "cue": "gas#5",
+  "start": 48.08,
+  "end": 48.4,
+  "frame": 1443
+ },
+ {
+  "i": 138,
+  "show": "left",
+  "say": "left",
+  "cue": "left",
+  "start": 48.4,
+  "end": 48.64,
+  "frame": 1453
+ },
+ {
+  "i": 139,
+  "show": "a",
+  "say": "a",
+  "cue": "a#5",
+  "start": 48.64,
+  "end": 48.84,
+  "frame": 1460
+ },
+ {
+  "i": 140,
+  "show": "mark",
+  "say": "mark",
+  "cue": "mark",
+  "start": 48.84,
+  "end": 49.06,
+  "frame": 1466
+ },
+ {
+  "i": 141,
+  "show": "in",
+  "say": "in",
+  "cue": "in#2",
+  "start": 49.06,
+  "end": 49.26,
+  "frame": 1473
+ },
+ {
+  "i": 142,
+  "show": "the",
+  "say": "the",
+  "cue": "the#8",
+  "start": 49.26,
+  "end": 49.38,
+  "frame": 1479
+ },
+ {
+  "i": 143,
+  "show": "light,",
+  "say": "light,",
+  "cue": "light#3",
+  "start": 49.38,
+  "end": 49.68,
+  "frame": 1482
+ },
+ {
+  "i": 144,
+  "show": "like",
+  "say": "like",
+  "cue": "like",
+  "start": 49.8,
+  "end": 49.98,
+  "frame": 1495
+ },
+ {
+  "i": 145,
+  "show": "a",
+  "say": "a",
+  "cue": "a#6",
+  "start": 49.98,
+  "end": 50.1,
+  "frame": 1500
+ },
+ {
+  "i": 146,
+  "show": "fingerprint.",
+  "say": "fingerprint.",
+  "cue": "fingerprint",
+  "start": 50.1,
+  "end": 50.52,
+  "frame": 1504
+ },
+ {
+  "i": 147,
+  "show": "And",
+  "say": "And",
+  "cue": "and#4",
+  "start": 50.96,
+  "end": 51.12,
+  "frame": 1530
+ },
+ {
+  "i": 148,
+  "show": "it",
+  "say": "it",
+  "cue": "it#2",
+  "start": 51.12,
+  "end": 51.22,
+  "frame": 1535
+ },
+ {
+  "i": 149,
+  "show": "showed",
+  "say": "showed",
+  "cue": "showed",
+  "start": 51.22,
+  "end": 51.48,
+  "frame": 1538
+ },
+ {
+  "i": 150,
+  "show": "up",
+  "say": "up",
+  "cue": "up",
+  "start": 51.48,
+  "end": 51.78,
+  "frame": 1545
+ },
+ {
+  "i": 151,
+  "show": "not",
+  "say": "not",
+  "cue": "not",
+  "start": 51.78,
+  "end": 52.04,
+  "frame": 1554
+ },
+ {
+  "i": 152,
+  "show": "once,",
+  "say": "once,",
+  "cue": "once",
+  "start": 52.04,
+  "end": 52.5,
+  "frame": 1562
+ },
+ {
+  "i": 153,
+  "show": "but",
+  "say": "but",
+  "cue": "but#2",
+  "start": 52.78,
+  "end": 52.94,
+  "frame": 1584
+ },
+ {
+  "i": 154,
+  "show": "twice.",
+  "say": "twice.",
+  "cue": "twice",
+  "start": 52.94,
+  "end": 53.32,
+  "frame": 1589
+ },
+ {
+  "i": 155,
+  "show": "Then",
+  "say": "Then",
+  "cue": "then",
+  "start": 53.32,
+  "end": 54.2,
+  "frame": 1601
+ },
+ {
+  "i": 156,
+  "show": "in",
+  "say": "in",
+  "cue": "in#3",
+  "start": 54.38,
+  "end": 54.52,
+  "frame": 1632
+ },
+ {
+  "i": 157,
+  "show": "2020,",
+  "say": "twenty-twenty,",
+  "cue": "2020",
+  "start": 54.52,
+  "end": 55.12,
+  "frame": 1637
+ },
+ {
+  "i": 158,
+  "show": "scientists",
+  "say": "scientists",
+  "cue": "scientists#2",
+  "start": 55.66,
+  "end": 56.02,
+  "frame": 1671
+ },
+ {
+  "i": 159,
+  "show": "weighed",
+  "say": "weighed",
+  "cue": "weighed",
+  "start": 56.02,
+  "end": 56.38,
+  "frame": 1682
+ },
+ {
+  "i": 160,
+  "show": "the",
+  "say": "the",
+  "cue": "the#9",
+  "start": 56.38,
+  "end": 56.58,
+  "frame": 1692
+ },
+ {
+  "i": 161,
+  "show": "gas",
+  "say": "gas",
+  "cue": "gas#6",
+  "start": 56.58,
+  "end": 56.84,
+  "frame": 1698
+ },
+ {
+  "i": 162,
+  "show": "a",
+  "say": "a",
+  "cue": "a#7",
+  "start": 56.84,
+  "end": 57.08,
+  "frame": 1706
+ },
+ {
+  "i": 163,
+  "show": "whole",
+  "say": "whole",
+  "cue": "whole",
+  "start": 57.08,
+  "end": 57.4,
+  "frame": 1713
+ },
+ {
+  "i": 164,
+  "show": "new",
+  "say": "new",
+  "cue": "new#2",
+  "start": 57.4,
+  "end": 57.66,
+  "frame": 1723
+ },
+ {
+  "i": 165,
+  "show": "way.",
+  "say": "way.",
+  "cue": "way#2",
+  "start": 57.66,
+  "end": 58.02,
+  "frame": 1731
+ },
+ {
+  "i": 166,
+  "show": "They",
+  "say": "They",
+  "cue": "they#2",
+  "start": 58.34,
+  "end": 58.46,
+  "frame": 1751
+ },
+ {
+  "i": 167,
+  "show": "used",
+  "say": "used",
+  "cue": "used",
+  "start": 58.46,
+  "end": 58.76,
+  "frame": 1755
+ },
+ {
+  "i": 168,
+  "show": "quick",
+  "say": "quick",
+  "cue": "quick",
+  "start": 58.76,
+  "end": 59.08,
+  "frame": 1764
+ },
+ {
+  "i": 169,
+  "show": "radio",
+  "say": "radio",
+  "cue": "radio",
+  "start": 59.08,
+  "end": 59.54,
+  "frame": 1773
+ },
+ {
+  "i": 170,
+  "show": "flashes",
+  "say": "flashes",
+  "cue": "flashes",
+  "start": 59.54,
+  "end": 59.9,
+  "frame": 1787
+ },
+ {
+  "i": 171,
+  "show": "from",
+  "say": "from",
+  "cue": "from",
+  "start": 59.9,
+  "end": 60.22,
+  "frame": 1798
+ },
+ {
+  "i": 172,
+  "show": "far",
+  "say": "far",
+  "cue": "far#2",
+  "start": 60.22,
+  "end": 60.54,
+  "frame": 1808
+ },
+ {
+  "i": 173,
+  "show": "away.",
+  "say": "away.",
+  "cue": "away#2",
+  "start": 60.54,
+  "end": 60.9,
+  "frame": 1817
+ },
+ {
+  "i": 174,
+  "show": "The",
+  "say": "The",
+  "cue": "the#10",
+  "start": 61.24,
+  "end": 61.4,
+  "frame": 1838
+ },
+ {
+  "i": 175,
+  "show": "more",
+  "say": "more",
+  "cue": "more",
+  "start": 61.4,
+  "end": 61.66,
+  "frame": 1843
+ },
+ {
+  "i": 176,
+  "show": "gas",
+  "say": "gas",
+  "cue": "gas#7",
+  "start": 61.66,
+  "end": 61.96,
+  "frame": 1851
+ },
+ {
+  "i": 177,
+  "show": "a",
+  "say": "a",
+  "cue": "a#8",
+  "start": 61.96,
+  "end": 62.16,
+  "frame": 1860
+ },
+ {
+  "i": 178,
+  "show": "flash",
+  "say": "flash",
+  "cue": "flash",
+  "start": 62.16,
+  "end": 62.44,
+  "frame": 1866
+ },
+ {
+  "i": 179,
+  "show": "passes",
+  "say": "passes",
+  "cue": "passes",
+  "start": 62.44,
+  "end": 62.86,
+  "frame": 1874
+ },
+ {
+  "i": 180,
+  "show": "through,",
+  "say": "through,",
+  "cue": "through#2",
+  "start": 62.86,
+  "end": 63.2,
+  "frame": 1887
+ },
+ {
+  "i": 181,
+  "show": "the",
+  "say": "the",
+  "cue": "the#11",
+  "start": 63.44,
+  "end": 63.56,
+  "frame": 1904
+ },
+ {
+  "i": 182,
+  "show": "more",
+  "say": "more",
+  "cue": "more#2",
+  "start": 63.56,
+  "end": 63.82,
+  "frame": 1908
+ },
+ {
+  "i": 183,
+  "show": "it",
+  "say": "it",
+  "cue": "it#3",
+  "start": 63.82,
+  "end": 63.96,
+  "frame": 1916
+ },
+ {
+  "i": 184,
+  "show": "gets",
+  "say": "gets",
+  "cue": "gets",
+  "start": 63.96,
+  "end": 64.14,
+  "frame": 1920
+ },
+ {
+  "i": 185,
+  "show": "spread",
+  "say": "spread",
+  "cue": "spread#2",
+  "start": 64.14,
+  "end": 64.48,
+  "frame": 1925
+ },
+ {
+  "i": 186,
+  "show": "out.",
+  "say": "out.",
+  "cue": "out#4",
+  "start": 64.48,
+  "end": 64.78,
+  "frame": 1935
+ },
+ {
+  "i": 187,
+  "show": "Just",
+  "say": "Just",
+  "cue": "just",
+  "start": 65.2,
+  "end": 65.44,
+  "frame": 1957
+ },
+ {
+  "i": 188,
+  "show": "6",
+  "say": "six",
+  "cue": "6#2",
+  "start": 65.44,
+  "end": 65.84,
+  "frame": 1964
+ },
+ {
+  "i": 189,
+  "show": "flashes",
+  "say": "flashes",
+  "cue": "flashes#2",
+  "start": 65.84,
+  "end": 66.4,
+  "frame": 1976
+ },
+ {
+  "i": 190,
+  "show": "found",
+  "say": "found",
+  "cue": "found",
+  "start": 66.4,
+  "end": 66.76,
+  "frame": 1993
+ },
+ {
+  "i": 191,
+  "show": "all",
+  "say": "all",
+  "cue": "all#2",
+  "start": 66.76,
+  "end": 67.14,
+  "frame": 2004
+ },
+ {
+  "i": 192,
+  "show": "of",
+  "say": "of",
+  "cue": "of#6",
+  "start": 67.14,
+  "end": 67.32,
+  "frame": 2015
+ },
+ {
+  "i": 193,
+  "show": "the",
+  "say": "the",
+  "cue": "the#12",
+  "start": 67.32,
+  "end": 67.42,
+  "frame": 2021
+ },
+ {
+  "i": 194,
+  "show": "missing",
+  "say": "missing",
+  "cue": "missing#2",
+  "start": 67.42,
+  "end": 67.66,
+  "frame": 2024
+ },
+ {
+  "i": 195,
+  "show": "stuff.",
+  "say": "stuff.",
+  "cue": "stuff#2",
+  "start": 67.66,
+  "end": 68.06,
+  "frame": 2031
+ },
+ {
+  "i": 196,
+  "show": "It",
+  "say": "It",
+  "cue": "it#4",
+  "start": 68.5,
+  "end": 68.66,
+  "frame": 2056
+ },
+ {
+  "i": 197,
+  "show": "never",
+  "say": "never",
+  "cue": "never",
+  "start": 68.66,
+  "end": 68.94,
+  "frame": 2061
+ },
+ {
+  "i": 198,
+  "show": "went",
+  "say": "went",
+  "cue": "went#2",
+  "start": 68.94,
+  "end": 69.22,
+  "frame": 2069
+ },
+ {
+  "i": 199,
+  "show": "missing.",
+  "say": "missing.",
+  "cue": "missing#3",
+  "start": 69.22,
+  "end": 69.6,
+  "frame": 2078
+ },
+ {
+  "i": 200,
+  "show": "It",
+  "say": "It",
+  "cue": "it#5",
+  "start": 69.98,
+  "end": 70.1,
+  "frame": 2100
+ },
+ {
+  "i": 201,
+  "show": "was",
+  "say": "was",
+  "cue": "was#2",
+  "start": 70.1,
+  "end": 70.22,
+  "frame": 2104
+ },
+ {
+  "i": 202,
+  "show": "hiding",
+  "say": "hiding",
+  "cue": "hiding#2",
+  "start": 70.22,
+  "end": 70.58,
+  "frame": 2108
+ },
+ {
+  "i": 203,
+  "show": "between",
+  "say": "between",
+  "cue": "between#3",
+  "start": 70.58,
+  "end": 71.16,
+  "frame": 2118
+ },
+ {
+  "i": 204,
+  "show": "the",
+  "say": "the",
+  "cue": "the#13",
+  "start": 71.16,
+  "end": 71.4,
+  "frame": 2136
+ },
+ {
+  "i": 205,
+  "show": "galaxies.",
+  "say": "galaxies.",
+  "cue": "galaxies#3",
+  "start": 71.4,
+  "end": 71.8,
+  "frame": 2143
+ }
+]
