@@ -116,7 +116,7 @@ SCENES = [
          pops=[(16, "Oxygen", "an oxygen atom with a face pops onto the gas thread"),
                (16, "mark", "one dark line appears in the rainbow bar; camera zooms in on it"),
                (16, "fingerprint.", "the line curls into a fingerprint swirl; white tag 'oxygen was here!'")]),
-    dict(start=(17, "And"), kind="night", function="the clue, again",
+    dict(start=(17, "And"), kind="space", function="the clue, again",
          shows="Camera pans along the beam to a second gas thread further on.",
          pops=[(17, "once,", "first dark line flashes"),
                (17, "twice.", "second oxygen atom pops on; second dark line appears; green pill 'x2'")]),

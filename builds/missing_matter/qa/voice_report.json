@@ -1,22 +1,22 @@
 {
  "file": "audio/voice.wav",
- "duration": 72.77,
+ "duration": 65.91,
  "first_word": 0.0,
- "last_word_end": 71.8,
+ "last_word_end": 64.94,
  "tail_after_last_word": 0.97,
  "words": 206,
- "wpm": 172.1,
+ "wpm": 190.3,
  "heard_words": 207,
  "mismatches": [
-  "replace: script [X-ray] vs heard [X -ray] at 37.6 s"
+  "replace: script [X-ray] vs heard [X -ray] at 34.02 s"
  ],
  "longest_gaps": [
-  "0.58s after 'go?' before 'First,'",
-  "0.56s after 'galaxies.' before 'So'",
-  "0.54s after '2020,' before 'scientists'",
-  "0.52s after 'gone.' before 'So'",
-  "0.50s after 'missing.' before 'It's'",
-  "0.46s after 'see.' before 'The'"
+  "0.68s after 'galaxies.' before 'So'",
+  "0.54s after 'twice.' before 'Then'",
+  "0.52s after 'guess:' before 'super'",
+  "0.50s after 'go?' before 'First,'",
+  "0.48s after 'groups.' before 'Still'",
+  "0.48s after 'gone.' before 'So'"
  ],
- "heard_text": "Half of all normal stuff went missing. It's what you, your dog, and every star are made of. The Big Bang made a known amount, but when we looked, half was gone. So where did it go? First, scientists counted every star and the gas between them. That's only about 1 out of 10. Add the gas around galaxies and inside giant galaxy groups, still less than 2 out of 10. Every other trick got to about 6 out of 10. The rest had to be hiding somewhere we couldn't see. The best guess? Super -hot gas spread thin between galaxies. So a team aimed an X -ray telescope at a bright light far away. They stared for 18 days, a new record. Its light passed through the hot gas on its way to us. Oxygen in the gas left a mark in the light, like a fingerprint. And it showed up not once, but twice. Then, in 2020, scientists weighed the gas a whole new way. They used quick radio flashes from far away. The more gas a flash passes through, the more it gets spread out. Just six flashes found all of the missing stuff. It never went missing. It was hiding between the galaxies."
+ "heard_text": "Half of all normal stuff went missing. It's what you, your dog, and every star are made of. The Big Bang made a known amount, but when we looked, half was gone. So where did it go? First, scientists counted every star and the gas between them. That's only about 1 out of 10. Add the gas around galaxies and inside giant galaxy groups. Still less than 2 out of 10. Every other trick got to about 6 out of 10. The rest had to be hiding somewhere we couldn't see. The best guess? Super -hot gas spread thin between galaxies. So a team aimed an X -ray telescope at a bright light far away. They stared for 18 days, a new record. Its light passed through the hot gas on its way to us. Oxygen in the gas left a mark in the light, like a fingerprint, and it showed up not once but twice. Then in 2020, scientists weighed the gas a whole new way. They used quick radio flashes from far away. The more gas a flash passes through, the more it gets spread out. Just six flashes found all of the missing stuff. It never went missing. It was hiding between the galaxies."
 }

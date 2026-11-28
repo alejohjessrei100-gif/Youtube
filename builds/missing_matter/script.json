@@ -2349,10 +2349,10 @@
       "id": 17,
       "start_word": 147,
       "start_cue": "and#4",
-      "kind": "night",
+      "kind": "space",
       "gradient": [
-        "#4997f3",
-        "#0c0335"
+        "#0b0231",
+        "#210974"
       ],
       "function": "the clue, again",
       "shows": "Camera pans along the beam to a second gas thread further on.",

@@ -1,0 +1,5 @@
+music: none (music/ is empty)
+effects: none
+first sound at 0.084 s
+loudnorm type: dynamic
+measured: {'integrated_LUFS': -14.2, 'true_peak_dBTP': -1.0}
