@@ -7,6 +7,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument("out"); ap.add_argument("imgs", nargs="+")
 ap.add_argument("--crop", action="store_true"); ap.add_argument("--cols", type=int, default=6)
 ap.add_argument("--width", type=int, default=300); ap.add_argument("--caption", action="store_true")
+ap.add_argument("--step", type=float, default=0); ap.add_argument("--start", type=int, default=0)
 a = ap.parse_args()
 tw = a.width; th = int(tw * 1920 / 1080); pad = 36
 rows = (len(a.imgs) + a.cols - 1) // a.cols
@@ -24,6 +25,10 @@ for i, p in enumerate(a.imgs):
     sheet.paste(im, (x, y + pad))
     m = re.search(r"(\d+)", os.path.basename(p))
     fr = int(m.group(1)) if m else 0
-    d.text((x + 6, y + 6), f"#{i+1}  f{fr}  {(fr-1)/30:.2f}s", fill=(255, 255, 255), font=font)
+    if a.step:
+        tt = (a.start + i) * a.step
+        d.text((x + 6, y + 6), f"#{a.start+i+1}  {tt:.1f}s", fill=(255, 255, 255), font=font)
+    else:
+        d.text((x + 6, y + 6), f"#{i+1}  f{fr}  {(fr-1)/30:.2f}s", fill=(255, 255, 255), font=font)
 sheet.save(a.out, quality=88)
 print(a.out, sheet.size)

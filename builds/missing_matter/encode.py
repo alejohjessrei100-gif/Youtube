@@ -50,10 +50,15 @@ def caption_layer(text, w, h, size, cy_frac):
     tw_, th_ = bb[2] - bb[0], bb[3] - bb[1]
     x = (w - tw_) / 2 - bb[0]
     y = h * cy_frac - th_ / 2 - bb[1]
-    sh = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-    ImageDraw.Draw(sh).text((x, y + 3), text, font=ft, fill=(11, 2, 49, 230))
-    sh = sh.filter(ImageFilter.GaussianBlur(size * .14))
-    layer = Image.alpha_composite(sh, layer)
+    # soft dark shadow in two layers (wide glow + tight drop) so white reads on light scenes too
+    wide = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    ImageDraw.Draw(wide).text((x, y + 2), text, font=ft, fill=(11, 2, 49, 255), stroke_width=int(size * .12),
+                              stroke_fill=(11, 2, 49, 255))
+    wide = wide.filter(ImageFilter.GaussianBlur(size * .22))
+    tight = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    ImageDraw.Draw(tight).text((x, y + 3), text, font=ft, fill=(11, 2, 49, 235))
+    tight = tight.filter(ImageFilter.GaussianBlur(size * .06))
+    layer = Image.alpha_composite(Image.alpha_composite(Image.alpha_composite(layer, wide), wide), tight)
     ImageDraw.Draw(layer).text((x, y), text, font=ft, fill=(255, 255, 255, 255))
     return layer
 
@@ -102,14 +107,15 @@ def main():
     os.makedirs("out", exist_ok=True)
     a = "audio/mix.wav"
     out916 = f"out/{slug}_9x16.mp4"
-    pipe(raw_in(1080, 1920) + ["-i", a, "-map", "0:v", "-map", "1:a", "-vf", VF, "-c:v", "libx264", "-preset", "slow",
+    if "--only78" not in sys.argv:
+      pipe(raw_in(1080, 1920) + ["-i", a, "-map", "0:v", "-map", "1:a", "-vf", VF, "-c:v", "libx264", "-preset", "slow",
                                "-crf", "17", "-profile:v", "high", *TAGS, "-c:a", "aac", "-b:a", "192k",
                                "-t", f"{dur:.3f}", "-movflags", "+faststart", out916], frame916)
-    print("wrote", out916, os.path.getsize(out916))
+      print("wrote", out916, os.path.getsize(out916))
 
     out78 = f"out/{slug}_x_7x8.mp4"
     abr = 128
-    vbr = int((9.4 * 1024 * 1024 * 8 / dur) / 1000) - abr
+    vbr = int((9.2e6 * 8 / dur) / 1000) - abr  # aim ~9.2 MB, safely under 10 MB
     plog = "qa/x264_2pass"
     pipe(raw_in(1008, 1152) + ["-vf", VF, "-c:v", "libx264", "-preset", "slow", "-b:v", f"{vbr}k", "-pass", "1",
                                "-passlogfile", plog, *TAGS, "-an", "-f", "null", "/dev/null"], frame78)

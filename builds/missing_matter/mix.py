@@ -5,7 +5,7 @@
   15 dB under in the last third.
 - Effects: none (no ElevenLabs key; Mixkit could not be fetched). sfx/ cues would go here.
 - First sound at 0.04 s or later.
-- Master to -14 LUFS, true peak -1 dBTP (ffmpeg loudnorm, two passes), then measured with ebur128.
+- Master to -14 LUFS with a gain + peak limiter at -2.5 dBFS (headroom so AAC stays under -1 dBTP), measured with ebur128.
 """
 import glob, json, re, subprocess, sys
 import numpy as np
@@ -61,18 +61,18 @@ def main():
         notes.append("padded start to 0.04 s")
     sf.write("audio/premaster.wav", out, SR, subtype="FLOAT")
 
-    # loudnorm pass 1
-    p1 = subprocess.run(["ffmpeg", "-hide_banner", "-i", "audio/premaster.wav", "-af",
-                         "loudnorm=I=-14:TP=-1:LRA=11:print_format=json", "-f", "null", "-"],
-                        capture_output=True, text=True).stderr
-    js = json.loads(p1[p1.rindex("{"):p1.rindex("}") + 1])
-    af = (f"loudnorm=I=-14:TP=-1:LRA=11:measured_I={js['input_i']}:measured_TP={js['input_tp']}:"
-          f"measured_LRA={js['input_lra']}:measured_thresh={js['input_thresh']}:offset={js['target_offset']}:"
-          f"linear=true:print_format=json")
-    p2 = subprocess.run(["ffmpeg", "-hide_banner", "-y", "-i", "audio/premaster.wav", "-af", af,
-                         "-ar", str(SR), "-c:a", "pcm_s16le", "audio/mix.wav"], capture_output=True, text=True).stderr
-    js2 = json.loads(p2[p2.rindex("{"):p2.rindex("}") + 1])
-    notes.append(f"loudnorm type: {js2.get('normalization_type')}")
+    # master: gain + peak limiter (-2.5 dBFS, headroom so AAC stays under -1 dBTP),
+    # gain adjusted until integrated loudness is -14.0 LUFS
+    g = -14.0 - measure("audio/premaster.wav")["integrated_LUFS"]
+    for it in range(4):
+        af = f"volume={g:.2f}dB,alimiter=limit=0.75:attack=1:release=60:level=false"
+        subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", "audio/premaster.wav", "-af", af,
+                        "-ar", str(SR), "-c:a", "pcm_s16le", "audio/mix.wav"], check=True)
+        m = measure("audio/mix.wav")
+        notes.append(f"pass {it + 1}: gain {g:+.2f} dB -> {m}")
+        if abs(m["integrated_LUFS"] + 14.0) <= .1:
+            break
+        g += -14.0 - m["integrated_LUFS"]
     meas = measure("audio/mix.wav")
     notes.append(f"measured: {meas}")
     open("qa/mix_report.txt", "w").write("\n".join(notes) + "\n")

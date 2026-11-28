@@ -518,7 +518,7 @@ SCENES[2] = (f, lt, S, t) => {
   const twk = (x, y, n, sd) => { const r = rng(sd); let s = ''; for (let i = 0; i < n; i++) { const px = x + (r() - .5) * 180, py = y + (r() - .5) * 300, ph = r() * 6; s += sparkle(px, py, 10 + 8 * Math.sin(t * 5 + ph), i % 2 ? C.cyan : C.lemon, 0, .9); } return s; };
   w += twk(420, 1000, 12, 3);
   const ds = popS(f, S.p[0]);
-  if (ds > 0) w += `<g transform="translate(760,1180) scale(${n2(ds)}) translate(-760,-1180)">${dog(760, 1180, .95, t)}</g>` + twk(740, 1200, 6, 4);
+  if (ds > 0) w += `<g transform="translate(760,1100) scale(${n2(ds)}) translate(-760,-1100)">${dog(760, 1100, .95, t)}</g>` + twk(740, 1120, 6, 4);
   const ss = popS(f, S.p[1]);
   if (ss > 0) w += `<g transform="translate(770,560) scale(${n2(ss)}) translate(-770,-560)">${starChar(770, 560, 110, { mood: 'grin', look: [-.6, .3] })}</g>` + twk(770, 560, 5, 5);
   return { world: cam(w, lt, S.dur, { z0: 1, z1: 1.07 }), hud: '' };
@@ -543,15 +543,15 @@ SCENES[4] = (f, lt, S, t) => {
   let w = jar(560, 660, 380, 640, 1, { seed: 33, vanish: { from: .5, p: vp } });
   if (vp > 0 && vp < 1) { const r = rng(44); for (let i = 0; i < 10; i++) w += sparkle(400 + r() * 320, 680 + r() * 300, 20 * (1 - vp), '#fff', 0, 1 - vp); }
   const mood = f >= S.p[0] ? 'shocked' : 'worried';
-  w += person(220, 1000, .95, { mood, ra: 120, la: 15, look: [1, -.4], shirt: C.teal });
-  w += magnifier(500, 935, 60, 135);
+  w += person(220, 900, .95, { mood, ra: 120, la: 15, look: [1, -.4], shirt: C.teal });
+  w += magnifier(500, 835, 60, 135);
   const hud = pill(560, 520, 'HALF GONE!', C.red, popS(f, S.p[0]), 64);
   return { world: cam(w, lt, S.dur, { z0: 1, z1: 1.06, cy: 960 }), hud };
 };
 SCENES[5] = (f, lt, S, t) => {
   let w = starField(505, 70, t) + glow(540, 1000, 420, 'violet', .5);
-  w += jar(860, 980, 170, 300, .5, { seed: 33, marks: false });
-  w += person(470, 860, 1.4, { mood: 'shocked', la: 150, ra: 150, look: [1, -.6] });
+  w += jar(860, 900, 170, 300, .5, { seed: 33, marks: false });
+  w += person(470, 730, 1.4, { mood: 'shocked', la: 150, ra: 150, look: [1, -.6] });
   const hud = bubble(540, 470, 'So where did it go?', popS(f, S.p[0], 8), 62, -1);
   return { world: cam(w, lt, S.dur, { z0: 1, z1: 1.16, cy: 900 }), hud };
 };
@@ -655,7 +655,7 @@ SCENES[14] = (f, lt, S, t) => {
   w += `<rect x="140" y="700" width="800" height="330" rx="110" fill="${C.indigo}"/><rect x="140" y="700" width="800" height="250" rx="110" fill="${C.violet}" opacity=".55"/>`;
   w += objEyes(540 + strain, 860, 3.4, { look: [1, -.2], iris: .74 }) + mouth(540, 975, 3, 'focus', C.ink);
   const n = f < S.p[0] ? 0 : Math.min(18, 1 + Math.floor((f - S.p[0]) / 1.6));
-  const hud = (n > 0 ? orangeLabel(540, 1200, String(n), 'DAYS', popS(f, S.p[0]), 110) : '') + pill(560, 610, 'NEW RECORD!', C.red, popS(f, S.p[1], 9), 66);
+  const hud = (n > 0 ? orangeLabel(540, 1090, String(n), 'DAYS', popS(f, S.p[0]), 110) : '') + pill(560, 610, 'NEW RECORD!', C.red, popS(f, S.p[1], 9), 66);
   return { world: cam(w, lt, S.dur, { z0: 1.06, z1: 1.0, cy: 880 }), hud };
 };
 SCENES[15] = (f, lt, S, t) => {
@@ -679,7 +679,7 @@ SCENES[16] = (f, lt, S, t) => {
   const zc = 540 - 440 + LX * 880;
   const z = f >= S.p[1] ? lerp(1, 1.35, easeInOut(clamp((f - S.p[1]) / 30))) : 1;
   const world = `<g transform="translate(${n2(zc)},1080) scale(${n2(z)}) translate(${n2(-zc)},-1080)">${w}</g>`;
-  const hud = tag(540, 1330, 'oxygen was here!', popS(f, S.p[2]), 50);
+  const hud = tag(540, 1210, 'oxygen was here!', popS(f, S.p[2]), 50);
   return { world: cam(world, lt, S.dur, { z0: 1, z1: 1.02 }), hud };
 };
 SCENES[17] = (f, lt, S, t) => {
@@ -698,7 +698,7 @@ SCENES[18] = (f, lt, S, t) => {
   let w = starField(1818, 130, t) + glow(540, 1050, 480, 'indigo', .6);
   const awake = f >= S.p[0];
   const bl = awake ? clamp(1 - (f - S.p[0]) / 6) : .85;
-  w += dish(540, 1000, 1.4, { mood: awake ? 'grin' : 'smile', blink: bl, look: [0, -1] });
+  w += dish(540, 940, 1.4, { mood: awake ? 'grin' : 'smile', blink: bl, look: [0, -1] });
   if (!awake) w += T(700, 760 - (lt * 30) % 60, 'z', 60, '#fff', { op: .7 }) + T(760, 700 - (lt * 30) % 60, 'z', 44, '#fff', { op: .5 });
   const hud = orangeLabel(560, 620, '2020', null, popS(f, S.p[0]), 96);
   return { world: cam(w, lt, S.dur, { z0: 1, z1: 1.06 }), hud };
@@ -718,10 +718,10 @@ const GAL20 = [[180, 480, .45], [880, 430, .5], [600, 640, .35], [330, 760, .3]]
 SCENES[20] = (f, lt, S, t) => {
   let w = starField(2020, 120, t);
   GAL20.forEach(([x, y, s], i) => w += galaxy(x, y, s, t * .3 + i, { glowOp: .45 }));
-  w += dish(540, 1180, .95, { mood: f >= S.p[0] ? 'grin' : 'smile', look: [0, -1] });
+  w += dish(540, 1090, .95, { mood: f >= S.p[0] ? 'grin' : 'smile', look: [0, -1] });
   if (f >= S.p[0]) for (let k = 0; k < 6; k++) {
     const g = GAL20[k % 4], start = S.p[0] + k * 11, p = (f - start) / 16;
-    w += flash(g[0], g[1], 540, 1060, p, .3, 1.1);
+    w += flash(g[0], g[1], 540, 970, p, .3, 1.1);
   }
   const hud = tag(300, 1000, 'radio flashes', popS(f, S.p[0]), 52);
   return { world: cam(w, lt, S.dur, { z0: 1, z1: 1.05 }), hud };

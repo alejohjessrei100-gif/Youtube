@@ -103,13 +103,15 @@ for tag, v in (("9x16", V916), ("7x8", V78)):
     os.makedirs(d, exist_ok=True)
     for p in glob.glob(d + "/*.png"):
         os.remove(p)
-    subprocess.run(["ffmpeg", "-v", "error", "-i", v, "-vf", "fps=2", f"{d}/s_%04d.png"], check=True)
+    # one tile every 0.5 s, taken at t = 0, 0.5, 1.0 ... (frame 1, 16, 31 ...)
+    subprocess.run(["ffmpeg", "-v", "error", "-i", v, "-vf", "select='not(mod(n\\,15))'", "-vsync", "vfr",
+                    f"{d}/s_%04d.png"], check=True)
     imgs = sorted(glob.glob(d + "/*.png"))
     # name tiles by their source frame: tile k is at t = (k-1)*0.5 + 0.25 (fps filter centres)
     for half in range(0, len(imgs), 66):
         part = imgs[half:half + 66]
         subprocess.run([sys.executable, "sheet.py", f"qa/sheet_{tag}_{half // 66 + 1}.jpg", "--cols", "11",
-                        "--width", "160", *part], check=True, capture_output=True)
+                        "--width", "160", "--step", "0.5", "--start", str(half), *part], check=True, capture_output=True)
 rep["sheets"] = sorted(glob.glob("qa/sheet_*_*.jpg"))
 json.dump(rep, open("qa/report.json", "w"), indent=1)
 for k, v in rep.items():

@@ -1,5 +1,8 @@
 music: none (music/ is empty)
 effects: none
 first sound at 0.084 s
-loudnorm type: dynamic
-measured: {'integrated_LUFS': -14.2, 'true_peak_dBTP': -1.0}
+pass 1: gain +4.10 dB -> {'integrated_LUFS': -14.9, 'true_peak_dBTP': -1.2}
+pass 2: gain +5.00 dB -> {'integrated_LUFS': -14.4, 'true_peak_dBTP': -1.2}
+pass 3: gain +5.40 dB -> {'integrated_LUFS': -14.2, 'true_peak_dBTP': -1.2}
+pass 4: gain +5.60 dB -> {'integrated_LUFS': -14.1, 'true_peak_dBTP': -1.2}
+measured: {'integrated_LUFS': -14.1, 'true_peak_dBTP': -1.2}

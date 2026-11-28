@@ -1,7 +1,6 @@
 .venv/
 models/
 frames/
-out/
 audio/
 qa/stills/
 qa/sheet_frames/
