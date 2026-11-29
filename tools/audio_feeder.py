@@ -1,4 +1,5 @@
-"""Sound for "Squirrel-Proof Feeder": the 1.25x voice; a night parking lot (city hum, crickets, a far siren), a 1974 porch (crickets,
+"""Sound for "Squirrel-Proof Feeder" (every effect and both beds are Mixkit sound effects, fetched by tools/assets/fetch_mixkit.py;
+only the score is synthesized): the 1.25x voice; a night parking lot (city hum, crickets, a far siren), a 1974 porch (crickets,
 a distant dog); SFX on cues (flashlight clicks, footsteps, radio, the grab, the flashlight clatter and roll, porch switch,
 phone ticks, a chorus of clicks); a soft piano score, mystery then warm.
     node /tmp/fe.js > out/feeder/events.json; python tools/audio_flashes.py; tools/master.sh out/flashes/premaster.wav public/audio/flashes-mix.mp3"""
@@ -149,94 +150,76 @@ def chirp(f0, f1, dur):
 
 
 cut = E["cuts"]
-def pat(seed):
-    n = int(0.05 * SR)
-    return (lp(noise(n, seed), 2600) + 0.5 * np.sin(2 * np.pi * 180 * tt(n)) * np.exp(-tt(n) * 60)) * env(n, 0.001, 0.035)
-def thump(seed=7, f=95, dur=0.3):
-    n = int(dur * SR); return (lp(noise(n, seed), 400) + 0.9 * np.sin(2 * np.pi * f * tt(n))) * np.exp(-tt(n) * 16)
-def puff(dur=0.35, seed=3):
-    n = int(dur * SR); return lp(noise(n, seed), 1800) * np.exp(-tt(n) * 9) * env(n, 0.004, 0.1)
-def crunch(seed=1):
-    n = int(0.06 * SR); return (bp(noise(n, seed), 1200, 6500) + 0.5 * np.sin(2 * np.pi * 420 * tt(n)) * np.exp(-tt(n) * 80)) * np.exp(-tt(n) * 45)
-def boing(f0=260, dur=0.35):
-    n = int(dur * SR); t = tt(n); f = f0 * (1 + 0.8 * np.exp(-t * 9) * np.sin(2 * np.pi * 7 * t))
-    return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 7) * env(n, 0.003, 0.08)
-def tweet(f0=3200, dur=0.22, seed=1):
-    n = int(dur * SR); t = tt(n); f = f0 * (1 + 0.25 * np.sin(2 * np.pi * 17 * t) + 0.3 * t / dur)
-    return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.sin(np.linspace(0, np.pi, n)) ** 1.5
-def squeak(f0=1500, dur=0.14):
-    n = int(dur * SR); t = tt(n); f = np.linspace(f0, f0 * 1.7, n)
-    return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.sin(np.linspace(0, np.pi, n)) ** 1.2
-def slidesq(dur=0.4, seed=2):
-    n = int(dur * SR); t = tt(n); f = np.linspace(2600, 900, n)
-    return (np.sin(2 * np.pi * np.cumsum(f) / SR) * 0.6 + bp(noise(n, seed), 1500, 5000) * 0.4) * env(n, 0.01, 0.1)
-def crack(seed=4):
-    n = int(0.5 * SR); t = tt(n)
-    return (bp(noise(n, seed), 300, 4500) * np.exp(-t * 7) + 0.7 * lp(noise(n, seed + 1), 900) * np.exp(-t * 14)) * env(n, 0.001, 0.15)
-def whir(dur, f0=180, f1=900):
-    n = int(dur * SR); t = tt(n); f = np.linspace(f0, f1, n)
-    return (np.sin(2 * np.pi * np.cumsum(f) / SR) * 0.35 + bp(noise(n, 9), 400, 2500) * 0.5) * env(n, 0.04, 0.15)
-def tink(f, dur=0.5):
-    n = int(dur * SR); t = tt(n); return (np.sin(2 * np.pi * f * t) + 0.3 * np.sin(2 * np.pi * 2.01 * f * t)) * np.exp(-t * 9) * env(n, 0.001, 0.1)
-def chime2(f, dur=1.4):
-    n = int(dur * SR); t = tt(n)
-    return (np.sin(2 * np.pi * f * t) + 0.3 * np.sin(4 * np.pi * f * t)) * np.exp(-t * 2.8) * env(n, 0.003, 0.2)
-def hmph(dur=0.6):
-    n = int(dur * SR); t = tt(n); f = np.linspace(150, 95, n)
-    return (np.sin(2 * np.pi * np.cumsum(f) / SR) + 0.5 * lp(noise(n, 5), 500)) * np.sin(np.linspace(0, np.pi, n)) ** 0.8
-# the squirrels' patter (12 of them: kept quiet)
-for k, s in enumerate(E["steps"]):
-    S(pat(100 + k), s["t"], 24 if s["i"] else 19)
-# every part building in: a thump and a puff of dust
-for name, under in [("bag", 12), ("wire", 12), ("dome", 12), ("cone", 12), ("cage", 10), ("pole", 11), ("decoy", 9), ("table", 11), ("flag", 14)]:
-    S(thump(3, 110, 0.3), E[name] + 0.3, under); S(puff(0.4, 6), E[name] + 0.32, 15)
+MK = ROOT / "assets/sfx/mixkit"
+_mk = {}
+def mk(i):
+    if i not in _mk: _mk[i] = load(MK / f"{i}.mp3")
+    return _mk[i]
+def rate(x, r):
+    n = max(2, int(len(x) / r)); return np.interp(np.linspace(0, len(x) - 1, n), np.arange(len(x)), x)
+def cutc(x, a=0.0, b=None, fade=0.015):
+    i, j = int(a * SR), int((b if b is not None else len(x) / SR) * SR)
+    y = x[i:j].copy(); nf = int(fade * SR)
+    if len(y) > 2 * nf: y[:nf] *= np.linspace(0, 1, nf); y[-nf:] *= np.linspace(1, 0, nf)
+    return y
+def M(i, at, under, r=1.0, a=0.0, b=None): S(cutc(rate(mk(i), r), a, b), at, under)
+rng = np.random.default_rng(11)
+# the squirrels' patter: group each squirrel's run cycles into runs, play a slice of the scurrying clip per run
+runs = []
+by = {}
+for s in E["steps"]: by.setdefault(s["i"], []).append(s["t"])
+for i, ts in by.items():
+    a = ts[0]; p = ts[0]
+    for t in ts[1:] + [1e9]:
+        if t - p > 0.25:
+            if p - a > 0.08: runs.append((i, a, p))
+            a = t
+        p = t
+for i, a, b in runs:
+    dur = min(1.6, b - a + 0.1); off = rng.random() * max(0.0, 1.65 - dur)
+    M(37, a, 18 if i == 0 else 23, 1.0 + 0.2 * (i % 3) / 3, off, off + dur)
+# every part building in: a light pop as it appears, a thud as it lands
+for name, thud, under in [("bag", 2151, 13), ("wire", 2151, 13), ("dome", 2151, 13), ("cone", 2151, 13), ("cage", 2182, 11), ("pole", 2182, 10), ("decoy", 3141, 9), ("table", 3141, 10)]:
+    M(3005, E[name] + 0.02, 15); M(thud, E[name] + 0.3, under, 1.0, 0.0, 0.5)
+M(2350, E["flag"] + 0.05, 14, 1.0, 0.0, 2.2)
 # the hero's moments
-S(whoosh(0.35, 300, 1700, 3), 3.15, 15); S(thump(9, 120, 0.2), 3.58, 14)            # lands on the branch
-S(whoosh(1.3, 700, 2400, 4), E["slides"] + 0.05, 17)                                  # the zipline
-S(whoosh(0.3, 500, 1800, 5), E["flips"] + 0.1, 15); S(boing(300, 0.45), E["drops"], 13)  # the dome flip
-S(whir(E["stop"] - E["cone"], 160, 1100), E["cone"] + 0.25, 15)                       # the cone spins up
-S(whoosh(0.5, 400, 2400, 6), E["throws"], 12); S(thump(11, 70, 0.4), E["grass"] + 0.05, 8); S(boing(220, 0.5), E["grass"] + 0.12, 13)
-S(thump(8, 150, 0.25), E["stop"] + 0.0, 12); S(whir(0.3, 900, 120), E["stop"], 15)   # the stick wedges the cone
-S(whoosh(0.4, 500, 2200, 7), 29.0, 16)
-for a in (E["throws"] + 0.02,):
-    pass
-# eating: hero nibbles and the friends gnaw the branch
-for a, b, g, ds in [(4.65, 5.4, 15, 0.14), (10.55, 11.05, 15, 0.14), (14.5, 15.1, 15, 0.14), (22.05, 22.75, 15, 0.14), (29.95, 30.75, 12, 0.045)]:
-    k = 0; t0 = a
-    while t0 < b: S(crunch(20 + k), t0, g); t0 += ds * (0.8 + 0.4 * ((k * 7) % 5) / 4); k += 1
-for k in range(40): S(crunch(200 + k), 44.6 + 0.07 * k * (1 + 0.5 * ((k * 3) % 4)), 20)
-S(crack(4), E["brk"] - 0.35, 11); S(crack(5), E["brk"], 6); S(thump(5, 60, 0.6), E["brk"] + 0.35, 7)
-S(thump(12, 90, 0.3), E["brk"] + 0.62, 8)                                             # the feeder lands on the pole
+M(1489, 3.15, 17, 1.3, 0.0, 0.9); M(2151, 3.58, 14, 1.2)
+M(2888, E["slides"] + 0.05, 15); M(1489, E["slides"] + 0.1, 19, 1.5, 0.0, 1.0)         # the zipline
+M(1490, E["flips"] + 0.1, 16, 1.2, 0.0, 1.0); M(2894, E["drops"], 13, 1.1)               # the dome flip
+for k, d in enumerate([0.2, 1.6, 3.0, 4.3]): M(2647, E["cone"] + d, 18, 1.0 + 0.1 * k)  # the cone spins
+M(1489, E["throws"], 12, 0.9, 0.0, 1.2); M(2498, E["grass"] + 0.05, 10, 1.0, 0.0, 0.9); M(736, E["grass"] + 0.15, 14)
+M(2182, E["stop"], 12); M(2895, E["stop"] + 0.03, 16, 1.2)                               # the stick wedges the cone
+M(1490, 29.0, 17, 1.0, 0.0, 0.9)
+# squeaks
+M(1010, 17.0, 16, 1.0, 0.0, 0.8); M(1018, 21.5, 17, 1.0, 0.0, 0.8); M(1013, 24.6, 17, 1.0, 0.0, 0.9)
+for k in range(11): M(1019, E["friendsA"][k] + 0.2, 20, 0.85 + 0.06 * k)
+# eating: the hero nibbles, the friends gnaw the branch, the squirrels at the cafe
+for a, b, under in [(4.65, 5.4, 16), (10.55, 11.05, 17), (14.5, 15.1, 17), (22.05, 22.75, 16)]: M(2244, a, under, 1.0, 0.0, b - a)
+M(2244, 29.95, 13, 1.0, 0.0, 0.95); M(122, 30.0, 15, 1.1, 0.0, 0.8); M(2244, 30.45, 14, 1.2, 0.0, 0.5)
+M(120, 44.6, 19, 1.1, 0.0, 3.0); M(122, 46.0, 20, 1.0, 0.0, 1.6)
+# the branch cracks and the feeder lands on the pole
+M(2945, E["brk"] - 0.4, 12); M(2943, E["brk"] - 0.1, 8); M(3141, E["brk"] + 0.6, 10, 1.0, 0.0, 0.9); M(2182, E["brk"] + 0.62, 9)
 for k, a in enumerate((34.5, 36.1)):
-    S(slidesq(0.4, 20 + k), a, 14); S(boing(250 + 40 * k, 0.4), a + 0.42, 14)
-S(squeak(1700, 0.16), 17.0, 17); S(squeak(1300, 0.16), 21.5, 17); S(squeak(1900, 0.18), 24.6, 17)
-for k in range(11): S(squeak(1200 + 90 * k, 0.12), E["friendsA"][k] + 0.2, 20)
-# birds: first visit, the cage bird, the pole birds
-for a in (2.1, 2.5, 25.3, 26.0, 26.9, 44.2, 44.9, 45.6, 46.5): S(tweet(3000 + 200 * (int(a * 10) % 4), 0.2, int(a * 10)), a, 17)
-# the peanut: roll, tick, grab pop
-for k in range(12): S(pat(300 + k), E["nutA"] + 0.5 + 0.035 * k, 21)
-S(boing(520, 0.2), 44.42, 17)
-# lights tinks, the neighbour's hmph, the toast
-for k in range(11): S(tink(660 * 2 ** ((k % 5) / 5), 0.5), E["lights"] + 0.02 + 0.07 * k, 17)
-S(hmph(0.7), E["neighbor"] + 0.45, 12)
-for k, f in enumerate([523.3, 659.3, 784.0, 1046.5]): S(chime2(f, 1.8), E["congrats"] + 0.05 + 0.09 * k, 11)
-for k in range(5): S(squeak(1300 + 140 * k, 0.15), E["congrats"] + 0.3 + 0.13 * k, 16)
-S(whoosh(0.4, 600, 2400, 8), E["flag"] + 0.05, 15)
-# beds: day birds + a lawn-mower hum far off + insects; dusk: crickets and a soft wind
+    M(395, a, 14, 1.3, 0.0, 0.7); M(736, a + 0.42, 14, 1.0 + 0.1 * k)
+# birds
+for k, a in enumerate((2.1, 2.5, 25.3, 26.0, 26.9, 44.2, 44.9, 45.6, 46.5)): M([23, 21, 67][k % 3], a, 17, 1.0 + 0.05 * (k % 4), 0.0, 0.9)
+M(2702, 2.95, 18, 1.0, 0.0, 1.6); M(2702, 27.85, 18, 1.0, 0.0, 1.6); M(2694, 24.9, 20, 1.0, 0.0, 1.2); M(2694, 43.7, 20, 1.0, 0.0, 1.2)
+# the peanut rolls and is grabbed
+for k in range(10): M(1920, E["nutA"] + 0.5 + 0.045 * k, 24, 1.3 + 0.03 * k, 0.0, 0.1)
+M(2357, 44.42, 15)
+# the lights come on, the neighbour glares, the toast
+M(3062, E["lights"] + 0.05, 15, 1.0, 0.0, 1.8); M(3083, E["lights"] + 0.55, 17, 1.0, 0.0, 1.4)
+M(2876, E["neighbor"] + 0.45, 11)
+M(2255, E["congrats"] + 0.0, 13); M(937, E["congrats"] + 0.05, 13); M(518, E["congrats"] + 0.35, 16, 1.0, 0.0, 4.5)
+# beds: a garden in the morning, crickets at dusk (Mixkit field recordings)
 bed = np.zeros(N)
-def seg(a, b, x, g): return x / rms(x) * SRMS * db(g) * gate(a, b, 0.2)
-bed += seg(cut[0], cut[1], bp(noise(N, 61), 200, 1200) * (0.8 + 0.2 * np.sin(t_all * 0.7)), -34)
-bird = np.zeros(N); rng = np.random.default_rng(5); at = 0.4
-while at < cut[1] - 0.3:
-    f0 = 2800 + rng.random() * 1800
-    for j in range(3): place(bird, tweet(f0 * (1 + 0.06 * j), 0.12, int(at * 10) + j) * SRMS * db(-24), at + j * 0.14)
-    at += 1.0 + rng.random() * 1.3
-bed += bird
-bed += seg(cut[1], TOTAL, lp(noise(N, 62), 400) * (0.7 + 0.3 * np.sin(t_all * 0.9)), -37)
-cr = np.zeros(N); at = cut[1]
-while at < TOTAL - 0.1:
-    n = int(0.05 * SR); place(cr, np.sin(2 * np.pi * 4300 * tt(n)) * (0.5 + 0.5 * np.sign(np.sin(2 * np.pi * 60 * tt(n)))) * env(n, 0.005, 0.01) * SRMS * db(-19), at); at += 0.33 + rng.random() * 0.08
-bed += cr
+def segm(a, b, x, g): return x / rms(x) * SRMS * db(g) * gate(a, b, 0.3)
+def fitbed(x, dur, start):
+    n = int(dur * SR); y = x[int(start * SR):]
+    if len(y) < n: y = np.tile(x, int(np.ceil(n / len(x)) + 1))[int(start * SR):]
+    return y[:n]
+d1 = fitbed(mk(2464), cut[1], 8.0); b1 = np.zeros(N); b1[: len(d1)] = d1; bed += segm(cut[0], cut[1], b1, -29)
+d2 = fitbed(mk(2475), TOTAL - cut[1] + 0.5, 10.0); b2 = np.zeros(N); i0 = int(cut[1] * SR); k2 = min(len(d2), N - i0); b2[i0:i0 + k2] = d2[:k2]; bed += segm(cut[1], TOTAL, b2, -30)
 def pluck(f, dur=0.5):
     n = int(dur * SR); t = tt(n); return (np.sin(2 * np.pi * f * t) + 0.5 * np.sin(4 * np.pi * f * t) + 0.25 * np.sin(6 * np.pi * f * t)) * np.exp(-t * 7) * env(n, 0.002, 0.1)
 def phrase(t0, t1, beat, seq, gdb):
@@ -253,8 +236,8 @@ mus += phrase(E["decoy"], cut[1], 0.32, [261.6, 392.0, 329.6, 392.0, 349.2, 440.
 mus += phrase(cut[1], TOTAL, 0.38, [261.6, 329.6, 392.0, 523.3, 440.0, 392.0, 349.2, 329.6], -19)
 mus *= db(-6) ** np.clip(duck * 1.3, 0, 1)
 fx *= db(0) ** np.clip(duck * 1.3, 0, 1)
-fx *= db(-4.5)
-bed *= db(11); mus *= db(-8.2)
+fx *= db(-2.3)
+bed *= db(9); mus *= db(-8.2)
 out = (v + fx + bed + mus) * np.clip((TOTAL - t_all) / 0.5, 0, 1)
 with wave.open(str(ROOT / "out/feeder/premaster.wav"), "wb") as f:
     f.setnchannels(1); f.setsampwidth(2); f.setframerate(SR)
