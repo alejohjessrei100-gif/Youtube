@@ -84,7 +84,21 @@ analogy aimed at the viewer ("Ever walk into the kitchen and forget why?") → t
 practical last line. Name the study (authors, year) in the notes under the script; never invent statistics; say
 "about half" rather than a number you can't source. Examples of solid findings: change blindness (Simons & Levin 1998), the Benjamin Franklin effect (Jecker & Landy 1969), spotlight effect (Gilovich et al. 2000), doorway effect (Radvansky et al. 2011), decoy effect (Huber, Payne & Puto 1982), IKEA effect (Norton, Mochon & Ariely 2012).
 
-**Both paths are written for the camera** — list these beats under every script:
+**Path C — the escalation build ("How a [simple setup] becomes a [iconic build] 😳"; user's template, 2026-11-29; 50–65 s, ~175–225 words
+at 1.25x):** one deadpan second-person stream of "But … so you …" loops, each ending in a named stage.
+1. Seed + baseline (0–5 s): "If you [simple action] to [basic goal], you have a [basic version]."
+2. Loop 1, obvious flaw (5–13 s): "But [enemy/environment] exploits it, so you [first upgrade]. This is your [stage name]."
+3. Loop 2, counter-measure (13–22 s): "But [smarter tactic], so you [change the build or material]."
+4. Loop 3, hidden/technical threat (22–32 s): "But now they [use a specialised tool / detection], so you [engineering or stealth fix]. This is your [milestone]."
+5. Loop 4, survival/scale pressure (32–42 s): "But [internal need or mass threat] creates a fatal vulnerability, so you [clever workaround]."
+6. Counter-intuitive twist (42–53 s): "But [ultimate threat] makes the strategy impossible, so you [flip the core logic: hide in plain sight or weaponise the hazard]. And that [feature] is not there to [assumed purpose]. It's there to [reversed purpose]."
+7. Dry payoff (53–60 s): "Add [small prop], [lighting detail] and [one absurd nuisance]. Congratulations. You have built [final subject]."
+Rules: use visual-only nouns (physical things you can model: "iron bars", "lantern", "pine branches", never "security" or "comfort"); read in one
+steady stream, no pauses until right before "Congratulations"; a new camera move or part-build on every "but" and "so you" (every 3–5 s).
+Camera: ONE place that grows, one continuous lens per scene; each beat = a lens move + the new part BUILDING IN (a drop with squash and a dust puff,
+never a bare pop-in, so the checker and review treat it as intentional). The camera beats below still apply (handoff, entrance, walk, held reactions).
+
+**All paths are written for the camera** — list these beats under every script:
 - 2–4 places only; cut only for a change of place, time or purpose; one continuous moving lens per scene.
 - One **object handoff** (a thrown / rolling / sliding object the lens follows, then hands to whoever reacts).
 - One **entrance** the lens widens for. One **walk or run** the lens follows. **Held reactions.**
