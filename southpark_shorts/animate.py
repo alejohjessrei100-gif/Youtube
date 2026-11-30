@@ -5,28 +5,34 @@ pose(f) never interpolates: it takes the base pose and applies every key with fr
 import copy
 
 FPS, N_FRAMES = 24, 120
-CUT_1 = 32          # 1.3s  -> chest-up 3/4 medium
+CUT_1 = 32          # 1.3s  -> close-up
 BEAT_3 = 68         # 2.8s  -> brows up / wide eyes
 HOLD = 116          # 4.8s  -> deadpan hold (speech tail ends ~4.88s)
 
-# arm poses: (upper deg, forearm deg, hand).  angle 0 = straight down, + swings toward +x (screen right)
-NEAR_HANG, FAR_HANG = (-14, -6, "Relaxed"), (14, 6, "Relaxed")
-NEAR_POINT = (-80, 190, "Point")         # raised pointing mitten ("Respect my authoritah!")
-NEAR_POINT_JAB = (-80, 202, "Point")
-NEAR_HIP = (-55, 70, "Fist")             # mitten resting on belly/hip
-NEAR_SHRUG_A, FAR_SHRUG_A = (-35, -150, "OpenPalm"), (35, 150, "OpenPalm")
-NEAR_SHRUG_B, FAR_SHRUG_B = (-45, -160, "OpenPalm"), (45, 160, "OpenPalm")
+# arm poses: (sleeve angle deg, sleeve length, mitten).  0 = straight down, + toward +x (screen right).
+# Front view: "near" = screen-left = Cartman's RIGHT hand.  At rest only the mittens poke out of the coat.
+NEAR_HANG, FAR_HANG = (-58, 40, "Relaxed"), (58, 40, "Relaxed")      # model-sheet rest: mittens on the coat sides
+NEAR_POINT = (-150, 150, "Point")        # right mitten raised, pointing up ("Respect my authoritah!")
+NEAR_POINT_JAB = (-160, 160, "Point")
+NEAR_HIP = (-58, 40, "Fist")             # fist planted on the hip
+NEAR_SHRUG_A, FAR_SHRUG_A = (-142, 115, "OpenPalm"), (142, 115, "OpenPalm")
+NEAR_SHRUG_B, FAR_SHRUG_B = (-152, 125, "OpenPalm"), (152, 125, "OpenPalm")
 
-EYE_COCKY = dict(lid=("angry", 0.30, 13), gaze=(0.25, -0.05), pr=12, wide=1.0)
-EYE_SMUG = dict(lid=("half", 0.42), gaze=(0.30, 0.10), pr=12, wide=1.0)
-EYE_WIDE = dict(lid=("open",), gaze=(0.15, 0.0), pr=7, wide=1.12)
-EYE_BORED = dict(lid=("half", 0.30), gaze=(0.20, 0.05), pr=12, wide=1.0)
-BLINK = dict(lid=("blink",), gaze=(0, 0), pr=12, wide=1.0)
+# brows: None = model-sheet neutral (no brows); else ((dy, rot) left, (dy, rot) right)
+BROW_ANGRY = ((4, 16), (4, -16))         # wedges slanting down to the nose (model sheet, angry)
+BROW_COCKY = ((-6, 9), (6, -20))
+BROW_UP = ((-40, -10), (-40, 10))        # snapped up onto the hat dome
+
+EYE_COCKY = dict(lid=("angry", 0.30, 16), gaze=(0.05, -0.05), pr=11, wide=1.0)
+EYE_SMUG = dict(lid=("half", 0.42), gaze=(0.0, 0.15), pr=11, wide=1.0)
+EYE_WIDE = dict(lid=("open",), gaze=(0.0, 0.0), pr=7, wide=1.08)
+EYE_BORED = dict(lid=("half", 0.32), gaze=(0.0, 0.1), pr=11, wide=1.0)
+BLINK = dict(lid=("blink",), gaze=(0, 0), pr=11, wide=1.0)
 
 BASE = dict(
     shot=1, x=-130.0, hop=0.0, rot=5.0, scale=0.92, shoe=0.0, puff=1.0, shrug=0,
     head_dx=0.0, head_dy=0.0, head_tilt=0.0,
-    eyes=EYE_COCKY, brows=((-16, -9), (6, -14)),    # (dy, rot) per brow - cocky, angled
+    eyes=EYE_COCKY, brows=BROW_COCKY,
     near=NEAR_HANG, far=FAR_HANG, mouth="REST", tongue_jit=0,
 )
 
@@ -41,8 +47,8 @@ def _hop_keys():
         for j, h in enumerate(arc):
             sc = 0.92 + 0.08 * (f / 12.0)
             keys.append((f, dict(x=x, hop=h, rot=rock, scale=round(sc, 3), shoe=14 if h else 0,
-                                 near=(-14 + (8 if i else -8) * (h > 0), -6, "Relaxed"),
-                                 far=(14 + (-8 if i else 8) * (h > 0), 6, "Relaxed"))))
+                                 near=(-58 + (10 if i else -10) * (h > 0), 40, "Relaxed"),
+                                 far=(58 + (-10 if i else 10) * (h > 0), 40, "Relaxed"))))
             x += 65.0 / 3
             f += 2
     keys.append((12, dict(x=0.0, hop=0, rot=0.0, scale=1.0, shoe=0, near=NEAR_HANG, far=FAR_HANG)))
@@ -58,13 +64,13 @@ KEYS = _hop_keys() + [
     (26, dict(eyes=BLINK)), (28, dict(eyes=EYE_COCKY)),  # blink #1 (2 frames closed)
     # ---- 1.3-2.8s  "This is Eric Cartman speaking."  (hard cut, chest-up)
     (CUT_1, dict(shot=2, x=0.0, scale=1.0, near=NEAR_HIP, far=FAR_HANG, eyes=EYE_SMUG,
-                 brows=((-10, -4), (4, -8)), head_tilt=0.0, head_dy=0.0)),
+                 brows=None, head_tilt=0.0, head_dy=0.0)),
     (44, dict(head_tilt=1.5, puff=1.04, head_dy=-8)),    # puffs up on "Eric Cartman" (+1.5deg)
     (46, dict(head_dy=0)),
     (52, dict(head_dy=-8)), (54, dict(head_dy=0)),
     (58, dict(head_tilt=0.0, puff=1.0)),
     # ---- 2.8-4.8s  "This is a shit test run of my animation."
-    (BEAT_3, dict(eyes=EYE_WIDE, brows=((-36, -10), (-34, 10)))),   # snap brows up + wide eyes
+    (BEAT_3, dict(eyes=EYE_WIDE, brows=BROW_UP)),   # snap brows up + wide eyes
     (78, dict(near=NEAR_SHRUG_A, far=FAR_SHRUG_A, shrug=1)),        # Mitten_OpenPalm shrug
     (88, dict(near=NEAR_SHRUG_B, far=FAR_SHRUG_B, head_dy=-14, head_tilt=2.0, puff=1.02)),   # "SHIT"
     (90, dict(head_dy=0, head_tilt=0)),
@@ -74,7 +80,7 @@ KEYS = _hop_keys() + [
     (110, dict(head_dy=0, head_tilt=0)),
     (114, dict(head_dy=-14, head_tilt=-1.5)),                        # "-TION"
     # ---- 4.8-5.0s  deadpan hold: dead still, REST mouth, one 2-frame blink
-    (HOLD, dict(head_dy=0, head_tilt=0, puff=1.0, eyes=BLINK, brows=((4, 0), (4, 0)))),
+    (HOLD, dict(head_dy=0, head_tilt=0, puff=1.0, eyes=BLINK, brows=None)),
     (118, dict(eyes=EYE_BORED)),
 ]
 KEYS.sort(key=lambda k: k[0])

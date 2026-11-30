@@ -25,7 +25,7 @@ class Cam:
 
 
 SHOT1 = Cam(1.0, 0, 0, fg_y=585)        # medium-wide, torso ~54% of frame width
-SHOT2 = Cam(1.62, 0, 2, fg_y=170)       # tight chest-up (snowbank hides everything below the belly)
+SHOT2 = Cam(1.6, 0, -80, fg_y=192)   # coat fills ~80% of frame width; near snowbank hides pants/shoes
 
 SKY, SKY2, CLOUD = "#A9C4E2", "#B8CDE3", "#EEF4FA"
 MTN_FAR, MTN_NEAR, CAP = "#748EA6", "#5B768F", "#EDF3F9"
@@ -169,5 +169,5 @@ def draw_flakes(cv, cam, fp, n=30):
 
 def draw_foreground(cv, cam):
     """Lumpy near snowbank (flat): hides the lower body in the close-up, frames the bottom of the wide."""
-    cv.piece([poly(C(SNOW_SHADE), lumpy(cam.fg_y - 14, 16, 1500, 0.4)), poly(C(SNOW), lumpy(cam.fg_y, 16, 1500, 0.4))],
+    cv.piece([poly(C(SNOW_SHADE), lumpy(cam.fg_y - 10, 7, 420, 0.4)), poly(C(SNOW), lumpy(cam.fg_y, 7, 420, 0.4))],
              cam.layer(1.5), shadow=None, bevel=False, ps=1)
