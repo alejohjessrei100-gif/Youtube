@@ -31,7 +31,7 @@ SEAM = E.SEAM
 
 SHOULDER_L, SHOULDER_R = (-262.0, -300.0), (262.0, -300.0)
 REST_MITT_X, REST_MITT_Y = 253.0, -139.0
-MOUTH_ANCHOR = (2.0, -391.0)
+MOUTH_ANCHOR = (2.0, -372.0)
 MOUTH_SCALE = E.MOUTH_SCALE
 
 
@@ -143,9 +143,9 @@ def build(pose, shot_cam_layer):
 
     # pants band + two black shoes (flat, planted)
     shM = root @ T(0, p["hop"] * 0.45)
-    add("pants", [poly(PANTS, rrect(0, -50, 430, 84, 10))], root, shadow=SEAM)
-    add("shoes", [poly(E.SHOE, ellipse(-112 + p["shoe"], -14, 60, 18, 36)),
-                  poly(E.SHOE, ellipse(112 - p["shoe"], -14, 60, 18, 36))], shM, shadow=SEAM)
+    add("pants", [poly(PANTS, rrect(0, -36, 412, 60, 8))], root, shadow=SEAM)
+    add("shoes", [poly(E.SHOE, ellipse(-112 + p["shoe"], -6, 62, 14, 36)),
+                  poly(E.SHOE, ellipse(112 - p["shoe"], -6, 62, 14, 36))], shM, shadow=SEAM)
 
     # gesture sleeves (behind coat) - only used when a hand is raised / on the hip
     pop_mit = []
@@ -159,19 +159,19 @@ def build(pose, shot_cam_layer):
 
     tM = root @ pivot(Sc(p["puff"]), 0, -205) @ T(0, pop * 0.5)
     add("coat", [poly(ORANGE, COAT),
-                 poly(COLLAR, rrect(0, -334, 360, 30, 14)),                         # dark green collar
+                 poly(COLLAR, rrect(0, -323, 340, 30, 14)),                         # dark green collar
                  line(ORANGE_D, [(0, -326), (0, -84)], 4.0),                          # zip line
                  *[line(INK, rrect(sx * 177, -192, 80, 100, 6), 3.6, True) for sx in (-1, 1)],
-                 *[line(INK, [(sx * 177 - 24, -170), (sx * 177, -210), (sx * 177 + 24, -170)], 3.0) for sx in (-1, 1)]],
+                 *[line(INK, [(sx * 177 - 26, -226), (sx * 177, -192), (sx * 177 + 26, -226)], 3.0) for sx in (-1, 1)]],
         tM, shadow=SEAM)
     for name, mt in pop_mit:
         add(name, mt, shadow=SEAM)
 
     # ---- head: squat oval, pivots at the neck
     hM = root @ T(p["head_dx"], p["head_dy"] + pop * 0.6) @ pivot(Rot(p["head_tilt"]), 0, -340)
-    add("flaps", [poly(CROWN, ellipse(-339, -600, 50, 190, 36)), poly(CROWN, ellipse(339, -600, 50, 190, 36))],
+    add("flaps", [poly(CROWN, ellipse(-336, -570, 52, 110, 36)), poly(CROWN, ellipse(336, -570, 52, 110, 36))],
         hM, shadow=SEAM)
-    add("head", [poly(SKIN, ellipse(0, -556, 288, 200, 96))], hM, shadow=SEAM)
+    add("head", [poly(SKIN, ellipse(0, -545, 296, 212, 96))], hM, shadow=SEAM)
     add("hat_crown", [poly(CROWN, rrect(0, -870, 576, 179, 44))], hM, shadow=SEAM)
     add("hat_band", [poly(BAND, rrect(0, -730, 520, 103, 14))], hM, shadow=SEAM)
 
