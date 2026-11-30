@@ -14,7 +14,9 @@ from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-import engine, scene, character, animate, lipsync
+import engine, scene, character, kyle, animate, lipsync
+CHARS = {'cartman': character, 'kyle': kyle}
+WHO = os.environ.get('WHO', 'cartman')
 from engine import Canvas, make_grain
 
 AUDIO = os.path.join(HERE, "assets", "cartman_vo.mp3")
@@ -37,7 +39,7 @@ def render_frame(f):
     cam = scene.SHOT1 if pose["shot"] == 1 else scene.SHOT2
     cv = Canvas(_G["bg"][pose["shot"]].img.copy(), _G["grain"])
     scene.draw_flakes(cv, cam, f - f % 2)
-    for name, shapes, M, kw in character.build(pose, cam.layer(1.0)):
+    for name, shapes, M, kw in CHARS[WHO].build(pose, cam.layer(1.0)):
         cv.piece(shapes, M, anchor=(M[0, 2], M[1, 2]), **kw)
     scene.draw_foreground(cv, cam)
     return cv.finish(_G["vig"])
@@ -72,7 +74,7 @@ def main():
     for f in unique:                                             # hold every pose for exactly 2 frames
         shutil.copyfile(os.path.join(FRAMES, f"frame_{f:05d}.png"), os.path.join(FRAMES, f"frame_{f + 1:05d}.png"))
 
-    mp4 = os.path.join(OUT, "southpark_cartman_shorts_24fps.mp4")
+    mp4 = os.path.join(OUT, f"southpark_{WHO}_shorts_24fps.mp4")
     dur = animate.N_FRAMES / animate.FPS
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-framerate", "24", "-start_number", "0",
                     "-i", os.path.join(FRAMES, "frame_%05d.png"), "-i", AUDIO,
