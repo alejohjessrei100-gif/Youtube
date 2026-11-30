@@ -1,0 +1,67 @@
+{
+ "total_s": 39.49,
+ "fps": 24,
+ "segments": [
+  {
+   "id": "C-A",
+   "speaker": "cartman",
+   "file_start": 0.0,
+   "file_end": 8.78,
+   "t0": 0.0,
+   "t1": 8.78,
+   "text": "Okay, seriously. How the fuck does airplane Wi-Fi even work? Because we're 35,000 feet in the air, Kyle. There's no router up here, unless Delta's got a giant invisible extension cord dragging across Kansas."
+  },
+  {
+   "id": "K-A",
+   "speaker": "kyle",
+   "file_start": 0.0,
+   "file_end": 14.47,
+   "t0": 9.2,
+   "t1": 23.67,
+   "text": "It's not an extension cord, fatass! There are two ways it works. Older planes use antennas on the belly that bounce signals off cell towers... Newer planes have a dish on the roof under a plastic dome... back down to Earth."
+  },
+  {
+   "id": "C-B",
+   "speaker": "cartman",
+   "file_start": 9.28,
+   "file_end": 14.45,
+   "t0": 24.2,
+   "t1": 29.37,
+   "text": "Wait, so my TikTok has to travel 22,000 miles into outer space and back, just to load a three-second video of a cat?"
+  },
+  {
+   "id": "K-C",
+   "speaker": "kyle",
+   "file_start": 14.99,
+   "file_end": 17.22,
+   "t0": 29.8,
+   "t1": 32.03,
+   "text": "Yeah. That's why the ping is total garbage."
+  },
+  {
+   "id": "C-C1",
+   "speaker": "cartman",
+   "file_start": 14.81,
+   "file_end": 19.14,
+   "t0": 32.4,
+   "t1": 36.73,
+   "text": "And they still charge twenty-five fucking dollars for it? Dude, that's highway robbery, except we're in the sky!"
+  },
+  {
+   "id": "HOLD",
+   "speaker": "both",
+   "t0": 36.73,
+   "t1": 37.73,
+   "text": "1.0 s silent deadpan, two-shot, both blink once"
+  },
+  {
+   "id": "C-C2",
+   "speaker": "cartman",
+   "file_start": 19.5,
+   "file_end": 20.56,
+   "t0": 37.83,
+   "t1": 38.89,
+   "text": "Screw this, I'm playing Snake."
+  }
+ ]
+}
