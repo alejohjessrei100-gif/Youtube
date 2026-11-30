@@ -263,6 +263,62 @@ class Canvas:
         return np.clip(im + 0.5, 0, 255).astype(np.uint8)
 
 
+
+class Sprite:
+    """A reference-pixel sprite. Sloc maps rig-local units -> sprite pixels."""
+    def __init__(self, path, Sloc):
+        from PIL import Image as _I
+        self.img = _I.open(path).convert("RGBA")
+        self.Sloc = np.asarray(Sloc, float)
+
+
+def _inv(M):
+    return np.linalg.inv(M)
+
+
+def _canvas_sprite(self, spr, M, shadow=None, opacity=1.0, grain=True, anchor=None, bevel=False, **_):
+    """Composite a sprite whose local->canvas matrix is M (same convention as piece())."""
+    Sg = spr.Sloc
+    G = Sg @ _inv(M)                     # canvas px -> sprite px
+    F = M @ _inv(Sg)                     # sprite px -> canvas px
+    w, h = spr.img.size
+    corners = apply(F, [(0, 0), (w, 0), (w, h), (0, h)])
+    u = unit_scale(M)
+    sh = shadow if shadow else (0, 0, 0, 0)
+    reach = (abs(sh[1]) + abs(sh[2]) + 3 * sh[3]) * u + 3
+    lo = corners.min(0) - reach; hi = corners.max(0) + reach
+    x0 = max(0, int(math.floor(lo[0]))); y0 = max(0, int(math.floor(lo[1])))
+    x1 = min(W * SS, int(math.ceil(hi[0]))); y1 = min(H * SS, int(math.ceil(hi[1])))
+    if x1 <= x0 or y1 <= y0:
+        return
+    bw, bh = x1 - x0, y1 - y0
+    Gr = G @ T(x0, y0)
+    data = (Gr[0, 0], Gr[0, 1], Gr[0, 2], Gr[1, 0], Gr[1, 1], Gr[1, 2])
+    out = spr.img.transform((bw, bh), Image.AFFINE, data, resample=Image.BILINEAR)
+    arr = np.asarray(out, np.float32)
+    rgb = arr[..., :3]
+    a = arr[..., 3] / 255.0 * opacity
+    reg = self.img[y0:y1, x0:x1]
+    if sh[0] > 0:
+        am = Image.fromarray((arr[..., 3]).astype(np.uint8))
+        dx, dy = int(round(sh[1] * u)), int(round(sh[2] * u))
+        sm = Image.new("L", am.size, 0); sm.paste(am, (dx, dy))
+        sm = sm.filter(ImageFilter.GaussianBlur(max(0.5, sh[3] * u)))
+        sa = (np.asarray(sm, np.float32) / 255.0 * sh[0] * opacity)[..., None]
+        reg[:] = reg * (1 - sa) + SHADOW_RGB * sa
+    if grain:
+        ax, ay = anchor if anchor is not None else (x0, y0)
+        gy = (np.arange(y0, y1) - int(ay)) % self.gT
+        gx = (np.arange(x0, x1) - int(ax)) % self.gT
+        g = self.grain[np.ix_(gy, gx)][..., None]
+        rgb = rgb * (1 - GRAIN_OPACITY + GRAIN_OPACITY * g)
+    a3 = a[..., None]
+    reg[:] = reg * (1 - a3) + np.clip(rgb, 0, 255) * a3
+
+
+Canvas.sprite = _canvas_sprite
+
+
 def vignette(strength=0.10):
     y, x = np.mgrid[0:H, 0:W].astype(np.float32)
     r = np.sqrt(((x - W / 2) / (W / 2)) ** 2 + ((y - H / 2) / (H / 2)) ** 2)

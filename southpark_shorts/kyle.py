@@ -14,7 +14,8 @@ Same interface as character.build(). Mouth = Eric's mouth shapes at Eric's scale
 """
 import math
 import numpy as np
-from engine import T, Rot, Sc, pivot, apply, hexrgb as C, poly, line, ellipse, rrect, capsule, clip_poly
+import os
+from engine import T, Rot, Sc, pivot, apply, hexrgb as C, poly, line, ellipse, rrect, capsule, clip_poly, Sprite
 from scene import GROUND_Y
 import character as E
 
@@ -126,6 +127,13 @@ def _coat():
 COAT = _coat()
 
 
+
+# ---- reference sprites (cut from the 1:1 sheet by kyle_sprites.py); rig-local -> sprite px
+_SLOC = np.array([[3 / 2.056, 0, 600.0], [0, 3 / 2.056, 1479.0], [0, 0, 1.0]])
+_SPR_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets", "kyle")
+SPR = {n: Sprite(os.path.join(_SPR_DIR, n + ".png"), _SLOC) for n in ("hat", "head", "coat", "pants", "mitt_L", "mitt_R")}
+
+
 def build(pose, shot_cam_layer):
     p = pose
     k = K * p["scale"]
@@ -141,39 +149,30 @@ def build(pose, shot_cam_layer):
     add("ground", [poly((0, 0, 0), ellipse(0, 0, 330 * gs, 40 * gs, 56))], gM,
         shadow=None, bevel=False, opacity=0.18, grain=False)
 
-    # pants band + two black shoes (flat, planted)
-    shM = root @ T(0, p["hop"] * 0.45)
-    add("pants", [poly(PANTS, rrect(0, -36, 412, 60, 8))], root, shadow=SEAM)
-    add("shoes", [poly(E.SHOE, ellipse(-112 + p["shoe"], -6, 62, 14, 36)),
-                  poly(E.SHOE, ellipse(112 - p["shoe"], -6, 62, 14, 36))], shM, shadow=SEAM)
+    # pants + shoes: reference pixels
+    add("pants", SPR["pants"], root, shadow=None, bevel=False)
 
-    # gesture sleeves (behind coat) - only used when a hand is raised / on the hip
-    pop_mit = []
+    # gestures: sleeves go behind the coat; a relaxed hand is the reference mitten sprite
+    gesture_mit = []
     for name, sh, a, side in (("armL", SHOULDER_L, p["near"], -1), ("armR", SHOULDER_R, p["far"], +1)):
         if a[2] == "Relaxed":
-            pop_mit.append((name + "_mitten", rest_mitten(side)))
-        else:
-            sl, mt = gesture_arm((sh[0], sh[1] + pop), a[0], a[1], a[2], side)
-            add(name, sl, shadow=SEAM)
-            pop_mit.append((name + "_mitten", mt))
+            continue
+        sl, mt = gesture_arm((sh[0], sh[1] + pop), a[0], a[1], a[2], side)
+        add(name, sl, shadow=SEAM)
+        gesture_mit.append((name + "_mitten", mt))
 
     tM = root @ pivot(Sc(p["puff"]), 0, -205) @ T(0, pop * 0.5)
-    add("coat", [poly(ORANGE, COAT),
-                 poly(COLLAR, rrect(0, -323, 340, 30, 14)),                         # dark green collar
-                 line(ORANGE_D, [(0, -326), (0, -84)], 4.0),                          # zip line
-                 *[line(INK, rrect(sx * 177, -192, 80, 100, 6), 3.6, True) for sx in (-1, 1)],
-                 *[line(INK, [(sx * 177 - 26, -226), (sx * 177, -192), (sx * 177 + 26, -226)], 3.0) for sx in (-1, 1)]],
-        tM, shadow=SEAM)
-    for name, mt in pop_mit:
-        add(name, mt, shadow=SEAM)
+    add("coat", SPR["coat"], tM, shadow=SEAM, bevel=False)
+    for side_name in ("mitt_L", "mitt_R"):
+        if p["near"][2] == "Relaxed" and side_name == "mitt_L" or p["far"][2] == "Relaxed" and side_name == "mitt_R":
+            add(side_name, SPR[side_name], tM, shadow=SEAM, bevel=False)
+    for name, mt in gesture_mit:
+        add(name, mt, tM, shadow=SEAM)
 
-    # ---- head: squat oval, pivots at the neck
+    # ---- head group: reference head + hat, eyes/mouth/brows parametric so they can move
     hM = root @ T(p["head_dx"], p["head_dy"] + pop * 0.6) @ pivot(Rot(p["head_tilt"]), 0, -340)
-    add("flaps", [poly(CROWN, ellipse(-336, -570, 52, 110, 36)), poly(CROWN, ellipse(336, -570, 52, 110, 36))],
-        hM, shadow=SEAM)
-    add("head", [poly(SKIN, ellipse(0, -545, 296, 212, 96))], hM, shadow=SEAM)
-    add("hat_crown", [poly(CROWN, rrect(0, -870, 576, 179, 44))], hM, shadow=SEAM)
-    add("hat_band", [poly(BAND, rrect(0, -730, 520, 103, 14))], hM, shadow=SEAM)
+    add("head", SPR["head"], hM, shadow=SEAM, bevel=False)
+    add("hat", SPR["hat"], hM, shadow=SEAM, bevel=False)
 
     e = p["eyes"]
     w = e.get("wide", 1.0)

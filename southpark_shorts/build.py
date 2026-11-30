@@ -40,7 +40,10 @@ def render_frame(f):
     cv = Canvas(_G["bg"][pose["shot"]].img.copy(), _G["grain"])
     scene.draw_flakes(cv, cam, f - f % 2)
     for name, shapes, M, kw in CHARS[WHO].build(pose, cam.layer(1.0)):
-        cv.piece(shapes, M, anchor=(M[0, 2], M[1, 2]), **kw)
+        if isinstance(shapes, engine.Sprite):
+            cv.sprite(shapes, M, anchor=(M[0, 2], M[1, 2]), **kw)
+        else:
+            cv.piece(shapes, M, anchor=(M[0, 2], M[1, 2]), **kw)
     scene.draw_foreground(cv, cam)
     return cv.finish(_G["vig"])
 
