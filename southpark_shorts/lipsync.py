@@ -21,7 +21,7 @@ def load_audio(path, sr=16000):
     return np.frombuffer(raw, np.float32).copy(), sr
 
 
-def analyse(path, n_frames=120):
+def analyse(path, n_frames=120, hard_rest_from=None):
     x, sr = load_audio(path)
     wins = []
     for f in range(0, n_frames, 2):
@@ -69,9 +69,10 @@ def analyse(path, n_frames=120):
     last_loud = max(i for i, w in enumerate(wins) if w["rms"] > 0.2 * peak_rms)
     for i in range(last_loud + 2, len(shapes)):
         shapes[i] = "REST"
-    for i in range(len(shapes)):
-        if wins[i]["f"] >= 116:
-            shapes[i] = "REST"
+    if hard_rest_from is not None:
+        for i in range(len(shapes)):
+            if wins[i]["f"] >= hard_rest_from:
+                shapes[i] = "REST"
     # de-chatter: drop single-window flickers between two identical neighbours
     for i in range(1, len(shapes) - 1):
         if shapes[i - 1] == shapes[i + 1] != shapes[i] and shapes[i] not in ("MBP", "REST"):
