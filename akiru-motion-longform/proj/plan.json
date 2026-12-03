@@ -1,0 +1,6271 @@
+{
+ "meta": {
+  "title": "Spinosaurus: 5-Ecosystem Gauntlet",
+  "voiceover": "voiceover.mp3",
+  "workdir": "work",
+  "bubbles": [
+   0,
+   0
+  ],
+  "title_lines": [],
+  "title_end": 0.1,
+  "auto_pops": true,
+  "ambience": 0.0,
+  "sfx_gain": 0.45
+ },
+ "backgrounds": {
+  "cretaceous": "img/bg_cretaceous.jpg",
+  "amazon_river": "img/bg_amazon_river.jpg",
+  "amazon_aerial": "img/bg_amazon_aerial.jpg",
+  "amazon_murky": "img/bg_amazon_murky.jpg",
+  "glades_canal": "img/bg_glades_canal.jpg",
+  "glades_aerial": "img/bg_glades_aerial.jpg",
+  "glades_swamp": "img/bg_glades_swamp.jpg",
+  "glades_underwater": "img/bg_glades_underwater.jpg",
+  "glades_dry": "img/bg_glades_dry.jpg",
+  "atlantic_surface": "img/bg_atlantic_surface.jpg",
+  "atlantic_under": "img/bg_atlantic_under.jpg",
+  "atlantic_deep": "img/bg_atlantic_deep.jpg",
+  "siberia_lena": "img/bg_siberia_lena.jpg",
+  "siberia_snow": "img/bg_siberia_snow.jpg",
+  "siberia_ice": "img/bg_siberia_ice.jpg",
+  "tokyo_bay": "img/bg_tokyo_bay.jpg",
+  "tokyo_port": "img/bg_tokyo_port.jpg"
+ },
+ "cutouts": {
+  "spino_side": {
+   "src": "img/spino_side.jpg",
+   "eyes": [
+    [
+     1103,
+     115,
+     17,
+     0.4,
+     0.05
+    ]
+   ]
+  },
+  "spino_side_f": {
+   "flip_of": "spino_side"
+  },
+  "spino_front": {
+   "src": "img/spino_front.jpg",
+   "eyes": [
+    [
+     137,
+     258,
+     16,
+     0.1,
+     0.1
+    ],
+    [
+     255,
+     258,
+     16,
+     -0.1,
+     0.1
+    ]
+   ]
+  },
+  "spino_tq": {
+   "src": "img/spino_tq.jpg",
+   "eyes": [
+    [
+     225,
+     270,
+     19,
+     -0.35,
+     0.05
+    ]
+   ]
+  },
+  "gator_cut": {
+   "src": "img/gator_cut.jpg",
+   "eyes": [
+    [
+     190,
+     75,
+     15,
+     -0.4,
+     0.05
+    ]
+   ]
+  },
+  "gator_f": {
+   "flip_of": "gator_cut"
+  },
+  "orca_cut": {
+   "src": "img/orca_cut.jpg",
+   "eyes": [
+    [
+     110,
+     262,
+     12,
+     -0.4,
+     0.0
+    ]
+   ]
+  }
+ },
+ "bg": [
+  {
+   "t0": 0,
+   "key": "cretaceous",
+   "style": "push",
+   "xf": 0,
+   "z0": 1.15,
+   "z1": 1.3,
+   "t1": 2.64
+  },
+  {
+   "t0": 2.64,
+   "key": "amazon_river",
+   "style": "still",
+   "xf": 0,
+   "t1": 5.81,
+   "z0": 1.02,
+   "z1": 1.06
+  },
+  {
+   "t0": 5.81,
+   "key": "glades_canal",
+   "style": "push",
+   "xf": 0,
+   "t1": 8.73
+  },
+  {
+   "t0": 8.73,
+   "key": "cretaceous",
+   "style": "still",
+   "xf": 0,
+   "z0": 1.0,
+   "z1": 1.0,
+   "t1": 14.21
+  },
+  {
+   "t0": 14.21,
+   "key": "atlantic_surface",
+   "style": "still",
+   "xf": 0,
+   "t1": 17.43,
+   "z0": 1.02,
+   "z1": 1.06
+  },
+  {
+   "t0": 17.43,
+   "key": "glades_aerial",
+   "style": "still",
+   "xf": 0,
+   "t1": 20.18,
+   "z0": 1.02,
+   "z1": 1.06
+  },
+  {
+   "t0": 20.18,
+   "key": "glades_aerial",
+   "style": "punch",
+   "xf": 0,
+   "t1": 21.08
+  },
+  {
+   "t0": 21.08,
+   "key": "atlantic_surface",
+   "style": "punch",
+   "xf": 0,
+   "t1": 21.99
+  },
+  {
+   "t0": 21.99,
+   "key": "siberia_snow",
+   "style": "punch",
+   "xf": 0,
+   "t1": 22.89
+  },
+  {
+   "t0": 22.89,
+   "key": "tokyo_port",
+   "style": "punch",
+   "xf": 0,
+   "t1": 23.8
+  },
+  {
+   "t0": 23.8,
+   "key": "amazon_aerial",
+   "style": "punch",
+   "xf": 0,
+   "t1": 24.65
+  },
+  {
+   "t0": 24.65,
+   "key": "cretaceous",
+   "style": "still",
+   "xf": 0,
+   "t1": 26.12,
+   "z0": 1.02,
+   "z1": 1.06
+  },
+  {
+   "t0": 26.12,
+   "key": "glades_aerial",
+   "style": "drift",
+   "xf": 0,
+   "t1": 28.93
+  },
+  {
+   "t0": 28.93,
+   "key": "glades_canal",
+   "style": "push",
+   "xf": 0,
+   "t1": 34.13
+  },
+  {
+   "t0": 34.13,
+   "key": "glades_swamp",
+   "style": "panr",
+   "xf": 0,
+   "t1": 38.19
+  },
+  {
+   "t0": 38.19,
+   "key": "glades_underwater",
+   "style": "push",
+   "xf": 0.25,
+   "t1": 42.15
+  },
+  {
+   "t0": 42.15,
+   "key": "amazon_murky",
+   "style": "drift",
+   "xf": 0,
+   "t1": 44.77
+  },
+  {
+   "t0": 44.77,
+   "key": "glades_underwater",
+   "style": "punch",
+   "xf": 0,
+   "t1": 47.49
+  },
+  {
+   "t0": 47.49,
+   "key": "glades_canal",
+   "style": "punch",
+   "xf": 0,
+   "t1": 52.11
+  },
+  {
+   "t0": 52.11,
+   "key": "glades_swamp",
+   "style": "pull",
+   "xf": 0,
+   "t1": 54.83
+  },
+  {
+   "t0": 54.83,
+   "key": "glades_canal",
+   "style": "drift",
+   "xf": 0,
+   "t1": 58.51
+  },
+  {
+   "t0": 58.51,
+   "key": "glades_canal",
+   "style": "still",
+   "xf": 0,
+   "z0": 1.05,
+   "z1": 1.1,
+   "t1": 68.43
+  },
+  {
+   "t0": 68.43,
+   "key": "glades_aerial",
+   "style": "push",
+   "xf": 0,
+   "t1": 70.57
+  },
+  {
+   "t0": 70.57,
+   "key": "glades_swamp",
+   "style": "punch",
+   "xf": 0,
+   "t1": 80.41
+  },
+  {
+   "t0": 80.41,
+   "key": "glades_dry",
+   "style": "push",
+   "xf": 0,
+   "t1": 84.53
+  },
+  {
+   "t0": 84.53,
+   "key": "glades_canal",
+   "style": "drift",
+   "xf": 0,
+   "t1": 89.13
+  },
+  {
+   "t0": 89.13,
+   "key": "glades_canal",
+   "style": "still",
+   "xf": 0,
+   "t1": 92.65,
+   "z0": 1.02,
+   "z1": 1.06
+  },
+  {
+   "t0": 92.65,
+   "key": "glades_dry",
+   "style": "still",
+   "xf": 0,
+   "t1": 98.45,
+   "z0": 1.02,
+   "z1": 1.06
+  },
+  {
+   "t0": 98.45,
+   "key": "atlantic_surface",
+   "style": "drift",
+   "xf": 0,
+   "t1": 102.83
+  },
+  {
+   "t0": 102.83,
+   "key": "atlantic_surface",
+   "style": "punch",
+   "xf": 0,
+   "t1": 106.01
+  },
+  {
+   "t0": 106.01,
+   "key": "atlantic_under",
+   "style": "push",
+   "xf": 0.25,
+   "t1": 109.43
+  },
+  {
+   "t0": 109.43,
+   "key": "atlantic_under",
+   "style": "still",
+   "xf": 0,
+   "t1": 113.96,
+   "z0": 1.02,
+   "z1": 1.06
+  },
+  {
+   "t0": 113.96,
+   "key": "atlantic_surface",
+   "style": "panl",
+   "xf": 0,
+   "t1": 116.83
+  },
+  {
+   "t0": 116.83,
+   "key": "atlantic_surface",
+   "style": "punch",
+   "xf": 0,
+   "t1": 118.37
+  },
+  {
+   "t0": 118.37,
+   "key": "atlantic_under",
+   "style": "still",
+   "xf": 0,
+   "t1": 125.81,
+   "z0": 1.02,
+   "z1": 1.06
+  },
+  {
+   "t0": 125.81,
+   "key": "atlantic_surface",
+   "style": "drift",
+   "xf": 0,
+   "t1": 129.29
+  },
+  {
+   "t0": 129.29,
+   "key": "atlantic_surface",
+   "style": "still",
+   "xf": 0,
+   "t1": 132.93,
+   "z0": 1.02,
+   "z1": 1.06
+  },
+  {
+   "t0": 132.93,
+   "key": "atlantic_under",
+   "style": "push",
+   "xf": 0,
+   "t1": 136.43
+  },
+  {
+   "t0": 136.43,
+   "key": "atlantic_deep",
+   "style": "pull",
+   "xf": 0,
+   "t1": 138.59
+  },
+  {
+   "t0": 138.59,
+   "key": "atlantic_under",
+   "style": "punch",
+   "xf": 0,
+   "t1": 142.79
+  },
+  {
+   "t0": 142.79,
+   "key": "atlantic_deep",
+   "style": "still",
+   "xf": 0,
+   "t1": 147.08,
+   "z0": 1.02,
+   "z1": 1.06
+  },
+  {
+   "t0": 147.08,
+   "key": "atlantic_surface",
+   "style": "pull",
+   "xf": 0,
+   "t1": 149.95
+  },
+  {
+   "t0": 149.95,
+   "key": "atlantic_deep",
+   "style": "push",
+   "xf": 0.3,
+   "t1": 152.53
+  },
+  {
+   "t0": 152.53,
+   "key": "atlantic_deep",
+   "style": "still",
+   "xf": 0,
+   "t1": 157.67,
+   "z0": 1.02,
+   "z1": 1.06
+  },
+  {
+   "t0": 157.67,
+   "key": "siberia_lena",
+   "style": "drift",
+   "xf": 0,
+   "t1": 162.61
+  },
+  {
+   "t0": 162.61,
+   "key": "siberia_lena",
+   "style": "push",
+   "xf": 0,
+   "t1": 165.61
+  },
+  {
+   "t0": 165.61,
+   "key": "siberia_lena",
+   "style": "still",
+   "xf": 0,
+   "t1": 167.09,
+   "z0": 1.02,
+   "z1": 1.06
+  },
+  {
+   "t0": 167.09,
+   "key": "siberia_lena",
+   "style": "panr",
+   "xf": 0,
+   "z0": 1.25,
+   "z1": 1.35,
+   "t1": 170.63
+  },
+  {
+   "t0": 170.63,
+   "key": "siberia_snow",
+   "style": "punch",
+   "xf": 0,
+   "t1": 172.93
+  },
+  {
+   "t0": 172.93,
+   "key": "siberia_snow",
+   "style": "push",
+   "xf": 0,
+   "t1": 176.13
+  },
+  {
+   "t0": 176.13,
+   "key": "cretaceous",
+   "style": "still",
+   "xf": 0,
+   "t1": 180.21,
+   "z0": 1.02,
+   "z1": 1.06
+  },
+  {
+   "t0": 180.21,
+   "key": "siberia_snow",
+   "style": "still",
+   "xf": 0,
+   "t1": 185.73,
+   "z0": 1.02,
+   "z1": 1.06
+  },
+  {
+   "t0": 185.73,
+   "key": "siberia_ice",
+   "style": "push",
+   "xf": 0,
+   "t1": 189.39
+  },
+  {
+   "t0": 189.39,
+   "key": "siberia_ice",
+   "style": "still",
+   "xf": 0,
+   "z0": 1.2,
+   "z1": 1.25,
+   "t1": 196.19
+  },
+  {
+   "t0": 196.19,
+   "key": "siberia_ice",
+   "style": "still",
+   "xf": 0,
+   "t1": 201.61,
+   "z0": 1.02,
+   "z1": 1.06
+  },
+  {
+   "t0": 201.61,
+   "key": "tokyo_bay",
+   "style": "drift",
+   "xf": 0,
+   "t1": 206.51
+  },
+  {
+   "t0": 206.51,
+   "key": "tokyo_bay",
+   "style": "push",
+   "xf": 0,
+   "t1": 211.55
+  },
+  {
+   "t0": 211.55,
+   "key": "tokyo_port",
+   "style": "panr",
+   "xf": 0,
+   "t1": 218.61
+  },
+  {
+   "t0": 218.61,
+   "key": "tokyo_bay",
+   "style": "pull",
+   "xf": 0,
+   "t1": 222.67
+  },
+  {
+   "t0": 222.67,
+   "key": "tokyo_port",
+   "style": "still",
+   "xf": 0,
+   "t1": 226.6,
+   "z0": 1.02,
+   "z1": 1.06
+  },
+  {
+   "t0": 226.6,
+   "key": "tokyo_bay",
+   "style": "punch",
+   "xf": 0,
+   "t1": 229.99
+  },
+  {
+   "t0": 229.99,
+   "key": "amazon_murky",
+   "style": "still",
+   "xf": 0,
+   "t1": 236.31,
+   "z0": 1.02,
+   "z1": 1.06
+  },
+  {
+   "t0": 236.31,
+   "key": "tokyo_port",
+   "style": "punch",
+   "xf": 0,
+   "t1": 238.59
+  },
+  {
+   "t0": 238.59,
+   "key": "tokyo_port",
+   "style": "still",
+   "xf": 0,
+   "t1": 244.97,
+   "z0": 1.02,
+   "z1": 1.06
+  },
+  {
+   "t0": 244.97,
+   "key": "amazon_aerial",
+   "style": "drift",
+   "xf": 0,
+   "t1": 247.73
+  },
+  {
+   "t0": 247.73,
+   "key": "amazon_aerial",
+   "style": "push",
+   "xf": 0,
+   "t1": 252.13
+  },
+  {
+   "t0": 252.13,
+   "key": "amazon_murky",
+   "style": "push",
+   "xf": 0,
+   "t1": 253.35
+  },
+  {
+   "t0": 253.35,
+   "key": "amazon_river",
+   "style": "still",
+   "xf": 0,
+   "t1": 259.32,
+   "z0": 1.02,
+   "z1": 1.06
+  },
+  {
+   "t0": 259.32,
+   "key": "amazon_river",
+   "style": "push",
+   "xf": 0,
+   "t1": 262.43
+  },
+  {
+   "t0": 262.43,
+   "key": "amazon_river",
+   "style": "still",
+   "xf": 0,
+   "t1": 265.41,
+   "z0": 1.02,
+   "z1": 1.06
+  },
+  {
+   "t0": 265.41,
+   "key": "amazon_murky",
+   "style": "push",
+   "xf": 0,
+   "t1": 269.77
+  },
+  {
+   "t0": 269.77,
+   "key": "amazon_aerial",
+   "style": "panl",
+   "xf": 0,
+   "t1": 275.13
+  },
+  {
+   "t0": 275.13,
+   "key": "amazon_river",
+   "style": "still",
+   "xf": 0,
+   "t1": 276.73,
+   "z0": 1.02,
+   "z1": 1.06
+  },
+  {
+   "t0": 276.73,
+   "key": "amazon_river",
+   "style": "still",
+   "xf": 0,
+   "t1": 281.09,
+   "z0": 1.02,
+   "z1": 1.06
+  },
+  {
+   "t0": 281.09,
+   "key": "amazon_aerial",
+   "style": "push",
+   "xf": 0,
+   "t1": 284.57
+  },
+  {
+   "t0": 284.57,
+   "key": "amazon_river",
+   "style": "drift",
+   "xf": 0,
+   "t1": 291.1
+  },
+  {
+   "t0": 291.1,
+   "key": "amazon_river",
+   "style": "still",
+   "xf": 0,
+   "t1": 295.63,
+   "z0": 1.02,
+   "z1": 1.06
+  },
+  {
+   "t0": 295.63,
+   "key": "atlantic_deep",
+   "style": "still",
+   "xf": 0,
+   "t1": 297.43,
+   "z0": 1.02,
+   "z1": 1.06
+  },
+  {
+   "t0": 297.43,
+   "key": "atlantic_surface",
+   "style": "punch",
+   "xf": 0,
+   "t1": 300.05
+  },
+  {
+   "t0": 300.05,
+   "key": "siberia_ice",
+   "style": "punch",
+   "xf": 0,
+   "t1": 301.77
+  },
+  {
+   "t0": 301.77,
+   "key": "tokyo_port",
+   "style": "punch",
+   "xf": 0,
+   "t1": 304.19
+  },
+  {
+   "t0": 304.19,
+   "key": "glades_dry",
+   "style": "punch",
+   "xf": 0,
+   "t1": 306.79
+  },
+  {
+   "t0": 306.79,
+   "key": "amazon_river",
+   "style": "still",
+   "xf": 0,
+   "t1": 309.51,
+   "z0": 1.02,
+   "z1": 1.06
+  },
+  {
+   "t0": 309.51,
+   "key": "amazon_river",
+   "style": "push",
+   "xf": 0.4,
+   "t1": 311.12
+  },
+  {
+   "t0": 311.12,
+   "key": "cretaceous",
+   "style": "push",
+   "xf": 1.0,
+   "t1": 311.88
+  }
+ ],
+ "dark": [
+  [
+   0,
+   0.0
+  ],
+  [
+   150.0,
+   0.0
+  ],
+  [
+   152.48,
+   0.45
+  ],
+  [
+   152.58,
+   0.0
+  ],
+  [
+   189.44,
+   0.0
+  ],
+  [
+   196.14,
+   0.35
+  ],
+  [
+   196.24,
+   0.0
+  ],
+  [
+   229.99,
+   0.0
+  ],
+  [
+   230.34,
+   0.35
+  ],
+  [
+   236.26,
+   0.35
+  ],
+  [
+   236.36,
+   0.0
+  ],
+  [
+   309.56,
+   0.0
+  ],
+  [
+   311.08,
+   0.0
+  ],
+  [
+   311.88,
+   0.6
+  ]
+ ],
+ "hud": [
+  {
+   "name": "ZONE 1 \u00b7 EVERGLADES",
+   "in": 26.37,
+   "out": 98.1,
+   "red_at": 96.28,
+   "keys": [
+    [
+     26.37,
+     0
+    ],
+    [
+     34.18,
+     60
+    ],
+    [
+     52.16,
+     4320
+    ],
+    [
+     80.46,
+     30240
+    ],
+    [
+     94.82,
+     34560
+    ],
+    [
+     312.88,
+     34560
+    ]
+   ]
+  },
+  {
+   "name": "ZONE 2 \u00b7 ATLANTIC",
+   "in": 98.7,
+   "out": 157.32,
+   "red_at": 154.68,
+   "keys": [
+    [
+     98.7,
+     0
+    ],
+    [
+     114.36,
+     360
+    ],
+    [
+     132.98,
+     2880
+    ],
+    [
+     151.16,
+     5616
+    ],
+    [
+     154.68,
+     5760
+    ],
+    [
+     312.88,
+     5760
+    ]
+   ]
+  },
+  {
+   "name": "ZONE 3 \u00b7 SIBERIA",
+   "in": 157.92,
+   "out": 201.26,
+   "red_at": 198.42,
+   "keys": [
+    [
+     157.92,
+     0
+    ],
+    [
+     167.14,
+     2880
+    ],
+    [
+     171.04,
+     3600
+    ],
+    [
+     185.78,
+     5760
+    ],
+    [
+     196.24,
+     8496
+    ],
+    [
+     198.42,
+     8640
+    ],
+    [
+     312.88,
+     8640
+    ]
+   ]
+  },
+  {
+   "name": "ZONE 4 \u00b7 TOKYO BAY",
+   "in": 201.86,
+   "out": 244.62,
+   "red_at": 241.28,
+   "keys": [
+    [
+     201.86,
+     0
+    ],
+    [
+     211.6,
+     720
+    ],
+    [
+     218.66,
+     10080
+    ],
+    [
+     230.04,
+     12960
+    ],
+    [
+     238.64,
+     15696
+    ],
+    [
+     241.28,
+     15840
+    ],
+    [
+     312.88,
+     15840
+    ]
+   ]
+  },
+  {
+   "name": "ZONE 5 \u00b7 AMAZON",
+   "in": 245.22,
+   "out": 295.38,
+   "red_at": 99999,
+   "keys": [
+    [
+     245.22,
+     0
+    ],
+    [
+     259.5,
+     43200
+    ],
+    [
+     291.24,
+     576000
+    ],
+    [
+     295.68,
+     1584000
+    ],
+    [
+     312.88,
+     1584000
+    ]
+   ]
+  }
+ ],
+ "items": [
+  {
+   "k": "label",
+   "t0": 0.35,
+   "t1": 2.6,
+   "x": 520,
+   "y": 190,
+   "text": "SPINOSAURUS\nAEGYPTIACUS",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 58,
+   "rot": -3
+  },
+  {
+   "k": "badge",
+   "t0": 0.5,
+   "t1": 14.1,
+   "x": 1660,
+   "y": 1010,
+   "badge": "live",
+   "from": 18240,
+   "to": 18960,
+   "dur": 13
+  },
+  {
+   "k": "ring",
+   "t0": 5.96,
+   "t1": 7.17,
+   "x": 975,
+   "y": 450,
+   "w": 460,
+   "h": 240,
+   "draw": 0.5
+  },
+  {
+   "k": "label",
+   "t0": 6.16,
+   "t1": 7.17,
+   "x": 640,
+   "y": 230,
+   "text": "2 M SAIL",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0,
+   "nopop": true
+  },
+  {
+   "k": "label",
+   "t0": 7.22,
+   "t1": 8.7,
+   "x": 420,
+   "y": 820,
+   "text": "PADDLE TAIL",
+   "bg": [
+    130,
+    210,
+    255
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0
+  },
+  {
+   "k": "big",
+   "t0": 8.78,
+   "t1": 11.64,
+   "x": 600,
+   "y": 240,
+   "text": "95 MILLION\nYEARS AGO",
+   "fill": [
+    255,
+    205,
+    60
+   ],
+   "size": 96,
+   "stamp": true,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 11.74,
+   "t1": 12.84,
+   "x": 600,
+   "y": 900,
+   "text": "MANGROVE RIVERS",
+   "bg": [
+    150,
+    225,
+    130
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0
+  },
+  {
+   "k": "regionmap",
+   "t0": 12.89,
+   "t1": 14.21,
+   "x": 960,
+   "y": 560,
+   "bbox": [
+    12,
+    36,
+    -18,
+    36
+   ],
+   "place": "NORTH AFRICA \u00b7 95 MYA",
+   "w": 900,
+   "pins": [
+    {
+     "lat": 31,
+     "lon": -4.5,
+     "label": "KEM KEM",
+     "t": 0.4
+    },
+    {
+     "lat": 28.3,
+     "lon": 28.9,
+     "label": "BAHARIYA",
+     "t": 0.7
+    }
+   ]
+  },
+  {
+   "k": "globe",
+   "t0": 14.21,
+   "t1": 17.43,
+   "x": 960,
+   "y": 560,
+   "size": 760,
+   "focus": [
+    [
+     14.26,
+     20,
+     -40
+    ],
+    [
+     17.48,
+     30,
+     60
+    ]
+   ],
+   "pins": [
+    {
+     "lat": 25.6,
+     "lon": -80.9,
+     "t": 15.68,
+     "label": "EVERGLADES"
+    },
+    {
+     "lat": 33,
+     "lon": -74,
+     "t": 15.93,
+     "label": "ATLANTIC"
+    },
+    {
+     "lat": 64,
+     "lon": 127,
+     "t": 16.18,
+     "label": "SIBERIA"
+    },
+    {
+     "lat": 35.5,
+     "lon": 139.8,
+     "t": 16.43,
+     "label": "TOKYO BAY"
+    },
+    {
+     "lat": -3,
+     "lon": -60,
+     "t": 16.68,
+     "label": "AMAZON"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      25,
+      15
+     ],
+     "to": [
+      25.6,
+      -80.9
+     ],
+     "t0": 15.68,
+     "t1": 16.88,
+     "color": [
+      255,
+      205,
+      60
+     ]
+    },
+    {
+     "from": [
+      25,
+      15
+     ],
+     "to": [
+      33,
+      -74
+     ],
+     "t0": 15.93,
+     "t1": 17.13,
+     "color": [
+      255,
+      205,
+      60
+     ]
+    },
+    {
+     "from": [
+      25,
+      15
+     ],
+     "to": [
+      64,
+      127
+     ],
+     "t0": 16.18,
+     "t1": 17.38,
+     "color": [
+      255,
+      205,
+      60
+     ]
+    },
+    {
+     "from": [
+      25,
+      15
+     ],
+     "to": [
+      35.5,
+      139.8
+     ],
+     "t0": 16.43,
+     "t1": 17.63,
+     "color": [
+      255,
+      205,
+      60
+     ]
+    },
+    {
+     "from": [
+      25,
+      15
+     ],
+     "to": [
+      -3,
+      -60
+     ],
+     "t0": 16.68,
+     "t1": 17.88,
+     "color": [
+      255,
+      205,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "k": "big",
+   "t0": 16.28,
+   "t1": 17.38,
+   "x": 960,
+   "y": 130,
+   "text": "5-ZONE STRESS TEST",
+   "fill": [
+    255,
+    205,
+    60
+   ],
+   "size": 80,
+   "stamp": false,
+   "rot": 0
+  },
+  {
+   "k": "card",
+   "t0": 17.48,
+   "t1": 20.13,
+   "x": 700,
+   "y": 600,
+   "img": "spino_tq",
+   "name": "SPINOSAURUS",
+   "slots": 4
+  },
+  {
+   "k": "watch",
+   "t0": 18.9,
+   "t1": 20.13,
+   "x": 1500,
+   "y": 640
+  },
+  {
+   "k": "label",
+   "t0": 19.5,
+   "t1": 20.13,
+   "x": 1500,
+   "y": 880,
+   "text": "0D 00:00",
+   "bg": [
+    150,
+    225,
+    130
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 50,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 20.26,
+   "t1": 21.03,
+   "x": 700,
+   "y": 400,
+   "text": "1 \u00b7 EVERGLADES",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 64,
+   "rot": 0,
+   "nopop": false
+  },
+  {
+   "k": "label",
+   "t0": 21.16,
+   "t1": 21.94,
+   "x": 700,
+   "y": 400,
+   "text": "2 \u00b7 ATLANTIC",
+   "bg": [
+    130,
+    210,
+    255
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 64,
+   "rot": 0,
+   "nopop": true
+  },
+  {
+   "k": "label",
+   "t0": 22.07,
+   "t1": 22.84,
+   "x": 700,
+   "y": 400,
+   "text": "3 \u00b7 SIBERIA",
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 64,
+   "rot": 0,
+   "nopop": true
+  },
+  {
+   "k": "label",
+   "t0": 22.97,
+   "t1": 23.75,
+   "x": 700,
+   "y": 400,
+   "text": "4 \u00b7 TOKYO BAY",
+   "bg": [
+    255,
+    150,
+    90
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 64,
+   "rot": 0,
+   "nopop": true
+  },
+  {
+   "k": "label",
+   "t0": 23.88,
+   "t1": 24.65,
+   "x": 700,
+   "y": 400,
+   "text": "5 \u00b7 AMAZON",
+   "bg": [
+    150,
+    225,
+    130
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 64,
+   "rot": 0,
+   "nopop": true
+  },
+  {
+   "k": "big",
+   "t0": 24.85,
+   "t1": 26.12,
+   "x": 960,
+   "y": 200,
+   "text": "WHICH ONE\nBREAKS IT?",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "size": 84,
+   "stamp": false,
+   "rot": 0
+  },
+  {
+   "k": "regionmap",
+   "t0": 26.17,
+   "t1": 28.93,
+   "x": 960,
+   "y": 560,
+   "bbox": [
+    24,
+    31.5,
+    -88,
+    -79
+   ],
+   "place": "ZONE 1 \u00b7 FLORIDA EVERGLADES",
+   "w": 820,
+   "pins": [
+    {
+     "lat": 25.6,
+     "lon": -80.9,
+     "label": "YOU",
+     "t": 0.5
+    }
+   ]
+  },
+  {
+   "k": "label",
+   "t0": 28.98,
+   "t1": 31.64,
+   "x": 380,
+   "y": 300,
+   "text": "WARM",
+   "bg": [
+    255,
+    150,
+    90
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0,
+   "icon": "check"
+  },
+  {
+   "k": "label",
+   "t0": 29.64,
+   "t1": 31.64,
+   "x": 400,
+   "y": 480,
+   "text": "SHALLOW",
+   "bg": [
+    130,
+    210,
+    255
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0,
+   "icon": "check"
+  },
+  {
+   "k": "label",
+   "t0": 30.38,
+   "t1": 31.64,
+   "x": 500,
+   "y": 660,
+   "text": "PACKED WITH FISH",
+   "bg": [
+    150,
+    225,
+    130
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0,
+   "icon": "check"
+  },
+  {
+   "k": "stars",
+   "t0": 31.74,
+   "t1": 34.13,
+   "x": 960,
+   "y": 470,
+   "n": 4,
+   "of": 5,
+   "title": "HABITAT MATCH",
+   "size": 120
+  },
+  {
+   "k": "watch",
+   "t0": 34.18,
+   "t1": 38.14,
+   "x": 360,
+   "y": 300
+  },
+  {
+   "k": "label",
+   "t0": 34.58,
+   "t1": 38.14,
+   "x": 700,
+   "y": 300,
+   "text": "HOUR 1",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0,
+   "nopop": true
+  },
+  {
+   "k": "label",
+   "t0": 36.68,
+   "t1": 38.14,
+   "x": 1150,
+   "y": 420,
+   "text": "SAWGRASS CHANNELS",
+   "bg": [
+    150,
+    225,
+    130
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 48,
+   "rot": 0
+  },
+  {
+   "k": "ring",
+   "t0": 39.68,
+   "t1": 42.1,
+   "x": 545,
+   "y": 590,
+   "w": 430,
+   "h": 200,
+   "draw": 0.5
+  },
+  {
+   "k": "label",
+   "t0": 39.98,
+   "t1": 42.1,
+   "x": 420,
+   "y": 300,
+   "text": "PRESSURE\nSENSORS",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 52,
+   "rot": 0,
+   "nopop": true
+  },
+  {
+   "k": "dash",
+   "t0": 42.2,
+   "t1": 44.77,
+   "x": 0,
+   "y": 0,
+   "pts": [
+    [
+     1480,
+     620
+    ],
+    [
+     1150,
+     560
+    ],
+    [
+     850,
+     640
+    ],
+    [
+     520,
+     580
+    ]
+   ],
+   "draw": 1.2,
+   "wave": 14,
+   "end": "arrow",
+   "color": [
+    255,
+    205,
+    60
+   ]
+  },
+  {
+   "k": "label",
+   "t0": 42.4,
+   "t1": 44.72,
+   "x": 960,
+   "y": 260,
+   "text": "MURKY WATER",
+   "bg": [
+    130,
+    210,
+    255
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0,
+   "nopop": true
+  },
+  {
+   "k": "scatter",
+   "t0": 44.82,
+   "t1": 47.49,
+   "x": 960,
+   "y": 600,
+   "w": 1300,
+   "h": 420,
+   "n": 70,
+   "shape": "fish",
+   "spread": 0.8,
+   "icon_size": 52,
+   "seed": 3
+  },
+  {
+   "k": "label",
+   "t0": 46.06,
+   "t1": 47.44,
+   "x": 960,
+   "y": 230,
+   "text": "LARGEMOUTH BASS",
+   "bg": [
+    150,
+    225,
+    130
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 47.74,
+   "t1": 50.56,
+   "x": 420,
+   "y": 260,
+   "text": "CONICAL TEETH",
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0
+  },
+  {
+   "k": "prop",
+   "t0": 50.66,
+   "t1": 52.11,
+   "x": 960,
+   "y": 620,
+   "name": "fish",
+   "size": 420
+  },
+  {
+   "k": "big",
+   "t0": 50.76,
+   "t1": 52.11,
+   "x": 960,
+   "y": 300,
+   "text": "EASY CALORIES",
+   "fill": [
+    150,
+    225,
+    130
+   ],
+   "size": 110,
+   "stamp": true,
+   "rot": 0
+  },
+  {
+   "k": "cal",
+   "t0": 52.16,
+   "t1": 54.83,
+   "x": 330,
+   "y": 330,
+   "word": "DAY",
+   "num": 3
+  },
+  {
+   "k": "label",
+   "t0": 53.82,
+   "t1": 54.78,
+   "x": 1000,
+   "y": 300,
+   "text": "LOCAL HEAVYWEIGHTS",
+   "bg": [
+    255,
+    150,
+    90
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 54.98,
+   "t1": 56.5,
+   "x": 760,
+   "y": 300,
+   "text": "AMERICAN ALLIGATOR",
+   "bg": [
+    150,
+    225,
+    130
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0
+  },
+  {
+   "k": "popup",
+   "t0": 56.6,
+   "t1": 58.51,
+   "x": 960,
+   "y": 520,
+   "head": "INVASIVE SPECIES",
+   "body": "BURMESE PYTHONS\nEVERGLADES",
+   "tone": "yellow",
+   "sign": "!",
+   "type": 0.8,
+   "w": 820
+  },
+  {
+   "k": "label",
+   "t0": 58.96,
+   "t1": 63.26,
+   "x": 1450,
+   "y": 1000,
+   "text": "4 M",
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 50,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 61.62,
+   "t1": 64.42,
+   "x": 560,
+   "y": 980,
+   "text": "15 M \u00b7 3X LONGER",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 50,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 63.36,
+   "t1": 64.42,
+   "x": 1450,
+   "y": 520,
+   "text": "BACKS OFF",
+   "bg": [
+    235,
+    70,
+    70
+   ],
+   "fg": [
+    255,
+    255,
+    255
+   ],
+   "size": 56,
+   "rot": 4
+  },
+  {
+   "k": "label",
+   "t0": 66.88,
+   "t1": 68.38,
+   "x": 1350,
+   "y": 980,
+   "text": "NO CHALLENGER",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 48,
+   "rot": 0,
+   "icon": "check"
+  },
+  {
+   "k": "watch",
+   "t0": 68.48,
+   "t1": 70.57,
+   "x": 560,
+   "y": 520
+  },
+  {
+   "k": "big",
+   "t0": 68.78,
+   "t1": 70.57,
+   "x": 1180,
+   "y": 520,
+   "text": "HOW LONG?",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "size": 110,
+   "stamp": false,
+   "rot": 0
+  },
+  {
+   "k": "big",
+   "t0": 70.62,
+   "t1": 71.85,
+   "x": 960,
+   "y": 300,
+   "text": "NOT FOREVER",
+   "fill": [
+    235,
+    70,
+    70
+   ],
+   "size": 120,
+   "stamp": true,
+   "rot": 0
+  },
+  {
+   "k": "counter",
+   "t0": 74.44,
+   "t1": 80.41,
+   "x": 960,
+   "y": 330,
+   "from": 0,
+   "to": 300,
+   "dur": 1.4,
+   "suffix": " KG / DAY",
+   "size": 130,
+   "fill": [
+    255,
+    150,
+    90
+   ]
+  },
+  {
+   "k": "scatter",
+   "t0": 74.84,
+   "t1": 80.41,
+   "x": 960,
+   "y": 760,
+   "w": 1300,
+   "h": 380,
+   "n": 300,
+   "shape": "fish",
+   "spread": 1.6,
+   "icon_size": 40,
+   "seed": 5
+  },
+  {
+   "k": "label",
+   "t0": 76.66,
+   "t1": 80.36,
+   "x": 960,
+   "y": 520,
+   "text": "EVERY. SINGLE. DAY.",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 56,
+   "rot": 0
+  },
+  {
+   "k": "cal",
+   "t0": 80.46,
+   "t1": 84.53,
+   "x": 330,
+   "y": 340,
+   "word": "WEEK",
+   "num": 3
+  },
+  {
+   "k": "label",
+   "t0": 82.32,
+   "t1": 84.48,
+   "x": 1100,
+   "y": 300,
+   "text": "CHANNELS: EMPTY",
+   "bg": [
+    235,
+    70,
+    70
+   ],
+   "fg": [
+    255,
+    255,
+    255
+   ],
+   "size": 54,
+   "rot": 0,
+   "icon": "x"
+  },
+  {
+   "k": "regionmap",
+   "t0": 84.58,
+   "t1": 89.13,
+   "x": 660,
+   "y": 560,
+   "bbox": [
+    24.5,
+    27.5,
+    -82.5,
+    -79.5
+   ],
+   "place": "TOWARD MIAMI",
+   "w": 820,
+   "pins": [
+    {
+     "lat": 25.6,
+     "lon": -80.9,
+     "label": "YOU",
+     "t": 0.2
+    },
+    {
+     "lat": 25.77,
+     "lon": -80.19,
+     "t": 1.6
+    }
+   ],
+   "route": [
+    [
+     25.6,
+     -80.9
+    ],
+    [
+     25.7,
+     -80.6
+    ],
+    [
+     25.77,
+     -80.25
+    ]
+   ],
+   "route_t": 0.5,
+   "route_dur": 1.6
+  },
+  {
+   "k": "popup",
+   "t0": 86.58,
+   "t1": 89.13,
+   "x": 1490,
+   "y": 720,
+   "head": "CANAL ALERT",
+   "body": "LARGE REPTILE\nIN DRAINAGE CANAL",
+   "tone": "red",
+   "sign": "!",
+   "type": 0.9,
+   "w": 620
+  },
+  {
+   "k": "prop",
+   "t0": 89.18,
+   "t1": 92.65,
+   "x": 420,
+   "y": 640,
+   "name": "boat",
+   "size": 380
+  },
+  {
+   "k": "prop",
+   "t0": 90.2,
+   "t1": 92.65,
+   "x": 960,
+   "y": 600,
+   "name": "sign",
+   "size": 300,
+   "text": "DAM"
+  },
+  {
+   "k": "prop",
+   "t0": 90.84,
+   "t1": 92.65,
+   "x": 1450,
+   "y": 640,
+   "name": "person",
+   "size": 230,
+   "hat": "hat"
+  },
+  {
+   "k": "label",
+   "t0": 89.28,
+   "t1": 92.6,
+   "x": 420,
+   "y": 400,
+   "text": "BOATS",
+   "bg": [
+    130,
+    210,
+    255
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 48,
+   "rot": 0,
+   "nopop": true
+  },
+  {
+   "k": "label",
+   "t0": 90.3,
+   "t1": 92.6,
+   "x": 960,
+   "y": 340,
+   "text": "DAMS",
+   "bg": [
+    255,
+    150,
+    90
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 48,
+   "rot": 0,
+   "nopop": true
+  },
+  {
+   "k": "label",
+   "t0": 91.04,
+   "t1": 92.6,
+   "x": 1450,
+   "y": 340,
+   "text": "WILDLIFE OFFICERS",
+   "bg": [
+    150,
+    225,
+    130
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 44,
+   "rot": 0,
+   "nopop": true
+  },
+  {
+   "k": "label",
+   "t0": 92.7,
+   "t1": 98.4,
+   "x": 470,
+   "y": 300,
+   "text": "TOTAL SURVIVAL TIME",
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 46,
+   "rot": 0
+  },
+  {
+   "k": "stamp",
+   "t0": 94.82,
+   "t1": 98.4,
+   "x": 470,
+   "y": 520,
+   "text": "24 DAYS",
+   "size": 110,
+   "stamp": true,
+   "srot": -5
+  },
+  {
+   "k": "stamp",
+   "t0": 96.28,
+   "t1": 98.4,
+   "x": 470,
+   "y": 780,
+   "text": "CAUGHT\nNOT KILLED",
+   "size": 64,
+   "color": [
+    200,
+    120,
+    30
+   ],
+   "stamp": true,
+   "srot": 4
+  },
+  {
+   "k": "table",
+   "t0": 93.0,
+   "t1": 98.45,
+   "x": 1290,
+   "y": 560,
+   "title": "SURVIVAL RECORD",
+   "cols": [
+    "ZONE",
+    "TIME",
+    "BEATEN BY"
+   ],
+   "rows": [
+    [
+     "EVERGLADES",
+     "24 DAYS",
+     "CAUGHT"
+    ]
+   ],
+   "empty": 4,
+   "hl": 0,
+   "reveal": 0.35,
+   "icons": [
+    "spino_side"
+   ],
+   "w": 760,
+   "row_h": 62
+  },
+  {
+   "k": "regionmap",
+   "t0": 98.5,
+   "t1": 102.83,
+   "x": 960,
+   "y": 560,
+   "bbox": [
+    22,
+    42,
+    -86,
+    -60
+   ],
+   "place": "ZONE 2 \u00b7 OPEN ATLANTIC",
+   "w": 860,
+   "pins": [
+    {
+     "lat": 33.0,
+     "lon": -76.2,
+     "label": "YOU",
+     "t": 0.5
+    }
+   ],
+   "scale_km": 500
+  },
+  {
+   "k": "label",
+   "t0": 100.94,
+   "t1": 102.78,
+   "x": 960,
+   "y": 960,
+   "text": "50 MILES OFF THE COAST",
+   "bg": [
+    130,
+    210,
+    255
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 46,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 102.88,
+   "t1": 105.88,
+   "x": 420,
+   "y": 300,
+   "text": "DEEP",
+   "bg": [
+    130,
+    210,
+    255
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 103.45,
+   "t1": 105.88,
+   "x": 960,
+   "y": 300,
+   "text": "COLD",
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 104.0,
+   "t1": 105.88,
+   "x": 1300,
+   "y": 480,
+   "text": "WIDE OPEN",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0
+  },
+  {
+   "k": "ring",
+   "t0": 107.34,
+   "t1": 109.38,
+   "x": 470,
+   "y": 650,
+   "w": 420,
+   "h": 200,
+   "draw": 0.5
+  },
+  {
+   "k": "label",
+   "t0": 107.64,
+   "t1": 109.38,
+   "x": 400,
+   "y": 880,
+   "text": "TAIL FIN",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0,
+   "nopop": true
+  },
+  {
+   "k": "label",
+   "t0": 109.68,
+   "t1": 113.91,
+   "x": 520,
+   "y": 950,
+   "text": "SHALLOW RIVERS",
+   "bg": [
+    150,
+    225,
+    130
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 44,
+   "rot": 0,
+   "icon": "check"
+  },
+  {
+   "k": "label",
+   "t0": 111.72,
+   "t1": 113.91,
+   "x": 1400,
+   "y": 950,
+   "text": "OPEN OCEAN",
+   "bg": [
+    235,
+    70,
+    70
+   ],
+   "fg": [
+    255,
+    255,
+    255
+   ],
+   "size": 44,
+   "rot": 0,
+   "icon": "x"
+  },
+  {
+   "k": "watch",
+   "t0": 114.06,
+   "t1": 116.83,
+   "x": 360,
+   "y": 330
+  },
+  {
+   "k": "label",
+   "t0": 114.36,
+   "t1": 116.78,
+   "x": 700,
+   "y": 330,
+   "text": "HOUR 6",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0,
+   "nopop": true
+  },
+  {
+   "k": "big",
+   "t0": 114.96,
+   "t1": 116.78,
+   "x": 1000,
+   "y": 700,
+   "text": "PROBLEM #1",
+   "fill": [
+    235,
+    70,
+    70
+   ],
+   "size": 100,
+   "stamp": true,
+   "rot": 0
+  },
+  {
+   "k": "popup",
+   "t0": 116.88,
+   "t1": 118.37,
+   "x": 960,
+   "y": 520,
+   "head": "WARNING",
+   "body": "SALT WATER\nSTRONG CURRENT",
+   "tone": "red",
+   "sign": "!",
+   "type": 0.6,
+   "w": 760
+  },
+  {
+   "k": "form",
+   "t0": 118.42,
+   "t1": 125.81,
+   "x": 960,
+   "y": 560,
+   "title": "SPECIES FORM",
+   "fields": [
+    [
+     "SALT GLANDS",
+     "NONE"
+    ],
+    [
+     "BUILT FOR",
+     "RIVERS"
+    ],
+    [
+     "OCEAN LIFE",
+     "PELAGIC?"
+    ]
+   ],
+   "checkbox": [
+    "OCEAN-READY",
+    false
+   ],
+   "check_t": 4.16,
+   "photo": "spino_side",
+   "type": 0.8,
+   "w": 880
+  },
+  {
+   "k": "ring",
+   "t0": 125.96,
+   "t1": 129.24,
+   "x": 1000,
+   "y": 575,
+   "w": 440,
+   "h": 230,
+   "draw": 0.5
+  },
+  {
+   "k": "label",
+   "t0": 127.18,
+   "t1": 129.24,
+   "x": 960,
+   "y": 250,
+   "text": "SAIL = DRAG CHUTE",
+   "bg": [
+    255,
+    150,
+    90
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0
+  },
+  {
+   "k": "counter",
+   "t0": 129.54,
+   "t1": 132.93,
+   "x": 960,
+   "y": 560,
+   "from": 1,
+   "to": 2,
+   "dur": 1.2,
+   "suffix": "X",
+   "size": 260,
+   "fill": [
+    255,
+    205,
+    60
+   ],
+   "decimals": 1
+  },
+  {
+   "k": "cal",
+   "t0": 132.98,
+   "t1": 136.43,
+   "x": 330,
+   "y": 330,
+   "word": "DAY",
+   "num": 2
+  },
+  {
+   "k": "label",
+   "t0": 134.6,
+   "t1": 136.38,
+   "x": 1420,
+   "y": 870,
+   "text": "ORCA POD",
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0
+  },
+  {
+   "k": "icon",
+   "t0": 136.48,
+   "t1": 138.59,
+   "x": 960,
+   "y": 520,
+   "name": "qmark",
+   "size": 200
+  },
+  {
+   "k": "label",
+   "t0": 136.68,
+   "t1": 138.54,
+   "x": 960,
+   "y": 800,
+   "text": "GREAT WHITE?",
+   "bg": [
+    235,
+    70,
+    70
+   ],
+   "fg": [
+    255,
+    255,
+    255
+   ],
+   "size": 54,
+   "rot": 0,
+   "nopop": true
+  },
+  {
+   "k": "label",
+   "t0": 141.1,
+   "t1": 142.74,
+   "x": 450,
+   "y": 300,
+   "text": "7-FOOT JAWS",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0
+  },
+  {
+   "k": "dash",
+   "t0": 142.94,
+   "t1": 147.08,
+   "x": 0,
+   "y": 0,
+   "pts": [
+    [
+     720,
+     360
+    ],
+    [
+     760,
+     560
+    ],
+    [
+     800,
+     760
+    ]
+   ],
+   "draw": 0.8,
+   "end": "arrow",
+   "color": [
+    235,
+    70,
+    70
+   ]
+  },
+  {
+   "k": "scatter",
+   "t0": 143.14,
+   "t1": 147.08,
+   "x": 1150,
+   "y": 860,
+   "w": 900,
+   "h": 260,
+   "n": 24,
+   "shape": "fish",
+   "spread": 0.8,
+   "icon_size": 60,
+   "seed": 9
+  },
+  {
+   "k": "label",
+   "t0": 143.44,
+   "t1": 147.08,
+   "x": 1350,
+   "y": 520,
+   "text": "TOO DEEP",
+   "bg": [
+    235,
+    70,
+    70
+   ],
+   "fg": [
+    255,
+    255,
+    255
+   ],
+   "size": 54,
+   "rot": 0,
+   "nopop": true,
+   "icon": "x"
+  },
+  {
+   "k": "label",
+   "t0": 145.58,
+   "t1": 147.08,
+   "x": 1150,
+   "y": 680,
+   "text": "TUNA \u00b7 SQUID",
+   "bg": [
+    130,
+    210,
+    255
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 46,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 147.14,
+   "t1": 149.9,
+   "x": 420,
+   "y": 300,
+   "text": "DEHYDRATED",
+   "bg": [
+    255,
+    150,
+    90
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 48,
+   "rot": 0,
+   "icon": "x"
+  },
+  {
+   "k": "label",
+   "t0": 148.18,
+   "t1": 149.9,
+   "x": 960,
+   "y": 470,
+   "text": "EXHAUSTED",
+   "bg": [
+    255,
+    150,
+    90
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 48,
+   "rot": 0,
+   "icon": "x"
+  },
+  {
+   "k": "label",
+   "t0": 149.12,
+   "t1": 149.9,
+   "x": 1450,
+   "y": 640,
+   "text": "STARVING",
+   "bg": [
+    235,
+    70,
+    70
+   ],
+   "fg": [
+    255,
+    255,
+    255
+   ],
+   "size": 48,
+   "rot": 0,
+   "icon": "x"
+  },
+  {
+   "k": "big",
+   "t0": 150.0,
+   "t1": 152.48,
+   "x": 960,
+   "y": 240,
+   "text": "A BLUE DESERT",
+   "fill": [
+    130,
+    210,
+    255
+   ],
+   "size": 100,
+   "stamp": false,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 152.58,
+   "t1": 157.62,
+   "x": 470,
+   "y": 300,
+   "text": "TOTAL SURVIVAL TIME",
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 46,
+   "rot": 0
+  },
+  {
+   "k": "stamp",
+   "t0": 154.68,
+   "t1": 157.62,
+   "x": 470,
+   "y": 520,
+   "text": "4 DAYS",
+   "size": 120,
+   "stamp": true,
+   "srot": -5
+  },
+  {
+   "k": "stamp",
+   "t0": 155.7,
+   "t1": 157.62,
+   "x": 470,
+   "y": 780,
+   "text": "BEATEN BY\nTHE OPEN SEA",
+   "size": 60,
+   "stamp": true,
+   "srot": 4
+  },
+  {
+   "k": "table",
+   "t0": 152.88,
+   "t1": 157.67,
+   "x": 1290,
+   "y": 560,
+   "title": "SURVIVAL RECORD",
+   "cols": [
+    "ZONE",
+    "TIME",
+    "BEATEN BY"
+   ],
+   "rows": [
+    [
+     "EVERGLADES",
+     "24 DAYS",
+     "CAUGHT"
+    ],
+    [
+     "ATLANTIC",
+     "4 DAYS",
+     "OPEN SEA"
+    ]
+   ],
+   "empty": 3,
+   "hl": 1,
+   "reveal": 0.35,
+   "icons": [
+    "spino_side",
+    "spino_side"
+   ],
+   "w": 760,
+   "row_h": 62
+  },
+  {
+   "k": "regionmap",
+   "t0": 157.72,
+   "t1": 162.61,
+   "x": 960,
+   "y": 560,
+   "bbox": [
+    48,
+    76,
+    95,
+    150
+   ],
+   "place": "ZONE 3 \u00b7 LENA RIVER, SIBERIA",
+   "w": 860,
+   "pins": [
+    {
+     "lat": 64,
+     "lon": 127,
+     "label": "YOU",
+     "t": 0.5
+    }
+   ],
+   "route": [
+    [
+     72.5,
+     126.5
+    ],
+    [
+     66.5,
+     123.5
+    ],
+    [
+     62,
+     129.7
+    ],
+    [
+     60,
+     125
+    ]
+   ],
+   "route_t": 0.8,
+   "route_dur": 2.0
+  },
+  {
+   "k": "label",
+   "t0": 160.32,
+   "t1": 162.56,
+   "x": 960,
+   "y": 980,
+   "text": "LATE AUTUMN",
+   "bg": [
+    255,
+    150,
+    90
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 46,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 162.66,
+   "t1": 165.56,
+   "x": 420,
+   "y": 300,
+   "text": "FRESH WATER",
+   "bg": [
+    130,
+    210,
+    255
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0,
+   "icon": "check"
+  },
+  {
+   "k": "label",
+   "t0": 163.86,
+   "t1": 165.56,
+   "x": 1100,
+   "y": 460,
+   "text": "BIG RIVER CHANNELS",
+   "bg": [
+    150,
+    225,
+    130
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 48,
+   "rot": 0,
+   "icon": "check"
+  },
+  {
+   "k": "stars",
+   "t0": 165.66,
+   "t1": 167.09,
+   "x": 960,
+   "y": 330,
+   "n": 3,
+   "of": 5,
+   "title": "HABITAT MATCH",
+   "size": 110
+  },
+  {
+   "k": "scatter",
+   "t0": 165.96,
+   "t1": 167.09,
+   "x": 960,
+   "y": 780,
+   "w": 1200,
+   "h": 300,
+   "n": 40,
+   "shape": "fish",
+   "spread": 0.7,
+   "icon_size": 56,
+   "seed": 11
+  },
+  {
+   "k": "label",
+   "t0": 167.34,
+   "t1": 170.58,
+   "x": 450,
+   "y": 290,
+   "text": "48 HOURS",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 169.16,
+   "t1": 170.58,
+   "x": 1150,
+   "y": 400,
+   "text": "HUNTING WELL",
+   "bg": [
+    150,
+    225,
+    130
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 50,
+   "rot": 0,
+   "icon": "check"
+  },
+  {
+   "k": "popup",
+   "t0": 171.04,
+   "t1": 172.93,
+   "x": 960,
+   "y": 500,
+   "head": "WEATHER ALERT: -18\u00b0C",
+   "body": "LENA RIVER BASIN\nHARD FREEZE TONIGHT",
+   "tone": "blue",
+   "sign": "!",
+   "type": 0.9,
+   "w": 860
+  },
+  {
+   "k": "icon",
+   "t0": 171.44,
+   "t1": 172.93,
+   "x": 400,
+   "y": 820,
+   "name": "snow",
+   "size": 150
+  },
+  {
+   "k": "counter",
+   "t0": 172.98,
+   "t1": 176.13,
+   "x": 960,
+   "y": 420,
+   "from": 5,
+   "to": -18,
+   "dur": 1.6,
+   "suffix": "\u00b0C",
+   "size": 220,
+   "fill": [
+    130,
+    210,
+    255
+   ]
+  },
+  {
+   "k": "label",
+   "t0": 173.78,
+   "t1": 176.08,
+   "x": 960,
+   "y": 760,
+   "text": "BELOW FREEZING",
+   "bg": [
+    130,
+    210,
+    255
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0
+  },
+  {
+   "k": "photo",
+   "t0": 176.18,
+   "t1": 180.21,
+   "x": 700,
+   "y": 560,
+   "src": "cretaceous",
+   "w": 760,
+   "caption": "CRETACEOUS: HOT"
+  },
+  {
+   "k": "icon",
+   "t0": 176.48,
+   "t1": 180.21,
+   "x": 1450,
+   "y": 380,
+   "name": "sun",
+   "size": 160
+  },
+  {
+   "k": "label",
+   "t0": 179.18,
+   "t1": 180.16,
+   "x": 1450,
+   "y": 720,
+   "text": "NO BLUBBER",
+   "bg": [
+    235,
+    70,
+    70
+   ],
+   "fg": [
+    255,
+    255,
+    255
+   ],
+   "size": 54,
+   "rot": 0,
+   "icon": "x"
+  },
+  {
+   "k": "ring",
+   "t0": 180.66,
+   "t1": 185.68,
+   "x": 1030,
+   "y": 505,
+   "w": 470,
+   "h": 250,
+   "draw": 0.6
+  },
+  {
+   "k": "dash",
+   "t0": 181.26,
+   "t1": 185.68,
+   "x": 0,
+   "y": 0,
+   "pts": [
+    [
+     1030,
+     390
+    ],
+    [
+     1010,
+     280
+    ],
+    [
+     1050,
+     190
+    ]
+   ],
+   "draw": 0.8,
+   "wave": 12,
+   "end": "arrow",
+   "color": [
+    255,
+    150,
+    90
+   ]
+  },
+  {
+   "k": "label",
+   "t0": 184.26,
+   "t1": 185.68,
+   "x": 460,
+   "y": 250,
+   "text": "SAIL = RADIATOR",
+   "bg": [
+    255,
+    150,
+    90
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0
+  },
+  {
+   "k": "cal",
+   "t0": 185.78,
+   "t1": 189.39,
+   "x": 330,
+   "y": 330,
+   "word": "DAY",
+   "num": 4
+  },
+  {
+   "k": "label",
+   "t0": 186.7,
+   "t1": 189.34,
+   "x": 1100,
+   "y": 330,
+   "text": "SLUSH ICE",
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0
+  },
+  {
+   "k": "icon",
+   "t0": 187.1,
+   "t1": 189.39,
+   "x": 1100,
+   "y": 620,
+   "name": "snow",
+   "size": 130
+  },
+  {
+   "k": "icon",
+   "t0": 189.44,
+   "t1": 194.97,
+   "x": 420,
+   "y": 520,
+   "name": "hourglass",
+   "size": 150
+  },
+  {
+   "k": "label",
+   "t0": 189.64,
+   "t1": 194.92,
+   "x": 520,
+   "y": 300,
+   "text": "METABOLISM: CRAWL",
+   "bg": [
+    255,
+    150,
+    90
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 48,
+   "rot": 0,
+   "nopop": true
+  },
+  {
+   "k": "label",
+   "t0": 191.84,
+   "t1": 196.14,
+   "x": 1250,
+   "y": 260,
+   "text": "MUSCLES STIFFEN",
+   "bg": [
+    130,
+    210,
+    255
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 194.82,
+   "t1": 196.14,
+   "x": 560,
+   "y": 900,
+   "text": "TOO SLOW TO AMBUSH",
+   "bg": [
+    235,
+    70,
+    70
+   ],
+   "fg": [
+    255,
+    255,
+    255
+   ],
+   "size": 46,
+   "rot": 0,
+   "icon": "x"
+  },
+  {
+   "k": "label",
+   "t0": 196.24,
+   "t1": 201.56,
+   "x": 470,
+   "y": 300,
+   "text": "TOTAL SURVIVAL TIME",
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 46,
+   "rot": 0
+  },
+  {
+   "k": "stamp",
+   "t0": 198.42,
+   "t1": 201.56,
+   "x": 470,
+   "y": 520,
+   "text": "6 DAYS",
+   "size": 120,
+   "stamp": true,
+   "srot": -5
+  },
+  {
+   "k": "stamp",
+   "t0": 199.66,
+   "t1": 201.56,
+   "x": 470,
+   "y": 780,
+   "text": "BEATEN BY\nTHE COLD",
+   "size": 64,
+   "stamp": true,
+   "srot": 4,
+   "color": [
+    60,
+    120,
+    220
+   ]
+  },
+  {
+   "k": "table",
+   "t0": 196.54,
+   "t1": 201.61,
+   "x": 1290,
+   "y": 560,
+   "title": "SURVIVAL RECORD",
+   "cols": [
+    "ZONE",
+    "TIME",
+    "BEATEN BY"
+   ],
+   "rows": [
+    [
+     "EVERGLADES",
+     "24 DAYS",
+     "CAUGHT"
+    ],
+    [
+     "ATLANTIC",
+     "4 DAYS",
+     "OPEN SEA"
+    ],
+    [
+     "SIBERIA",
+     "6 DAYS",
+     "THE COLD"
+    ]
+   ],
+   "empty": 2,
+   "hl": 2,
+   "reveal": 0.35,
+   "icons": [
+    "spino_side",
+    "spino_side",
+    "spino_side"
+   ],
+   "w": 760,
+   "row_h": 62
+  },
+  {
+   "k": "regionmap",
+   "t0": 201.66,
+   "t1": 206.51,
+   "x": 960,
+   "y": 540,
+   "bbox": [
+    33.2,
+    37.3,
+    137.2,
+    142.4
+   ],
+   "place": "ZONE 4 \u00b7 TOKYO BAY",
+   "w": 820,
+   "pins": [
+    {
+     "lat": 35.45,
+     "lon": 139.85,
+     "label": "YOU",
+     "t": 0.5
+    }
+   ]
+  },
+  {
+   "k": "label",
+   "t0": 204.02,
+   "t1": 206.46,
+   "x": 960,
+   "y": 980,
+   "text": "BUSIEST URBAN WATERWAY",
+   "bg": [
+    255,
+    150,
+    90
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 44,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 206.56,
+   "t1": 211.5,
+   "x": 420,
+   "y": 300,
+   "text": "NUTRIENT-RICH",
+   "bg": [
+    150,
+    225,
+    130
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 48,
+   "rot": 0,
+   "icon": "check"
+  },
+  {
+   "k": "scatter",
+   "t0": 208.14,
+   "t1": 211.55,
+   "x": 1250,
+   "y": 800,
+   "w": 900,
+   "h": 300,
+   "n": 60,
+   "shape": "fish",
+   "spread": 0.8,
+   "icon_size": 48,
+   "seed": 13
+  },
+  {
+   "k": "label",
+   "t0": 208.34,
+   "t1": 211.5,
+   "x": 1100,
+   "y": 520,
+   "text": "SEA BASS",
+   "bg": [
+    130,
+    210,
+    255
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 48,
+   "rot": 0,
+   "nopop": true
+  },
+  {
+   "k": "label",
+   "t0": 209.7,
+   "t1": 211.5,
+   "x": 1400,
+   "y": 300,
+   "text": "PREDATORS: 0",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 48,
+   "rot": 0,
+   "icon": "check"
+  },
+  {
+   "k": "stars",
+   "t0": 206.86,
+   "t1": 211.55,
+   "x": 560,
+   "y": 560,
+   "n": 4,
+   "of": 5,
+   "title": "HABITAT MATCH",
+   "size": 80
+  },
+  {
+   "k": "watch",
+   "t0": 211.6,
+   "t1": 216.69,
+   "x": 360,
+   "y": 330
+  },
+  {
+   "k": "label",
+   "t0": 211.9,
+   "t1": 216.64,
+   "x": 700,
+   "y": 330,
+   "text": "HOUR 12",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0,
+   "nopop": true
+  },
+  {
+   "k": "label",
+   "t0": 213.9,
+   "t1": 216.64,
+   "x": 1200,
+   "y": 560,
+   "text": "INDUSTRIAL SEA WALLS",
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 44,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 216.74,
+   "t1": 218.56,
+   "x": 1100,
+   "y": 560,
+   "text": "WARM OUTFLOW = FISH",
+   "bg": [
+    255,
+    150,
+    90
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 48,
+   "rot": 0
+  },
+  {
+   "k": "icon",
+   "t0": 217.04,
+   "t1": 218.61,
+   "x": 560,
+   "y": 360,
+   "name": "sun",
+   "size": 130
+  },
+  {
+   "k": "cal",
+   "t0": 218.66,
+   "t1": 222.67,
+   "x": 330,
+   "y": 330,
+   "word": "WEEK",
+   "num": 1
+  },
+  {
+   "k": "label",
+   "t0": 220.02,
+   "t1": 222.62,
+   "x": 650,
+   "y": 620,
+   "text": "THRIVING",
+   "bg": [
+    150,
+    225,
+    130
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0,
+   "icon": "check"
+  },
+  {
+   "k": "big",
+   "t0": 222.72,
+   "t1": 226.6,
+   "x": 960,
+   "y": 300,
+   "text": "THE CATCH",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "size": 140,
+   "stamp": true,
+   "rot": -3
+  },
+  {
+   "k": "label",
+   "t0": 223.68,
+   "t1": 226.6,
+   "x": 450,
+   "y": 700,
+   "text": "NOISE",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 224.5,
+   "t1": 226.6,
+   "x": 960,
+   "y": 760,
+   "text": "SONAR",
+   "bg": [
+    130,
+    210,
+    255
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 225.1,
+   "t1": 226.6,
+   "x": 1450,
+   "y": 700,
+   "text": "STEEL",
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0
+  },
+  {
+   "k": "prop",
+   "t0": 226.7,
+   "t1": 229.99,
+   "x": 960,
+   "y": 640,
+   "name": "boat",
+   "size": 760,
+   "color": [
+    200,
+    60,
+    50
+   ]
+  },
+  {
+   "k": "counter",
+   "t0": 226.92,
+   "t1": 229.99,
+   "x": 960,
+   "y": 260,
+   "from": 0,
+   "to": 10000,
+   "dur": 1.2,
+   "suffix": " TONS",
+   "size": 110,
+   "fill": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "k": "icon",
+   "t0": 228.54,
+   "t1": 229.99,
+   "x": 1600,
+   "y": 920,
+   "name": "hourglass",
+   "size": 130
+  },
+  {
+   "k": "label",
+   "t0": 228.74,
+   "t1": 229.94,
+   "x": 400,
+   "y": 960,
+   "text": "EVERY FEW MINUTES",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 46,
+   "rot": 0,
+   "nopop": true
+  },
+  {
+   "k": "label",
+   "t0": 230.24,
+   "t1": 236.26,
+   "x": 450,
+   "y": 280,
+   "text": "BLINDED",
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0
+  },
+  {
+   "k": "popup",
+   "t0": 232.68,
+   "t1": 236.31,
+   "x": 560,
+   "y": 640,
+   "head": "SONAR ALERT",
+   "body": "PROPELLER NOISE\nLOW-FREQ PINGS",
+   "tone": "red",
+   "sign": "!",
+   "type": 0.8,
+   "w": 640
+  },
+  {
+   "k": "prop",
+   "t0": 237.96,
+   "t1": 238.59,
+   "x": 520,
+   "y": 760,
+   "name": "boat",
+   "size": 640,
+   "color": [
+    200,
+    60,
+    50
+   ]
+  },
+  {
+   "k": "label",
+   "t0": 237.96,
+   "t1": 238.54,
+   "x": 900,
+   "y": 300,
+   "text": "MAIN SHIPPING LANE",
+   "bg": [
+    235,
+    70,
+    70
+   ],
+   "fg": [
+    255,
+    255,
+    255
+   ],
+   "size": 54,
+   "rot": 0,
+   "nopop": true
+  },
+  {
+   "k": "label",
+   "t0": 238.64,
+   "t1": 244.92,
+   "x": 470,
+   "y": 300,
+   "text": "TOTAL SURVIVAL TIME",
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 46,
+   "rot": 0
+  },
+  {
+   "k": "stamp",
+   "t0": 241.28,
+   "t1": 244.92,
+   "x": 470,
+   "y": 520,
+   "text": "11 DAYS",
+   "size": 115,
+   "stamp": true,
+   "srot": -5
+  },
+  {
+   "k": "stamp",
+   "t0": 242.6,
+   "t1": 244.92,
+   "x": 470,
+   "y": 780,
+   "text": "BEATEN BY\nHEAVY INDUSTRY",
+   "size": 56,
+   "stamp": true,
+   "srot": 4
+  },
+  {
+   "k": "table",
+   "t0": 238.94,
+   "t1": 244.97,
+   "x": 1290,
+   "y": 560,
+   "title": "SURVIVAL RECORD",
+   "cols": [
+    "ZONE",
+    "TIME",
+    "BEATEN BY"
+   ],
+   "rows": [
+    [
+     "EVERGLADES",
+     "24 DAYS",
+     "CAUGHT"
+    ],
+    [
+     "ATLANTIC",
+     "4 DAYS",
+     "OPEN SEA"
+    ],
+    [
+     "SIBERIA",
+     "6 DAYS",
+     "THE COLD"
+    ],
+    [
+     "TOKYO BAY",
+     "11 DAYS",
+     "INDUSTRY"
+    ]
+   ],
+   "empty": 1,
+   "hl": 3,
+   "reveal": 0.35,
+   "icons": [
+    "spino_side",
+    "spino_side",
+    "spino_side",
+    "spino_side"
+   ],
+   "w": 760,
+   "row_h": 62
+  },
+  {
+   "k": "regionmap",
+   "t0": 245.02,
+   "t1": 247.73,
+   "x": 960,
+   "y": 560,
+   "bbox": [
+    -20,
+    8,
+    -82,
+    -42
+   ],
+   "place": "ZONE 5 \u00b7 AMAZON BASIN",
+   "w": 820,
+   "pins": [
+    {
+     "lat": -3.1,
+     "lon": -60.0,
+     "label": "YOU",
+     "t": 0.4
+    }
+   ],
+   "zones": [
+    {
+     "lat": -5,
+     "lon": -62,
+     "km": 1300,
+     "color": [
+      90,
+      200,
+      110
+     ]
+    }
+   ]
+  },
+  {
+   "k": "counter",
+   "t0": 247.78,
+   "t1": 252.13,
+   "x": 960,
+   "y": 300,
+   "from": 0,
+   "to": 3000000,
+   "dur": 1.6,
+   "suffix": " SQ MI",
+   "size": 110,
+   "fill": [
+    150,
+    225,
+    130
+   ]
+  },
+  {
+   "k": "label",
+   "t0": 249.68,
+   "t1": 252.08,
+   "x": 450,
+   "y": 640,
+   "text": "WARM",
+   "bg": [
+    255,
+    150,
+    90
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 48,
+   "rot": 0,
+   "icon": "check"
+  },
+  {
+   "k": "label",
+   "t0": 250.18,
+   "t1": 252.08,
+   "x": 960,
+   "y": 760,
+   "text": "MUDDY",
+   "bg": [
+    200,
+    160,
+    110
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 48,
+   "rot": 0,
+   "icon": "check"
+  },
+  {
+   "k": "label",
+   "t0": 250.68,
+   "t1": 252.08,
+   "x": 1450,
+   "y": 640,
+   "text": "CONNECTED",
+   "bg": [
+    130,
+    210,
+    255
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 48,
+   "rot": 0,
+   "icon": "check"
+  },
+  {
+   "k": "label",
+   "t0": 252.18,
+   "t1": 253.3,
+   "x": 960,
+   "y": 260,
+   "text": "FLOODED FORESTS",
+   "bg": [
+    150,
+    225,
+    130
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0
+  },
+  {
+   "k": "prop",
+   "t0": 255.26,
+   "t1": 259.32,
+   "x": 450,
+   "y": 450,
+   "name": "fish",
+   "size": 380,
+   "color": [
+    200,
+    110,
+    70
+   ]
+  },
+  {
+   "k": "label",
+   "t0": 255.36,
+   "t1": 259.32,
+   "x": 450,
+   "y": 620,
+   "text": "ARAPAIMA",
+   "bg": [
+    255,
+    150,
+    90
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 44,
+   "rot": 0,
+   "nopop": true
+  },
+  {
+   "k": "prop",
+   "t0": 256.32,
+   "t1": 259.32,
+   "x": 1450,
+   "y": 450,
+   "name": "fish",
+   "size": 340,
+   "color": [
+    150,
+    140,
+    120
+   ]
+  },
+  {
+   "k": "label",
+   "t0": 256.42,
+   "t1": 259.32,
+   "x": 1450,
+   "y": 620,
+   "text": "GIANT CATFISH",
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 44,
+   "rot": 0,
+   "nopop": true
+  },
+  {
+   "k": "label",
+   "t0": 257.44,
+   "t1": 259.32,
+   "x": 560,
+   "y": 990,
+   "text": "CAIMANS",
+   "bg": [
+    150,
+    225,
+    130
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 44,
+   "rot": 0
+  },
+  {
+   "k": "prop",
+   "t0": 258.02,
+   "t1": 259.32,
+   "x": 1400,
+   "y": 860,
+   "name": "fish",
+   "size": 360,
+   "color": [
+    120,
+    140,
+    160
+   ]
+  },
+  {
+   "k": "label",
+   "t0": 258.12,
+   "t1": 259.32,
+   "x": 1400,
+   "y": 1000,
+   "text": "BULL SHARKS",
+   "bg": [
+    130,
+    210,
+    255
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 44,
+   "rot": 0,
+   "nopop": true
+  },
+  {
+   "k": "cal",
+   "t0": 259.5,
+   "t1": 262.43,
+   "x": 330,
+   "y": 330,
+   "word": "MONTH",
+   "num": 1
+  },
+  {
+   "k": "stars",
+   "t0": 261.16,
+   "t1": 262.43,
+   "x": 1200,
+   "y": 320,
+   "n": 5,
+   "of": 5,
+   "title": "HABITAT MATCH",
+   "size": 90
+  },
+  {
+   "k": "photo",
+   "t0": 262.48,
+   "t1": 265.41,
+   "x": 560,
+   "y": 560,
+   "src": "cretaceous",
+   "w": 640,
+   "caption": "CRETACEOUS AFRICA",
+   "rot": -3
+  },
+  {
+   "k": "photo",
+   "t0": 262.88,
+   "t1": 265.41,
+   "x": 1360,
+   "y": 560,
+   "src": "amazon_river",
+   "w": 640,
+   "caption": "AMAZON TODAY",
+   "rot": 3
+  },
+  {
+   "k": "big",
+   "t0": 263.38,
+   "t1": 265.41,
+   "x": 960,
+   "y": 900,
+   "text": "=",
+   "fill": [
+    150,
+    225,
+    130
+   ],
+   "size": 160,
+   "stamp": true,
+   "rot": 0
+  },
+  {
+   "k": "ring",
+   "t0": 265.66,
+   "t1": 269.72,
+   "x": 545,
+   "y": 590,
+   "w": 430,
+   "h": 200,
+   "draw": 0.5
+  },
+  {
+   "k": "label",
+   "t0": 267.06,
+   "t1": 269.72,
+   "x": 480,
+   "y": 280,
+   "text": "ZERO VISIBILITY",
+   "bg": [
+    130,
+    210,
+    255
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 268.06,
+   "t1": 269.72,
+   "x": 600,
+   "y": 920,
+   "text": "SNOUT SENSORS WIN",
+   "bg": [
+    150,
+    225,
+    130
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 46,
+   "rot": 0,
+   "icon": "check"
+  },
+  {
+   "k": "label",
+   "t0": 270.02,
+   "t1": 275.08,
+   "x": 960,
+   "y": 260,
+   "text": "NEVER RUNS OUT OF TERRITORY",
+   "bg": [
+    150,
+    225,
+    130
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 46,
+   "rot": 0
+  },
+  {
+   "k": "counter",
+   "t0": 272.58,
+   "t1": 275.13,
+   "x": 960,
+   "y": 620,
+   "from": 0,
+   "to": 300,
+   "dur": 1.0,
+   "suffix": " KG / DAY",
+   "size": 110,
+   "fill": [
+    255,
+    205,
+    60
+   ]
+  },
+  {
+   "k": "label",
+   "t0": 273.18,
+   "t1": 275.08,
+   "x": 960,
+   "y": 820,
+   "text": "ON THE MENU",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 46,
+   "rot": 0,
+   "icon": "check"
+  },
+  {
+   "k": "big",
+   "t0": 275.18,
+   "t1": 276.73,
+   "x": 960,
+   "y": 540,
+   "text": "MODERN\nTHREATS?",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "size": 120,
+   "stamp": true,
+   "rot": 0
+  },
+  {
+   "k": "prop",
+   "t0": 276.78,
+   "t1": 281.09,
+   "x": 520,
+   "y": 700,
+   "name": "person",
+   "size": 240,
+   "hat": "cap"
+  },
+  {
+   "k": "label",
+   "t0": 276.98,
+   "t1": 281.04,
+   "x": 520,
+   "y": 300,
+   "text": "POACHERS",
+   "bg": [
+    255,
+    150,
+    90
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 46,
+   "rot": 0,
+   "nopop": true,
+   "icon": "x"
+  },
+  {
+   "k": "label",
+   "t0": 278.72,
+   "t1": 281.04,
+   "x": 1250,
+   "y": 330,
+   "text": "7 TONS \u00b7 ARMORED",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 46,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 281.34,
+   "t1": 284.52,
+   "x": 960,
+   "y": 260,
+   "text": "REMOTE TRIBUTARIES",
+   "bg": [
+    150,
+    225,
+    130
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0
+  },
+  {
+   "k": "prop",
+   "t0": 283.48,
+   "t1": 284.57,
+   "x": 1350,
+   "y": 760,
+   "name": "boat",
+   "size": 420
+  },
+  {
+   "k": "label",
+   "t0": 283.68,
+   "t1": 284.52,
+   "x": 1350,
+   "y": 560,
+   "text": "FAR FROM SHIPS",
+   "bg": [
+    130,
+    210,
+    255
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 44,
+   "rot": 0,
+   "nopop": true,
+   "icon": "check"
+  },
+  {
+   "k": "icon",
+   "t0": 285.22,
+   "t1": 291.1,
+   "x": 420,
+   "y": 420,
+   "name": "hourglass",
+   "size": 150
+  },
+  {
+   "k": "label",
+   "t0": 285.42,
+   "t1": 291.1,
+   "x": 420,
+   "y": 590,
+   "text": "OLD AGE",
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 46,
+   "rot": 0,
+   "nopop": true
+  },
+  {
+   "k": "label",
+   "t0": 286.38,
+   "t1": 291.1,
+   "x": 960,
+   "y": 620,
+   "text": "DISEASE",
+   "bg": [
+    255,
+    200,
+    200
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 46,
+   "rot": 0
+  },
+  {
+   "k": "prop",
+   "t0": 287.8,
+   "t1": 291.1,
+   "x": 1450,
+   "y": 430,
+   "name": "tank",
+   "size": 360
+  },
+  {
+   "k": "label",
+   "t0": 288.0,
+   "t1": 291.1,
+   "x": 1450,
+   "y": 620,
+   "text": "MILITARY",
+   "bg": [
+    235,
+    70,
+    70
+   ],
+   "fg": [
+    255,
+    255,
+    255
+   ],
+   "size": 46,
+   "rot": 0,
+   "nopop": true
+  },
+  {
+   "k": "label",
+   "t0": 290.0,
+   "t1": 291.1,
+   "x": 960,
+   "y": 200,
+   "text": "...IF IT NEARS A PORT CITY",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 44,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 291.24,
+   "t1": 295.58,
+   "x": 470,
+   "y": 300,
+   "text": "TOTAL SURVIVAL TIME",
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 46,
+   "rot": 0
+  },
+  {
+   "k": "stamp",
+   "t0": 293.72,
+   "t1": 295.58,
+   "x": 470,
+   "y": 520,
+   "text": "YEARS",
+   "size": 130,
+   "stamp": true,
+   "srot": -5,
+   "color": [
+    40,
+    160,
+    70
+   ]
+  },
+  {
+   "k": "stamp",
+   "t0": 294.54,
+   "t1": 295.58,
+   "x": 470,
+   "y": 780,
+   "text": "AND COUNTING",
+   "size": 64,
+   "stamp": true,
+   "srot": 4,
+   "color": [
+    40,
+    160,
+    70
+   ]
+  },
+  {
+   "k": "table",
+   "t0": 291.3,
+   "t1": 295.63,
+   "x": 1290,
+   "y": 560,
+   "title": "SURVIVAL RECORD",
+   "cols": [
+    "ZONE",
+    "TIME",
+    "BEATEN BY"
+   ],
+   "rows": [
+    [
+     "EVERGLADES",
+     "24 DAYS",
+     "CAUGHT"
+    ],
+    [
+     "ATLANTIC",
+     "4 DAYS",
+     "OPEN SEA"
+    ],
+    [
+     "SIBERIA",
+     "6 DAYS",
+     "THE COLD"
+    ],
+    [
+     "TOKYO BAY",
+     "11 DAYS",
+     "INDUSTRY"
+    ],
+    [
+     "AMAZON",
+     "YEARS+",
+     "STILL ALIVE"
+    ]
+   ],
+   "empty": 0,
+   "hl": 4,
+   "reveal": 0.35,
+   "icons": [
+    "spino_side",
+    "spino_side",
+    "spino_side",
+    "spino_side",
+    "spino_side"
+   ],
+   "w": 760,
+   "row_h": 62
+  },
+  {
+   "k": "globe",
+   "t0": 295.63,
+   "t1": 297.43,
+   "x": 960,
+   "y": 580,
+   "size": 740,
+   "lat0": 20,
+   "lon0": -20,
+   "spin": 40,
+   "pins": [
+    {
+     "lat": 25.6,
+     "lon": -80.9,
+     "t": 0.0,
+     "label": "EVERGLADES"
+    },
+    {
+     "lat": 33,
+     "lon": -74,
+     "t": 0.1,
+     "label": "ATLANTIC"
+    },
+    {
+     "lat": 64,
+     "lon": 127,
+     "t": 0.2,
+     "label": "SIBERIA"
+    },
+    {
+     "lat": 35.5,
+     "lon": 139.8,
+     "t": 0.30000000000000004,
+     "label": "TOKYO BAY"
+    },
+    {
+     "lat": -3,
+     "lon": -60,
+     "t": 0.4,
+     "label": "AMAZON"
+    }
+   ]
+  },
+  {
+   "k": "big",
+   "t0": 295.88,
+   "t1": 297.43,
+   "x": 960,
+   "y": 120,
+   "text": "5 ECOSYSTEMS TESTED",
+   "fill": [
+    255,
+    205,
+    60
+   ],
+   "size": 76,
+   "stamp": false,
+   "rot": 0
+  },
+  {
+   "k": "big",
+   "t0": 297.63,
+   "t1": 300.0,
+   "x": 960,
+   "y": 540,
+   "text": "OCEAN: 4 DAYS",
+   "fill": [
+    255,
+    205,
+    60
+   ],
+   "size": 110,
+   "stamp": true,
+   "rot": -3
+  },
+  {
+   "k": "big",
+   "t0": 300.25,
+   "t1": 301.72,
+   "x": 960,
+   "y": 540,
+   "text": "SIBERIA: 6 DAYS",
+   "fill": [
+    255,
+    205,
+    60
+   ],
+   "size": 110,
+   "stamp": true,
+   "rot": -3
+  },
+  {
+   "k": "big",
+   "t0": 301.97,
+   "t1": 304.14,
+   "x": 960,
+   "y": 540,
+   "text": "TOKYO: 11 DAYS",
+   "fill": [
+    255,
+    205,
+    60
+   ],
+   "size": 110,
+   "stamp": true,
+   "rot": -3
+  },
+  {
+   "k": "big",
+   "t0": 304.39,
+   "t1": 306.74,
+   "x": 960,
+   "y": 540,
+   "text": "EVERGLADES: 24 DAYS",
+   "fill": [
+    255,
+    205,
+    60
+   ],
+   "size": 110,
+   "stamp": true,
+   "rot": -3
+  },
+  {
+   "k": "table",
+   "t0": 306.84,
+   "t1": 309.51,
+   "x": 960,
+   "y": 560,
+   "title": "FINAL RANKING",
+   "cols": [
+    "ZONE",
+    "TIME",
+    "BEATEN BY"
+   ],
+   "rows": [
+    [
+     "1. AMAZON",
+     "YEARS+",
+     "STILL ALIVE"
+    ],
+    [
+     "2. EVERGLADES",
+     "24 DAYS",
+     "CAUGHT"
+    ],
+    [
+     "3. TOKYO BAY",
+     "11 DAYS",
+     "INDUSTRY"
+    ],
+    [
+     "4. SIBERIA",
+     "6 DAYS",
+     "THE COLD"
+    ],
+    [
+     "5. ATLANTIC",
+     "4 DAYS",
+     "OPEN SEA"
+    ]
+   ],
+   "empty": 0,
+   "hl": 0,
+   "reveal": 0.3,
+   "icons": [
+    "spino_side",
+    "spino_side",
+    "spino_side",
+    "spino_side",
+    "spino_side"
+   ],
+   "w": 820,
+   "row_h": 62
+  },
+  {
+   "k": "big",
+   "t0": 311.32,
+   "t1": 311.88,
+   "x": 960,
+   "y": 240,
+   "text": "HOME.",
+   "fill": [
+    150,
+    225,
+    130
+   ],
+   "size": 120,
+   "stamp": false,
+   "rot": 0
+  }
+ ],
+ "pages": [
+  {
+   "t0": 2.64,
+   "t1": 5.81,
+   "mode": "blueprint",
+   "fade": 0.2,
+   "kind": "scale",
+   "cut": "spino_side",
+   "width": 1250,
+   "y": 470,
+   "label": "15 METERS \u00b7 7 TONS",
+   "title": "HOW BIG?"
+  },
+  {
+   "t0": 12.84,
+   "t1": 14.21,
+   "mode": "blur",
+   "fade": 0.2,
+   "amount": 18,
+   "dim": 0.3
+  },
+  {
+   "t0": 14.21,
+   "t1": 17.43,
+   "mode": "space",
+   "fade": 0.2
+  },
+  {
+   "t0": 17.43,
+   "t1": 20.13,
+   "mode": "cream",
+   "fade": 0.2,
+   "title": "SAME ANIMAL \u00b7 SAME CLOCK"
+  },
+  {
+   "t0": 24.65,
+   "t1": 26.12,
+   "mode": "sunburst",
+   "fade": 0.2
+  },
+  {
+   "t0": 26.12,
+   "t1": 28.93,
+   "mode": "blur",
+   "fade": 0.2,
+   "amount": 18,
+   "dim": 0.3
+  },
+  {
+   "t0": 31.69,
+   "t1": 34.13,
+   "mode": "cream",
+   "fade": 0.2,
+   "title": "ON PAPER"
+  },
+  {
+   "t0": 50.61,
+   "t1": 52.11,
+   "mode": "cream",
+   "fade": 0.2
+  },
+  {
+   "t0": 56.55,
+   "t1": 58.51,
+   "mode": "cream",
+   "fade": 0.2
+  },
+  {
+   "t0": 64.47,
+   "t1": 68.43,
+   "mode": "blueprint",
+   "fade": 0.2,
+   "kind": "bars",
+   "title": "TOP PREDATORS",
+   "bars": [
+    {
+     "name": "SPINO",
+     "value": 15,
+     "unit": "m",
+     "cut": "spino_side"
+    },
+    {
+     "name": "GATOR",
+     "value": 4,
+     "unit": "m",
+     "cut": "gator_cut",
+     "color": [
+      150,
+      225,
+      130
+     ]
+    },
+    {
+     "name": "PYTHON",
+     "value": 5,
+     "unit": "m",
+     "color": [
+      255,
+      150,
+      90
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 71.85,
+   "t1": 80.41,
+   "mode": "cream",
+   "fade": 0.2,
+   "title": "DAILY FOOD BILL"
+  },
+  {
+   "t0": 84.53,
+   "t1": 89.13,
+   "mode": "blur",
+   "fade": 0.2,
+   "amount": 16,
+   "dim": 0.3
+  },
+  {
+   "t0": 89.13,
+   "t1": 92.65,
+   "mode": "cream",
+   "fade": 0.2,
+   "kind": "horizon",
+   "sky": [
+    206,
+    232,
+    248
+   ],
+   "ground": [
+    150,
+    200,
+    140
+   ],
+   "y": 0.66,
+   "wave": 7
+  },
+  {
+   "t0": 92.65,
+   "t1": 98.45,
+   "mode": "wood",
+   "fade": 0.2,
+   "title": "ZONE 1 RESULT"
+  },
+  {
+   "t0": 98.45,
+   "t1": 102.83,
+   "mode": "blur",
+   "fade": 0.2,
+   "amount": 18,
+   "dim": 0.3
+  },
+  {
+   "t0": 109.43,
+   "t1": 113.96,
+   "mode": "blueprint",
+   "fade": 0.2,
+   "kind": "bars",
+   "title": "SWIM STYLE",
+   "bars": [
+    {
+     "name": "BURSTS",
+     "value": 9,
+     "unit": "/10",
+     "color": [
+      150,
+      225,
+      130
+     ]
+    },
+    {
+     "name": "ENDURANCE",
+     "value": 2,
+     "unit": "/10",
+     "color": [
+      235,
+      70,
+      70
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 118.37,
+   "t1": 125.81,
+   "mode": "cream",
+   "fade": 0.2,
+   "title": "OCEAN CHECK"
+  },
+  {
+   "t0": 129.29,
+   "t1": 132.93,
+   "mode": "sunburst",
+   "fade": 0.2,
+   "title": "ENERGY BURN"
+  },
+  {
+   "t0": 152.53,
+   "t1": 157.67,
+   "mode": "wood",
+   "fade": 0.2,
+   "title": "ZONE 2 RESULT"
+  },
+  {
+   "t0": 157.67,
+   "t1": 162.61,
+   "mode": "blur",
+   "fade": 0.2,
+   "amount": 18,
+   "dim": 0.3
+  },
+  {
+   "t0": 165.61,
+   "t1": 167.09,
+   "mode": "cream",
+   "fade": 0.2,
+   "title": "PIKE & STURGEON"
+  },
+  {
+   "t0": 176.13,
+   "t1": 180.21,
+   "mode": "cream",
+   "fade": 0.2,
+   "title": "BUILT FOR A GREENHOUSE"
+  },
+  {
+   "t0": 180.21,
+   "t1": 185.73,
+   "mode": "blueprint",
+   "fade": 0.2,
+   "title": "HEAT LOSS"
+  },
+  {
+   "t0": 196.19,
+   "t1": 201.61,
+   "mode": "wood",
+   "fade": 0.2,
+   "title": "ZONE 3 RESULT"
+  },
+  {
+   "t0": 201.61,
+   "t1": 206.51,
+   "mode": "blur",
+   "fade": 0.2,
+   "amount": 18,
+   "dim": 0.3
+  },
+  {
+   "t0": 222.67,
+   "t1": 226.6,
+   "mode": "sunburst",
+   "fade": 0.2
+  },
+  {
+   "t0": 238.59,
+   "t1": 244.97,
+   "mode": "wood",
+   "fade": 0.2,
+   "title": "ZONE 4 RESULT"
+  },
+  {
+   "t0": 244.97,
+   "t1": 247.73,
+   "mode": "blur",
+   "fade": 0.2,
+   "amount": 18,
+   "dim": 0.3
+  },
+  {
+   "t0": 253.35,
+   "t1": 259.32,
+   "mode": "cream",
+   "fade": 0.2,
+   "title": "GIANT FRESHWATER PREY"
+  },
+  {
+   "t0": 262.43,
+   "t1": 265.41,
+   "mode": "cream",
+   "fade": 0.2,
+   "title": "WATER TEMPERATURE"
+  },
+  {
+   "t0": 275.13,
+   "t1": 276.73,
+   "mode": "sunburst",
+   "fade": 0.2
+  },
+  {
+   "t0": 276.73,
+   "t1": 281.09,
+   "mode": "cream",
+   "fade": 0.2,
+   "kind": "horizon",
+   "sky": [
+    206,
+    232,
+    248
+   ],
+   "ground": [
+    120,
+    170,
+    100
+   ],
+   "y": 0.66,
+   "wave": 7
+  },
+  {
+   "t0": 291.1,
+   "t1": 295.63,
+   "mode": "wood",
+   "fade": 0.2,
+   "title": "ZONE 5 RESULT"
+  },
+  {
+   "t0": 295.63,
+   "t1": 297.43,
+   "mode": "space",
+   "fade": 0.2
+  },
+  {
+   "t0": 306.79,
+   "t1": 309.51,
+   "mode": "wood",
+   "fade": 0.2,
+   "title": "FINAL RANKING"
+  }
+ ],
+ "tracks": [
+  {
+   "c": "spino_tq",
+   "t0": 0,
+   "t1": 2.7,
+   "keys": [
+    [
+     0,
+     1100,
+     600,
+     1750
+    ],
+    [
+     2.7,
+     1040,
+     590,
+     1900
+    ]
+   ],
+   "fade_in": 0.15,
+   "fade_out": 0.2,
+   "feather": 40
+  },
+  {
+   "c": "spino_side",
+   "t0": 5.81,
+   "t1": 8.75,
+   "keys": [
+    [
+     5.81,
+     900,
+     600,
+     1300
+    ],
+    [
+     8.75,
+     1000,
+     590,
+     1340
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "swim": {
+    "amp": 22,
+    "rate": 1.0,
+    "tail": "left"
+   }
+  },
+  {
+   "c": "spino_tq",
+   "t0": 20.13,
+   "t1": 24.65,
+   "keys": [
+    [
+     20.13,
+     1500,
+     860,
+     560
+    ],
+    [
+     24.7,
+     1450,
+     850,
+     600
+    ]
+   ],
+   "fade_in": 0.1,
+   "fade_out": 0.2
+  },
+  {
+   "c": "spino_front",
+   "t0": 24.65,
+   "t1": 26.12,
+   "keys": [
+    [
+     24.65,
+     960,
+     620,
+     330
+    ],
+    [
+     25.0,
+     960,
+     600,
+     420
+    ],
+    [
+     26.17,
+     960,
+     600,
+     440
+    ]
+   ],
+   "fade_in": 0.1,
+   "fade_out": 0.2
+  },
+  {
+   "c": "spino_side",
+   "t0": 31.74,
+   "t1": 34.13,
+   "keys": [
+    [
+     31.74,
+     960,
+     800,
+     700
+    ],
+    [
+     34.18,
+     990,
+     800,
+     720
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "swim": {
+    "amp": 22,
+    "rate": 1.0,
+    "tail": "left"
+   }
+  },
+  {
+   "c": "spino_side",
+   "t0": 34.13,
+   "t1": 38.19,
+   "keys": [
+    [
+     34.13,
+     300,
+     760,
+     1000
+    ],
+    [
+     38.24,
+     980,
+     740,
+     1060
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "swim": {
+    "amp": 22,
+    "rate": 1.0,
+    "tail": "left"
+   }
+  },
+  {
+   "c": "spino_tq",
+   "t0": 38.19,
+   "t1": 42.15,
+   "keys": [
+    [
+     38.19,
+     1250,
+     560,
+     1700
+    ],
+    [
+     42.2,
+     1180,
+     560,
+     1780
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "feather": 40
+  },
+  {
+   "c": "spino_side_f",
+   "t0": 42.15,
+   "t1": 44.77,
+   "keys": [
+    [
+     42.15,
+     1500,
+     800,
+     760
+    ],
+    [
+     44.82,
+     1450,
+     790,
+     780
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "swim": {
+    "amp": 22,
+    "rate": 1.0,
+    "tail": "right"
+   }
+  },
+  {
+   "c": "spino_front",
+   "t0": 47.49,
+   "t1": 50.61,
+   "keys": [
+    [
+     47.49,
+     960,
+     640,
+     640
+    ],
+    [
+     49.3,
+     960,
+     660,
+     760
+    ],
+    [
+     50.66,
+     960,
+     650,
+     780
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "feather": 30
+  },
+  {
+   "c": "spino_side",
+   "t0": 52.11,
+   "t1": 54.83,
+   "keys": [
+    [
+     52.11,
+     1100,
+     760,
+     900
+    ],
+    [
+     54.88,
+     1150,
+     760,
+     920
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "swim": {
+    "amp": 22,
+    "rate": 1.0,
+    "tail": "left"
+   }
+  },
+  {
+   "c": "gator_cut",
+   "t0": 54.83,
+   "t1": 56.55,
+   "keys": [
+    [
+     54.83,
+     1200,
+     800,
+     950
+    ],
+    [
+     56.6,
+     1050,
+     800,
+     980
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "swim": {
+    "amp": 14,
+    "rate": 0.9,
+    "tail": "right"
+   }
+  },
+  {
+   "c": "gator_cut",
+   "t0": 58.51,
+   "t1": 63.56,
+   "keys": [
+    [
+     58.51,
+     1900,
+     840,
+     560
+    ],
+    [
+     60.46,
+     1450,
+     840,
+     560
+    ],
+    [
+     63.36,
+     1400,
+     840,
+     560
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "swim": {
+    "amp": 10,
+    "rate": 0.9,
+    "tail": "right"
+   }
+  },
+  {
+   "c": "gator_f",
+   "t0": 63.56,
+   "t1": 64.47,
+   "keys": [
+    [
+     63.56,
+     1400,
+     840,
+     560
+    ],
+    [
+     64.52,
+     2000,
+     850,
+     560
+    ]
+   ],
+   "fade_in": 0,
+   "fade_out": 0.2,
+   "swim": {
+    "amp": 10,
+    "rate": 1.4,
+    "tail": "left"
+   }
+  },
+  {
+   "c": "spino_side",
+   "t0": 58.51,
+   "t1": 64.47,
+   "keys": [
+    [
+     58.51,
+     560,
+     700,
+     1050
+    ],
+    [
+     64.52,
+     620,
+     700,
+     1070
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "swim": {
+    "amp": 22,
+    "rate": 1.0,
+    "tail": "left"
+   },
+   "emote": [
+    [
+     63.36,
+     64.52,
+     "sus"
+    ]
+   ]
+  },
+  {
+   "c": "spino_tq",
+   "t0": 70.57,
+   "t1": 71.85,
+   "keys": [
+    [
+     70.57,
+     1000,
+     720,
+     900
+    ],
+    [
+     71.9,
+     980,
+     720,
+     920
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "emote": [
+    [
+     70.62,
+     71.9,
+     "sus"
+    ]
+   ]
+  },
+  {
+   "c": "spino_tq",
+   "t0": 80.41,
+   "t1": 84.53,
+   "keys": [
+    [
+     80.41,
+     1250,
+     760,
+     820
+    ],
+    [
+     84.58,
+     1200,
+     770,
+     840
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "emote": [
+    [
+     82.32,
+     84.58,
+     "sus"
+    ]
+   ]
+  },
+  {
+   "c": "spino_side",
+   "t0": 106.01,
+   "t1": 109.43,
+   "keys": [
+    [
+     106.01,
+     700,
+     620,
+     1100
+    ],
+    [
+     109.48,
+     1100,
+     600,
+     1150
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "swim": {
+    "amp": 34,
+    "rate": 1.3,
+    "tail": "left"
+   }
+  },
+  {
+   "c": "spino_side",
+   "t0": 125.81,
+   "t1": 129.29,
+   "keys": [
+    [
+     125.81,
+     900,
+     700,
+     1100,
+     -4
+    ],
+    [
+     127.18,
+     940,
+     710,
+     1100,
+     6
+    ],
+    [
+     129.34,
+     980,
+     700,
+     1100,
+     -5
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "wob": [
+    18,
+    0.6,
+    7
+   ],
+   "swim": {
+    "amp": 22,
+    "rate": 1.0,
+    "tail": "left"
+   },
+   "emote": [
+    [
+     127.18,
+     129.34,
+     "wide"
+    ]
+   ]
+  },
+  {
+   "c": "orca_cut",
+   "t0": 132.93,
+   "t1": 136.43,
+   "keys": [
+    [
+     132.93,
+     2100,
+     520,
+     760
+    ],
+    [
+     134.4,
+     1550,
+     520,
+     780
+    ],
+    [
+     136.48,
+     1420,
+     540,
+     780
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "swim": {
+    "amp": 22,
+    "rate": 1.0,
+    "tail": "right"
+   }
+  },
+  {
+   "c": "spino_side",
+   "t0": 132.93,
+   "t1": 136.43,
+   "keys": [
+    [
+     132.93,
+     520,
+     820,
+     760
+    ],
+    [
+     136.48,
+     600,
+     820,
+     780
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "swim": {
+    "amp": 22,
+    "rate": 1.0,
+    "tail": "left"
+   },
+   "emote": [
+    [
+     134.4,
+     136.48,
+     "wide"
+    ]
+   ]
+  },
+  {
+   "c": "spino_front",
+   "t0": 138.59,
+   "t1": 142.79,
+   "keys": [
+    [
+     138.59,
+     960,
+     640,
+     560
+    ],
+    [
+     142.84,
+     960,
+     650,
+     660
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "feather": 30
+  },
+  {
+   "c": "spino_side",
+   "t0": 142.79,
+   "t1": 147.08,
+   "keys": [
+    [
+     142.79,
+     700,
+     230,
+     560
+    ],
+    [
+     147.08,
+     820,
+     240,
+     580
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "swim": {
+    "amp": 22,
+    "rate": 1.0,
+    "tail": "left"
+   }
+  },
+  {
+   "c": "spino_side",
+   "t0": 149.95,
+   "t1": 152.53,
+   "keys": [
+    [
+     149.95,
+     960,
+     520,
+     820,
+     0
+    ],
+    [
+     151.16,
+     960,
+     560,
+     820,
+     4
+    ],
+    [
+     152.58,
+     980,
+     760,
+     760,
+     22
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "emote": [
+    [
+     151.16,
+     152.58,
+     "closed"
+    ]
+   ]
+  },
+  {
+   "c": "spino_side",
+   "t0": 167.09,
+   "t1": 170.63,
+   "keys": [
+    [
+     167.09,
+     400,
+     780,
+     950
+    ],
+    [
+     170.68,
+     1000,
+     760,
+     980
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "swim": {
+    "amp": 22,
+    "rate": 1.0,
+    "tail": "left"
+   }
+  },
+  {
+   "c": "spino_side",
+   "t0": 180.21,
+   "t1": 185.73,
+   "keys": [
+    [
+     180.21,
+     960,
+     640,
+     1200
+    ],
+    [
+     185.78,
+     960,
+     640,
+     1220
+    ]
+   ],
+   "fade_in": 0.15,
+   "fade_out": 0.2
+  },
+  {
+   "c": "spino_tq",
+   "t0": 189.39,
+   "t1": 196.19,
+   "keys": [
+    [
+     189.39,
+     1250,
+     680,
+     900
+    ],
+    [
+     196.24,
+     1230,
+     700,
+     900,
+     -3
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "emote": [
+    [
+     191.84,
+     196.24,
+     "closed"
+    ]
+   ],
+   "wob": [
+    3,
+    0.3,
+    1
+   ]
+  },
+  {
+   "c": "spino_side",
+   "t0": 211.55,
+   "t1": 218.61,
+   "keys": [
+    [
+     211.55,
+     600,
+     900,
+     820
+    ],
+    [
+     218.66,
+     1200,
+     880,
+     860
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "swim": {
+    "amp": 22,
+    "rate": 1.0,
+    "tail": "left"
+   }
+  },
+  {
+   "c": "spino_tq",
+   "t0": 218.61,
+   "t1": 222.67,
+   "keys": [
+    [
+     218.61,
+     1150,
+     760,
+     820
+    ],
+    [
+     222.72,
+     1100,
+     760,
+     840
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "emote": [
+    [
+     220.02,
+     222.72,
+     "sus"
+    ]
+   ]
+  },
+  {
+   "c": "spino_front",
+   "t0": 229.99,
+   "t1": 236.31,
+   "keys": [
+    [
+     229.99,
+     1200,
+     640,
+     520
+    ],
+    [
+     236.36,
+     1180,
+     640,
+     560
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "emote": [
+    [
+     230.04,
+     236.36,
+     "wide"
+    ]
+   ],
+   "wob": [
+    6,
+    1.6,
+    4
+   ]
+  },
+  {
+   "c": "spino_tq",
+   "t0": 236.31,
+   "t1": 238.59,
+   "keys": [
+    [
+     236.31,
+     1300,
+     900,
+     700
+    ],
+    [
+     237.96,
+     1250,
+     820,
+     760
+    ],
+    [
+     238.64,
+     1240,
+     800,
+     760
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "emote": [
+    [
+     237.96,
+     238.64,
+     "wide"
+    ]
+   ]
+  },
+  {
+   "c": "gator_cut",
+   "t0": 257.29,
+   "t1": 259.32,
+   "keys": [
+    [
+     257.29,
+     560,
+     860,
+     520
+    ],
+    [
+     259.32,
+     580,
+     860,
+     520
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2
+  },
+  {
+   "c": "spino_side",
+   "t0": 259.32,
+   "t1": 262.43,
+   "keys": [
+    [
+     259.32,
+     500,
+     820,
+     1000
+    ],
+    [
+     262.48,
+     1050,
+     800,
+     1050
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "swim": {
+    "amp": 22,
+    "rate": 1.0,
+    "tail": "left"
+   }
+  },
+  {
+   "c": "spino_tq",
+   "t0": 265.41,
+   "t1": 269.77,
+   "keys": [
+    [
+     265.41,
+     1250,
+     560,
+     1700
+    ],
+    [
+     269.82,
+     1200,
+     560,
+     1760
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "feather": 40
+  },
+  {
+   "c": "spino_side",
+   "t0": 276.73,
+   "t1": 281.09,
+   "keys": [
+    [
+     276.73,
+     1250,
+     610,
+     900
+    ],
+    [
+     281.14,
+     1270,
+     610,
+     920
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "swim": {
+    "amp": 22,
+    "rate": 1.0,
+    "tail": "left"
+   }
+  },
+  {
+   "c": "spino_side",
+   "t0": 284.57,
+   "t1": 291.1,
+   "keys": [
+    [
+     284.57,
+     700,
+     830,
+     760
+    ],
+    [
+     291.1,
+     1150,
+     820,
+     780
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "swim": {
+    "amp": 22,
+    "rate": 1.0,
+    "tail": "left"
+   }
+  },
+  {
+   "c": "spino_side",
+   "t0": 309.51,
+   "t1": 311.88,
+   "keys": [
+    [
+     309.51,
+     700,
+     800,
+     1000
+    ],
+    [
+     311.88,
+     1150,
+     790,
+     1040
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.6,
+   "swim": {
+    "amp": 22,
+    "rate": 1.0,
+    "tail": "left"
+   }
+  }
+ ],
+ "shakes": [
+  [
+   49.3,
+   14,
+   0.35
+  ],
+  [
+   234.6,
+   8,
+   1.0
+  ],
+  [
+   238.26,
+   16,
+   0.5
+  ]
+ ],
+ "sfx": [
+  {
+   "kind": "file",
+   "file": "camera",
+   "t": 20.18,
+   "gain": 0.6
+  },
+  {
+   "kind": "file",
+   "file": "camera",
+   "t": 21.08,
+   "gain": 0.6
+  },
+  {
+   "kind": "file",
+   "file": "camera",
+   "t": 21.99,
+   "gain": 0.6
+  },
+  {
+   "kind": "file",
+   "file": "camera",
+   "t": 22.89,
+   "gain": 0.6
+  },
+  {
+   "kind": "file",
+   "file": "camera",
+   "t": 23.8,
+   "gain": 0.6
+  },
+  {
+   "kind": "file",
+   "file": "punch",
+   "t": 49.3,
+   "gain": 0.9
+  },
+  {
+   "kind": "file",
+   "file": "deep_hit",
+   "t": 151.36,
+   "gain": 0.7,
+   "dur": 1.2
+  },
+  {
+   "kind": "file",
+   "file": "deep_hit",
+   "t": 238.26,
+   "gain": 0.7,
+   "dur": 1.0
+  }
+ ]
+}

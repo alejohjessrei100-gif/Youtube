@@ -190,7 +190,7 @@ def sprite_bigtext(text, fill, size, stroke=9):
     f = F(size)
     tmp = ImageDraw.Draw(Image.new('RGBA', (10, 10)))
     bb = tmp.multiline_textbbox((0, 0), text, font=f, align='center', stroke_width=stroke * SS, spacing=4 * SS)
-    w, h = bb[2] - bb[0] + 40 * SS, bb[3] - bb[1] + 40 * SS
+    w, h = int(bb[2] - bb[0] + 40 * SS), int(bb[3] - bb[1] + 40 * SS)
     im = Image.new('RGBA', (w, h), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
     d.multiline_text((20 * SS - bb[0], 20 * SS - bb[1]), text, font=f, fill=fill, align='center',
