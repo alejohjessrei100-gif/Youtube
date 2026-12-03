@@ -1,0 +1,510 @@
+{
+ "meta": {
+  "title": "v4 demo: every v4 feature once (placeholder assets)",
+  "voiceover": "voiceover.mp3",
+  "workdir": "work",
+  "hud_name": "LIVYATAN",
+  "hud_in": 0.6,
+  "hud_out": 39,
+  "hud_red_at": 99999,
+  "bubbles": [
+   0,
+   0
+  ],
+  "title_lines": [],
+  "title_end": 0.1,
+  "auto_pops": true,
+  "ambience": 0.03
+ },
+ "backgrounds": {
+  "sea": "bg_sea.jpg",
+  "land": "bg_land.jpg"
+ },
+ "cutouts": {
+  "side": {
+   "src": "creature_side.jpg",
+   "eyes": [
+    [
+     690,
+     250,
+     40,
+     0.5,
+     0
+    ]
+   ]
+  }
+ },
+ "bg": [
+  {
+   "t0": 0,
+   "t1": 2.4,
+   "key": "sea",
+   "style": "push",
+   "xf": 0.3
+  },
+  {
+   "t0": 2.4,
+   "t1": 4.6,
+   "key": "land",
+   "style": "panl",
+   "xf": 0
+  },
+  {
+   "t0": 4.6,
+   "t1": 7.2,
+   "key": "sea",
+   "style": "punch",
+   "xf": 0
+  },
+  {
+   "t0": 7.2,
+   "t1": 9.8,
+   "key": "land",
+   "style": "drift",
+   "xf": 0.3
+  },
+  {
+   "t0": 9.8,
+   "t1": 12.0,
+   "key": "sea",
+   "style": "pull",
+   "xf": 0
+  },
+  {
+   "t0": 12.0,
+   "t1": 14.6,
+   "key": "land",
+   "style": "panr",
+   "xf": 0
+  },
+  {
+   "t0": 14.6,
+   "t1": 17.0,
+   "key": "sea",
+   "style": "push",
+   "xf": 0.3
+  },
+  {
+   "t0": 17.0,
+   "t1": 19.4,
+   "key": "land",
+   "style": "panl",
+   "xf": 0
+  },
+  {
+   "t0": 19.4,
+   "t1": 22.0,
+   "key": "sea",
+   "style": "punch",
+   "xf": 0
+  },
+  {
+   "t0": 22.0,
+   "t1": 24.5,
+   "key": "land",
+   "style": "drift",
+   "xf": 0.3
+  },
+  {
+   "t0": 24.5,
+   "t1": 27.0,
+   "key": "sea",
+   "style": "pull",
+   "xf": 0
+  },
+  {
+   "t0": 27.0,
+   "t1": 29.6,
+   "key": "land",
+   "style": "panr",
+   "xf": 0
+  },
+  {
+   "t0": 29.6,
+   "t1": 32.0,
+   "key": "sea",
+   "style": "push",
+   "xf": 0.3
+  },
+  {
+   "t0": 32.0,
+   "t1": 34.5,
+   "key": "land",
+   "style": "panl",
+   "xf": 0
+  },
+  {
+   "t0": 34.5,
+   "t1": 37.0,
+   "key": "sea",
+   "style": "punch",
+   "xf": 0
+  },
+  {
+   "t0": 37.0,
+   "t1": 40.0,
+   "key": "land",
+   "style": "drift",
+   "xf": 0.3
+  }
+ ],
+ "dark": [
+  [
+   0,
+   0
+  ]
+ ],
+ "hud_keys": [
+  [
+   0,
+   0
+  ],
+  [
+   40,
+   20000
+  ]
+ ],
+ "items": [
+  {
+   "k": "regionmap",
+   "t0": 2.5,
+   "t1": 7.0,
+   "x": 520,
+   "y": 520,
+   "bbox": [
+    24,
+    31,
+    -88,
+    -79
+   ],
+   "place": "FLORIDA",
+   "w": 620,
+   "pins": [
+    {
+     "lat": 26,
+     "lon": -80.2,
+     "label": "YOU",
+     "t": 0.6
+    }
+   ],
+   "zones": [
+    {
+     "lat": 27,
+     "lon": -81,
+     "km": 120,
+     "color": [
+      255,
+      90,
+      70
+     ]
+    }
+   ],
+   "scale_km": 200,
+   "stamp_text": "BEATEN BY COLD",
+   "stamp_t": 2.4,
+   "route": [
+    [
+     25.2,
+     -80.4
+    ],
+    [
+     27,
+     -81.5
+    ],
+    [
+     29,
+     -82
+    ]
+   ]
+  },
+  {
+   "k": "counter",
+   "t0": 7.4,
+   "t1": 11.2,
+   "x": 960,
+   "y": 170,
+   "from": 0,
+   "to": 844036,
+   "dur": 2.2,
+   "size": 120
+  },
+  {
+   "k": "popup",
+   "t0": 9.9,
+   "t1": 13.5,
+   "x": 520,
+   "y": 400,
+   "head": "WEATHER ALERT",
+   "body": "COLD SNAP \u00b7 SOUTH FLORIDA\nTEMPS DROP TO 4\u00b0C",
+   "type": 1.6
+  },
+  {
+   "k": "ring",
+   "t0": 12.2,
+   "t1": 14.4,
+   "x": 1250,
+   "y": 560,
+   "w": 210,
+   "h": 150,
+   "draw": 0.7
+  },
+  {
+   "k": "credit",
+   "t0": 12.2,
+   "t1": 16.5,
+   "x": 170,
+   "y": 1040,
+   "text": "Illustration",
+   "nopop": true
+  },
+  {
+   "k": "table",
+   "t0": 14.8,
+   "t1": 21.0,
+   "x": 1380,
+   "y": 600,
+   "title": "SURVIVAL RECORD",
+   "rows": [
+    [
+     "MEGALODON",
+     "4 DAYS",
+     "BY A FAMILY"
+    ],
+    [
+     "KUMIMANU",
+     "9 DAYS",
+     "BY A MOSQUITO"
+    ],
+    [
+     "YOU",
+     "11 WEEKS",
+     "CAPTURED"
+    ]
+   ],
+   "empty": 2,
+   "hl": 2,
+   "reveal": 0.55,
+   "icons": [
+    "side",
+    "side",
+    "side"
+   ]
+  },
+  {
+   "k": "prop",
+   "t0": 17.2,
+   "t1": 21.0,
+   "x": 360,
+   "y": 760,
+   "name": "person",
+   "size": 200,
+   "hat": "hardhat"
+  },
+  {
+   "k": "prop",
+   "t0": 17.8,
+   "t1": 21.0,
+   "x": 640,
+   "y": 820,
+   "name": "truck",
+   "size": 300,
+   "color": [
+    70,
+    130,
+    220
+   ]
+  },
+  {
+   "k": "badge",
+   "t0": 19.6,
+   "t1": 24.0,
+   "x": 1600,
+   "y": 1010,
+   "badge": "live",
+   "from": 4019,
+   "to": 4260,
+   "dur": 3
+  },
+  {
+   "k": "form",
+   "t0": 22.2,
+   "t1": 28.0,
+   "x": 1380,
+   "y": 430,
+   "title": "SPECIES FORM",
+   "fields": [
+    [
+     "NAME",
+     "LIVYATAN"
+    ],
+    [
+     "AGE",
+     "9,000,000 YRS"
+    ]
+   ],
+   "checkbox": [
+    "WHALE?",
+    true
+   ],
+   "check_t": 2.6,
+   "photo": "side",
+   "type": 0.9
+  },
+  {
+   "k": "ticket",
+   "t0": 22.9,
+   "t1": 26.0,
+   "x": 900,
+   "y": 880,
+   "text": "WHALE TOUR",
+   "sub": "ADMIT 1"
+  },
+  {
+   "k": "icon",
+   "t0": 24.7,
+   "t1": 27.0,
+   "x": 880,
+   "y": 300,
+   "name": "hourglass",
+   "size": 130
+  },
+  {
+   "k": "scatter",
+   "t0": 27.2,
+   "t1": 31.0,
+   "x": 960,
+   "y": 780,
+   "w": 760,
+   "h": 320,
+   "n": 400,
+   "shape": "tooth",
+   "spread": 1.4
+  },
+  {
+   "k": "counter",
+   "t0": 28.1,
+   "t1": 31.0,
+   "x": 960,
+   "y": 300,
+   "from": 0,
+   "to": 1938,
+   "dur": 1.6,
+   "size": 130,
+   "suffix": " TEETH"
+  },
+  {
+   "k": "stars",
+   "t0": 31.6,
+   "t1": 35.0,
+   "x": 520,
+   "y": 300,
+   "n": 4,
+   "title": "SNOUT CHECK"
+  },
+  {
+   "k": "stamp",
+   "t0": 32.4,
+   "t1": 36.0,
+   "x": 1300,
+   "y": 300,
+   "text": "BEATEN BY\nA TOAD",
+   "stamp": true,
+   "size": 76,
+   "srot": -6
+  },
+  {
+   "k": "icon",
+   "t0": 36.0,
+   "t1": 38.0,
+   "x": 960,
+   "y": 200,
+   "name": "heart",
+   "size": 140
+  }
+ ],
+ "pages": [
+  {
+   "t0": 0.0,
+   "t1": 2.4,
+   "mode": "blueprint",
+   "title": "DESIGNED FOR THE COLD",
+   "fade": 0.2
+  },
+  {
+   "t0": 2.4,
+   "t1": 7.2,
+   "mode": "blur",
+   "amount": 18,
+   "dim": 0.35,
+   "fade": 0.2
+  },
+  {
+   "t0": 29.6,
+   "t1": 32.0,
+   "kind": "horizon",
+   "mode": "cream",
+   "sky": [
+    206,
+    232,
+    248
+   ],
+   "ground": [
+    240,
+    212,
+    150
+   ],
+   "y": 0.66,
+   "wave": 7,
+   "fade": 0.2
+  },
+  {
+   "t0": 34.5,
+   "t1": 37.0,
+   "mode": "sunburst",
+   "fade": 0.2
+  }
+ ],
+ "tracks": [
+  {
+   "c": "side",
+   "t0": 0.6,
+   "t1": 40,
+   "keys": [
+    [
+     0.6,
+     1000,
+     640,
+     640,
+     0
+    ],
+    [
+     20,
+     1100,
+     600,
+     700,
+     0
+    ],
+    [
+     40,
+     950,
+     640,
+     640,
+     0
+    ]
+   ],
+   "swim": {
+    "amp": 20,
+    "rate": 1.0,
+    "tail": "left"
+   }
+  }
+ ],
+ "shakes": [
+  [
+   27.2,
+   10,
+   0.4
+  ]
+ ],
+ "sfx": []
+}
