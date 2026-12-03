@@ -51,10 +51,11 @@ def title_layer(l1, l2):
         stext(d, (W / 2, 515), 'HOW LONG DOES IT SURVIVE?', 50, (255, 255, 255), 0)
     return rgba_layer(f)
 
-def endcard_layer():
+def endcard_layer(final=False):
+    l1, l2 = ('SEE HOW THE OTHER', '4 ZONES WENT') if final else ('WHERE DOES IT', 'ACTUALLY SURVIVE?')
     def f(d):
-        stext(d, (W / 2, 230), 'WHERE DOES IT', 120, (255, 255, 255), 10)
-        stext(d, (W / 2, 370), 'ACTUALLY SURVIVE?', 112, (255, 225, 40), 10)
+        stext(d, (W / 2, 230), l1, fit_size(l1, 980, 120), (255, 255, 255), 10)
+        stext(d, (W / 2, 370), l2, fit_size(l2, 980, 112), (255, 225, 40), 10)
         d.rounded_rectangle([140, 470, 940, 565], 48, fill=(255, 225, 40), outline=(0, 0, 0), width=6)
         stext(d, (W / 2, 518), 'FULL VIDEO: ALL 5 ZONES', 54, (0, 0, 0), 0)
     return rgba_layer(f)
@@ -77,7 +78,7 @@ def chunks(t0, t1):
 
 _capcache = {}
 def caption_layer(chunk, hi):
-    key = (id(chunk), hi)
+    key = (tuple((w[0], w[2]) for w in chunk), hi)   # key by content: object ids get reused between shorts
     if key in _capcache: return _capcache[key]
     words = [re.sub(r'^[^\w\'%°-]+|[^\w\'%°?!-]+$', '', w[2]).upper().replace(' -', '-') for w in chunk]
     def f(d):
@@ -108,7 +109,7 @@ def make(name, t0, t1, l1, l2):
                             '-af', f'afade=t=in:d=0.08,afade=t=out:st={dur - 0.25:.3f}:d=0.25',
                             '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k',
                             '-movflags', '+faststart', '-shortest', out], stdin=subprocess.PIPE)
-    title, endc = title_layer(l1, l2), endcard_layer()
+    title, endc = title_layer(l1, l2), endcard_layer(final='amazon' in name)
     caps = chunks(t0, t1) if CAPTIONS else []
     shadow = np.zeros((FH + 24, FW, 3), np.uint8)
     n, ci = 0, 0
