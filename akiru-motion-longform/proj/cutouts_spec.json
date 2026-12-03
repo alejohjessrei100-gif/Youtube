@@ -1,0 +1,5 @@
+{"spino_side":  {"src": "img/spino_side.jpg",  "eyes": [[1103, 115, 17, 0.4, 0.05]], "faces": "right"},
+ "spino_front": {"src": "img/spino_front.jpg", "eyes": [[137, 258, 16, 0.1, 0.1], [255, 258, 16, -0.1, 0.1]], "faces": "camera"},
+ "spino_tq":    {"src": "img/spino_tq.jpg",    "eyes": [[225, 270, 19, -0.35, 0.05]], "faces": "left"},
+ "gator_cut":   {"src": "img/gator_cut.jpg",   "eyes": [[190, 75, 15, -0.4, 0.05]], "faces": "left"},
+ "orca_cut":    {"src": "img/orca_cut.jpg",    "eyes": [[110, 262, 12, -0.4, 0.0]], "faces": "left"}}

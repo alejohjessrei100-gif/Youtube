@@ -64,13 +64,16 @@ def key_green(path, out):
     cand = (bgl > 0.5).astype(np.uint8)
     n, lab = cv2.connectedComponents(cand)
     edge = set(np.unique(np.concatenate([lab[0, :], lab[-1, :], lab[:, 0], lab[:, -1]]))) - {0}
+    # enclosed strong-green pockets (gaps between legs, inside an open mouth) are background seen through the body
+    cnt = np.bincount(lab.ravel())
+    edge |= set(int(i) for i in np.where(cnt > 150)[0] if i != 0)
     bgmask = np.isin(lab, list(edge)).astype(np.float32)
     near = cv2.dilate(bgmask, np.ones((5, 5), np.uint8))
     alpha = 1 - np.where(near > 0, np.maximum(bgl, bgmask), 0)
     alpha = np.where(bgmask > 0, 0, alpha)
     alpha = cv2.GaussianBlur(alpha, (0, 0), 0.8)
     spill = np.clip(g - np.maximum(r, b) * 1.02, 0, None)
-    g2 = g - spill * np.where(alpha < 0.999, 1, 0.0) * 0.9
+    g2 = g - spill * np.where((alpha < 0.999) | (ex > 0.25 * m), 1, 0.0) * 0.9   # also despill green fringes inside the body (mouth, between teeth)
     rgb = np.dstack([r, g2, b]).clip(0, 255)
     rgba = np.dstack([rgb, alpha * 255]).astype(np.uint8)
     ys, xs = np.where(alpha > 0.05)
