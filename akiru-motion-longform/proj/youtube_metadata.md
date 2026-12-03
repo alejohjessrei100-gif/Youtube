@@ -34,7 +34,7 @@ Which ecosystem would YOU drop it into next? Tell me in the comments, and I migh
 
 This is a speculative thought experiment. Survival times are illustrative estimates, not scientific predictions. Size and diet figures reflect commonly cited estimates, and Spinosaurus research is still evolving.
 
-Sound effects: Mixkit (mixkit.co)
+Sound effects & music: Mixkit (mixkit.co). Tracks: "Epic Games", "Secret Garden", "Fallen", "Echoes", "Masking the Masters", "Forest Walk", "Dreaming Big"
 
 #Spinosaurus #Dinosaurs #Prehistoric
 

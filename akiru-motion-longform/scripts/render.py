@@ -593,6 +593,52 @@ def load_samp(name, dur=None, start=0.0, peak=0.8):
 REAL_MAP = {'pop': ('pop_soft', 0.45, 0.8), 'label': ('label_click', None, 0.9), 'bloop': ('bubble', 0.7, 0.8), 'blips': ('bubbles', None, 0.8),
             'thud': ('thud', 0.7, 1.0), 'ding': ('ding_service', None, 0.8), 'boop': ('neg_tap', 0.6, 0.8), 'stamp': ('stamp', None, 1.0)}
 
+
+# ---- background music: sections per environment, RMS-matched, crossfaded, situation keys (dB), auto-ducked under the voice
+def build_music(N, vo_mono):
+    M = PLAN.get('music')
+    if not M: return None
+    import scipy.io.wavfile as wf
+    base = os.path.dirname(os.path.abspath(PLAN_PATH))
+    mdir = M.get('dir', '../music'); mdir = mdir if os.path.isabs(mdir) else os.path.join(base, mdir)
+    xf = M.get('xfade', 1.5)
+    # level_db is relative to the voice: measure the voiceover's RMS while speaking (20 ms windows above the gate)
+    w = 882; fr = vo_mono[:len(vo_mono) // w * w].reshape(-1, w); r = np.sqrt((fr ** 2).mean(1))
+    vo_rms = float(np.sqrt(np.mean(r[r > M.get('duck_threshold', 0.02)] ** 2))) if (r > M.get('duck_threshold', 0.02)).any() else 0.1
+    target = vo_rms * 10 ** (M.get('level_db', -14) / 20)
+    bed = np.zeros(N, np.float32); cache = {}
+    for sec in M['sections']:
+        fn = os.path.join(mdir, sec['file'] if sec['file'].endswith('.wav') else sec['file'] + '.wav')
+        if fn not in cache:
+            sr, a = wf.read(fn); a = a.astype(np.float32) / 32768.0
+            cache[fn] = a.mean(1) if a.ndim > 1 else a
+        tr = cache[fn][int(sec.get('start', 0) * SR):]
+        i0 = int(max(0, sec['t0'] - xf / 2) * SR); i1 = min(N, int((sec['t1'] + xf / 2) * SR)); n = i1 - i0
+        if n <= 0: continue
+        reps = int(np.ceil(n / max(len(tr), 1)))
+        seg = np.tile(tr, reps)[:n].copy()
+        loud = seg[np.abs(seg) > 1e-4]
+        rms = np.sqrt(np.mean(loud ** 2)) if len(loud) else 1.0
+        seg *= target / max(rms, 1e-6) * 10 ** (sec.get('gain_db', 0) / 20)
+        nf = min(int(xf * SR), n // 2)
+        if nf > 0 and sec['t0'] > 0.01: seg[:nf] *= np.linspace(0, 1, nf)
+        nfo = min(int(sec.get('fade_out', xf) * SR), n // 2)
+        if nfo > 0: seg[-nfo:] *= np.linspace(1, 0, nfo)
+        bed[i0:i1] += seg
+    # situation automation: [[t, dB], ...] linear in dB
+    keys = M.get('keys', [[0, 0]])
+    tt = np.arange(N) / SR
+    db = np.interp(tt, [k[0] for k in keys], [k[1] for k in keys])
+    # ducking: VO envelope -> smoothed gate with attack/release
+    hop = 441; env = np.sqrt(np.convolve(vo_mono ** 2, np.ones(hop) / hop, mode='same'))[::hop]
+    gate = (env > M.get('duck_threshold', 0.02)).astype(np.float32)
+    att, rel = np.exp(-1 / (M.get('attack', 0.06) * SR / hop)), np.exp(-1 / (M.get('release', 0.45) * SR / hop))
+    sm = np.zeros_like(gate); g = 0.0
+    for i, v in enumerate(gate):
+        g = att * g + (1 - att) * v if v > g else rel * g + (1 - rel) * v; sm[i] = g
+    duck = np.interp(tt, np.arange(len(sm)) * hop / SR, sm) * M.get('duck_db', -7)
+    return bed * 10 ** ((db + duck) / 20)
+
 def build_audio(out_path):
     vo_wav = os.path.join(WORK, 'vo.wav')
     subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', META['voiceover'], '-ac', '2', '-ar', str(SR), vo_wav], check=True)
@@ -644,6 +690,8 @@ def build_audio(out_path):
     amb /= (np.abs(amb).max() + 1e-6)
     amb *= META.get('ambience', 0.035) * np.minimum(1, np.arange(N) / (SR * 1.5)) * np.minimum(1, (N - np.arange(N)) / (SR * 1.5))
     sfx_m = np.clip(sfx * META.get('sfx_gain', 0.45), -1, 1) + amb
+    mus = build_music(N, vo.mean(1))
+    if mus is not None: sfx_m = sfx_m + mus
     mix = vo + sfx_m[:, None]
     pk = np.abs(mix).max()
     if pk > 0.98: mix = mix / pk * 0.98

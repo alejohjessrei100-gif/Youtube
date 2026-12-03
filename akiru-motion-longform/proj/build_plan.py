@@ -498,6 +498,35 @@ for b in BGS:
     if b['style'] == 'still' and 'z0' not in b: b.update(z0=1.02, z1=1.06)
 DARK.sort(key=lambda d: d[0])
 
+
+# ===================================================== MUSIC (one track per environment, dB keys per situation)
+MUSIC = {
+    'dir': '../music', 'level_db': -12, 'duck_db': -7,   # level relative to the voice; extra dip while he talks 'xfade': 1.5, 'release': 0.45,
+    'sections': [
+        dict(t0=0, t1=t_z1, file='intro_epic_games', start=10),
+        dict(t0=t_z1, t1=t_z2, file='glades_secret_garden', start=2),
+        dict(t0=t_z2, t1=t_z3, file='atlantic_fallen', start=2),
+        dict(t0=t_z3, t1=t_z4, file='siberia_echoes', start=16),
+        dict(t0=t_z4, t1=t_z5, file='tokyo_masking_the_masters', start=16),
+        dict(t0=t_z5, t1=t_5e, file='amazon_forest_walk', start=15),
+        dict(t0=t_5e, t1=DUR, file='finale_dreaming_big', start=68, fade_out=3.0),
+    ],
+    'keys': [
+        [0, 2], [t_brk, 5], [t_z1 - 0.3, 5], [t_z1 + 1.5, 0],                       # cold open, swell into zone 1
+        [t_4m, 2], [t_back, 3], [t_nomod, 0], [t_so, -3], [t_nf, 0],                # gator standoff, "how long?" dip
+        [t_forc, 1], [t_tot1 - 0.4, 1], [t_tot1, -9], [t24 - 0.05, -13], [t24 + 0.12, 2], [t_z2 - 0.4, 2],   # verdict: pull back, hit on "24 days"
+        [t_z2 + 1.5, 0], [t_h6, 1], [t_d2, 3], [t_even, 1], [t_dehy, 0], [t_coll, -4],
+        [t_tot2, -10], [t4 - 0.05, -14], [t4 + 0.12, 1], [t_z3 - 0.4, 1],
+        [t_z3 + 1.5, 0], [t_then - 0.1, 0], [t_then + 0.3, 3], [t_evo, 0], [t_d4, 1], [t_meta, -2],     # weather alert hits
+        [t_tot3, -10], [t6 - 0.05, -14], [t6 + 0.12, 1], [t_z4 - 0.4, 1],
+        [t_z4 + 1.5, 0], [t_week, 1], [t_catch - 0.3, 2], [t_catch - 0.05, -32], [t_steel + 0.6, -32], [t_steel + 0.9, 3],   # "The catch? Noise. Sonar. And steel." in near-silence
+        [t_blind, 2], [t_surf, 4], [t_tot4 - 0.1, 3], [t_tot4, -10], [t11 - 0.05, -14], [t11 + 0.12, 1], [t_z5 - 0.4, 1],
+        [t_z5 + 1.5, 1], [t_home, 3], [t_what - 0.2, 2], [t_what, -3], [t_poach, 0], [t_only, 1],
+        [t_tot5, -6], [t_yrs - 0.05, -8], [t_yrs + 0.12, 4], [t_5e - 0.3, 4],                        # Amazon: warm swell on "YEARS"
+        [t_5e, 3], [t_tw, 5], [DUR, 5],
+    ],
+}
+
 plan = {
     'meta': {'title': 'Spinosaurus: 5-Ecosystem Gauntlet', 'voiceover': 'voiceover.mp3', 'workdir': 'work', 'bubbles': [0, 0],
              'title_lines': [], 'title_end': 0.1, 'auto_pops': True, 'ambience': 0.0, 'sfx_gain': 0.45},
@@ -515,6 +544,7 @@ plan = {
     },
     'bg': BGS, 'dark': DARK, 'hud': HUD, 'items': ITEMS, 'pages': PAGES, 'tracks': TRACKS, 'shakes': SHAKES,
     'sfx': SFX,
+    'music': MUSIC,
 }
 json.dump(plan, open('plan.json', 'w'), indent=1)
 print('bg segments', len(BGS), 'pages', len(PAGES), 'items', len(ITEMS), 'tracks', len(TRACKS))
