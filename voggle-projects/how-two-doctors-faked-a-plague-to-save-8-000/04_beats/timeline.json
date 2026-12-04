@@ -191,6 +191,168 @@
       "t": 55.058,
       "dur": 1.8,
       "vol": 0.1585
+    },
+    {
+      "src": "sfx_music_bed.wav",
+      "t": 0.0,
+      "dur": 83.0,
+      "vol": 0.0891
+    },
+    {
+      "src": "sfx_wind_winter.wav",
+      "t": 0.0,
+      "dur": 5.04,
+      "vol": 0.1
+    },
+    {
+      "src": "sfx_sick_cough.wav",
+      "t": 2.708,
+      "dur": 1.28,
+      "vol": 0.1259
+    },
+    {
+      "src": "sfx_crowd_murmur.wav",
+      "t": 8.125,
+      "dur": 4.05,
+      "vol": 0.1
+    },
+    {
+      "src": "sfx_steps_snow.wav",
+      "t": 16.308,
+      "dur": 3.03,
+      "vol": 0.1259
+    },
+    {
+      "src": "sfx_horse_trot.wav",
+      "t": 14.6,
+      "dur": 2.64,
+      "vol": 0.1259
+    },
+    {
+      "src": "sfx_wind_amb.wav",
+      "t": 12.492,
+      "dur": 12.04,
+      "vol": 0.0794
+    },
+    {
+      "src": "sfx_dog_bark.wav",
+      "t": 25.625,
+      "dur": 1.67,
+      "vol": 0.1585
+    },
+    {
+      "src": "sfx_clock_tick.wav",
+      "t": 50.708,
+      "dur": 2.53,
+      "vol": 0.0794
+    },
+    {
+      "src": "sfx_zoom_impact.wav",
+      "t": 30.208,
+      "dur": 1.25,
+      "vol": 0.1995
+    },
+    {
+      "src": "sfx_boing.wav",
+      "t": 36.0,
+      "dur": 1.28,
+      "vol": 0.1995
+    },
+    {
+      "src": "sfx_pencil.wav",
+      "t": 42.667,
+      "dur": 1.91,
+      "vol": 0.1585
+    },
+    {
+      "src": "sfx_scribble.wav",
+      "t": 39.958,
+      "dur": 1.23,
+      "vol": 0.1585
+    },
+    {
+      "src": "sfx_paper_crinkle.wav",
+      "t": 38.7,
+      "dur": 3.16,
+      "vol": 0.1259
+    },
+    {
+      "src": "sfx_page_turn.wav",
+      "t": 50.633,
+      "dur": 0.5,
+      "vol": 0.1995
+    },
+    {
+      "src": "sfx_wind_scary.wav",
+      "t": 51.217,
+      "dur": 3.53,
+      "vol": 0.1259
+    },
+    {
+      "src": "sfx_moto_start.wav",
+      "t": 45.058,
+      "dur": 3.03,
+      "vol": 0.1585
+    },
+    {
+      "src": "sfx_moto_pass.wav",
+      "t": 46.15,
+      "dur": 3.53,
+      "vol": 0.0794
+    },
+    {
+      "src": "sfx_slap.wav",
+      "t": 54.35,
+      "dur": 0.63,
+      "vol": 0.2512
+    },
+    {
+      "src": "sfx_pour_glass.wav",
+      "t": 60.475,
+      "dur": 2.53,
+      "vol": 0.1585
+    },
+    {
+      "src": "sfx_crowd_talk.wav",
+      "t": 62.208,
+      "dur": 9.04,
+      "vol": 0.0631
+    },
+    {
+      "src": "sfx_crowd_laugh.wav",
+      "t": 63.625,
+      "dur": 4.15,
+      "vol": 0.1259
+    },
+    {
+      "src": "sfx_steps_short.wav",
+      "t": 67.042,
+      "dur": 2.25,
+      "vol": 0.1259
+    },
+    {
+      "src": "sfx_steps_short.wav",
+      "t": 72.833,
+      "dur": 2.25,
+      "vol": 0.1259
+    },
+    {
+      "src": "sfx_applause.wav",
+      "t": 80.083,
+      "dur": 3.53,
+      "vol": 0.1
+    },
+    {
+      "src": "sfx_chime.wav",
+      "t": 81.083,
+      "dur": 1.72,
+      "vol": 0.1259
+    },
+    {
+      "src": "sfx_handgun_click.wav",
+      "t": 71.75,
+      "dur": 0.97,
+      "vol": 0.0794
     }
   ],
   "shots": [

@@ -9,6 +9,6 @@
 | ✅ | length | video 83.0 s, voice-over 83.0 s |
 | ✅ | black | no black gaps |
 | ✅ | frozen | picture never freezes > 3 s |
-| ✅ | loudness | -17.6 LUFS (aim −17.5) |
+| ✅ | loudness | -17.5 LUFS (aim −17.5) |
 
 All good.
