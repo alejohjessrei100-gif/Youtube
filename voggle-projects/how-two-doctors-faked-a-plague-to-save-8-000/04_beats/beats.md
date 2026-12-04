@@ -9,7 +9,7 @@
 | S03 | 4.33–6.62 | 2.29 | T5 | COOL | creep | S03_FULL | They're here to check a deadly epidemic. |
 | S04 | 6.62–7.62 | 1.00 | T6 | WARM | punch | S04_FULL | It isn't real. |
 | S05 | 7.62–9.75 | 2.12 | T9 | COOL | push | S05_INS | If one blood test comes back clean, |
-| S06 | 9.75–11.79 | 2.04 | T13 | MONO | pan_r | S06_FULL | eight thousand people get taken away. |
+| S06 | 9.75–11.79 | 2.04 | T13 | MONO | pan_r | S54_FULL | eight thousand people get taken away. |
 | S07 | 11.79–14.50 | 2.71 | T13 | MONO | push | S07_FULL | And the doctors who faked it are dead men. |
 | S08 | 14.50–16.08 | 1.58 | T2 | WARM | pull | S08_FULL | It's 1942. Occupied Poland. |
 | S09 | 16.08–17.79 | 1.71 | T2 | WARM | pan_l | S09_FULL | A small town called Rozwadów. |

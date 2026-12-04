@@ -68,13 +68,6 @@
       ]
     },
     {
-      "id": "S06_FULL",
-      "kind": "full",
-      "used_in": [
-        "S06"
-      ]
-    },
-    {
       "id": "S07_FULL",
       "kind": "full",
       "used_in": [
@@ -429,6 +422,7 @@
       "id": "S54_FULL",
       "kind": "full",
       "used_in": [
+        "S06",
         "S54"
       ]
     },

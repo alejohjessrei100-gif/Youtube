@@ -2,7 +2,6 @@
  "protagonist": "C1",
  "mainFaces": {
   "S01_FULL": [],
-  "S06_FULL": [],
   "S08_FULL": [],
   "S09_FULL": [],
   "S15_FULL": [],
@@ -202,7 +201,7 @@
    },
    "layers": [
     {
-     "asset": "S06_FULL",
+     "asset": "S54_FULL",
      "kind": "full"
     }
    ],
