@@ -1,1 +1,6 @@
 proj_trex/keytest/
+proj_trex/work/
+proj_trex/render.log
+proj_trex/grids/
+proj_trex/*.mp4
+proj_trex/shorts/*.mp4

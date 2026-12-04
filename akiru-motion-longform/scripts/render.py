@@ -73,7 +73,9 @@ def key_green(path, out):
     alpha = np.where(bgmask > 0, 0, alpha)
     alpha = cv2.GaussianBlur(alpha, (0, 0), 0.8)
     spill = np.clip(g - np.maximum(r, b) * 1.02, 0, None)
-    g2 = g - spill * np.where((alpha < 0.999) | (ex > 0.25 * m), 1, 0.0) * 0.9   # also despill green fringes inside the body (mouth, between teeth)
+    band = cv2.dilate(bgmask, np.ones((25, 25), np.uint8)) > 0          # fur/hair wisps next to the background keep a green cast
+    alpha = np.where(band & (ex > 0.12 * m), alpha * (1 - np.clip((ex - 0.12 * m) / (0.3 * m), 0, 0.85)), alpha)
+    g2 = g - spill * np.where((alpha < 0.999) | (ex > 0.25 * m) | band, 1, 0.0) * 0.95   # also despill green fringes inside the body (mouth, between teeth)
     rgb = np.dstack([r, g2, b]).clip(0, 255)
     rgba = np.dstack([rgb, alpha * 255]).astype(np.uint8)
     ys, xs = np.where(alpha > 0.05)
@@ -142,7 +144,9 @@ def load_plan(path):
     DARK = [tuple(d) for d in PLAN['dark']]
     if 'hud' in PLAN: HUDS = [dict(h) for h in PLAN['hud']]
     else: HUDS = [{'name': META['hud_name'], 'in': META['hud_in'], 'out': META['hud_out'], 'red_at': META['hud_red_at'], 'keys': PLAN['hud_keys']}]
-    for h in HUDS: h['keys'] = [tuple(k) for k in h['keys']]
+    for h in HUDS:
+        h['keys'] = [tuple(k) for k in h['keys']]
+        if 'hp_keys' in h: h['hp_keys'] = [tuple(k) for k in h['hp_keys']]
     SFX = PLAN.get('sfx', []); NET = PLAN.get('net'); PLAN_PATH = path
 
 def cached(key, fn):
@@ -430,7 +434,30 @@ def draw_net(canvas, t):
     if abs(sc - 1) > 0.01: im = im.resize((int(Wn * sc), int(Hn * sc)), Image.BILINEAR)
     paste_clip(canvas, im, cxn, cyn)
 
+def hud_fight(t, seg):
+    """Fight HUD: round label, fight timer MM:SS (keys = fight seconds) and the opponent's health bar (hp_keys 0..1)."""
+    s = lerp_keys(seg['keys'], t)[0]
+    hp = lerp_keys(seg.get('hp_keys', [(0, 1.0)]), t)[0]
+    red = t >= seg.get('red_at', 1e9)
+    w, h = 450 * SS, 128 * SS
+    im = Image.new('RGBA', (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle([4 * SS, 4 * SS, w - 4 * SS, h - 4 * SS], radius=22 * SS, fill=(14, 20, 18, 235), outline=(255, 90, 80) if red else (62, 98, 74), width=4 * SS)
+    d.text((28 * SS, 14 * SS), seg['name'], font=F(22, True), fill=(255, 150, 140) if red else (150, 230, 170))
+    cx, cy = 50 * SS, 80 * SS; col = (255, 90, 80) if red else (236, 240, 236)
+    d.ellipse([cx - 19 * SS, cy - 19 * SS, cx + 19 * SS, cy + 19 * SS], outline=col, width=5 * SS)
+    d.line([cx, cy, cx, cy - 12 * SS], fill=col, width=4 * SS); d.line([cx, cy, cx + 9 * SS, cy + 5 * SS], fill=col, width=4 * SS)
+    mm, ss = int(s // 60), int(s % 60)
+    d.text((80 * SS, 52 * SS), f'{mm:02d}:{ss:02d}', font=F(46, True), fill=col)
+    x0, x1, y0, y1 = 252 * SS, 428 * SS, 82 * SS, 108 * SS
+    d.text((x0, 52 * SS), seg.get('hp_label', 'T. REX HP'), font=F(18, True), fill=(200, 210, 200))
+    d.rounded_rectangle([x0, y0, x1, y1], radius=8 * SS, fill=(50, 56, 54))
+    hpc = (110, 220, 120) if hp > 0.6 else (255, 200, 60) if hp > 0.3 else (240, 80, 70)
+    if hp > 0.01: d.rounded_rectangle([x0, y0, x0 + (x1 - x0) * min(hp, 1), y1], radius=8 * SS, fill=hpc)
+    d.rounded_rectangle([x0, y0, x1, y1], radius=8 * SS, outline=(230, 230, 230), width=2 * SS)
+    return im
+
 def hud_sprite(t, seg):
+    if seg.get('mode') == 'fight': return hud_fight(t, seg)
     m = lerp_keys(seg['keys'], t)[0]
     d_, hh, mm = int(m // 1440), int((m % 1440) // 60), int(m % 60)
     red = t >= seg.get('red_at', 1e9)
