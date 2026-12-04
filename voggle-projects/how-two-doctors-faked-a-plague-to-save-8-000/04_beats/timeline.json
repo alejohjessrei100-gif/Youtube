@@ -43,12 +43,6 @@
       "vol": 0.1995
     },
     {
-      "src": "sfx_whoosh_deep.wav",
-      "t": 23.333,
-      "dur": 1.83,
-      "vol": 0.2512
-    },
-    {
       "src": "sfx_wood_hit.wav",
       "t": 24.983,
       "dur": 0.44,
@@ -175,24 +169,6 @@
       "vol": 0.1995
     },
     {
-      "src": "sfx_whoosh.wav",
-      "t": 12.142,
-      "dur": 1.8,
-      "vol": 0.1585
-    },
-    {
-      "src": "sfx_whoosh.wav",
-      "t": 27.558,
-      "dur": 1.8,
-      "vol": 0.1585
-    },
-    {
-      "src": "sfx_whoosh.wav",
-      "t": 55.058,
-      "dur": 1.8,
-      "vol": 0.1585
-    },
-    {
       "src": "sfx_music_bed.wav",
       "t": 0.0,
       "dur": 83.0,
@@ -245,12 +221,6 @@
       "t": 50.708,
       "dur": 2.53,
       "vol": 0.0794
-    },
-    {
-      "src": "sfx_zoom_impact.wav",
-      "t": 30.208,
-      "dur": 1.25,
-      "vol": 0.1995
     },
     {
       "src": "sfx_boing.wav",

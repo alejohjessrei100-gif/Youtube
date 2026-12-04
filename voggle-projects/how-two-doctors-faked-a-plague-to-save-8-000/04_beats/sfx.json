@@ -50,14 +50,6 @@
    "db": -14
   },
   {
-   "id": "typhus",
-   "file": "whoosh_deep.mp3",
-   "w": 78,
-   "dt": 0,
-   "dur": 1.83,
-   "db": -12
-  },
-  {
    "id": "sealed",
    "file": "wood_hit.mp3",
    "w": 84,
@@ -226,30 +218,6 @@
    "db": -14
   },
   {
-   "id": "whip1",
-   "file": "whoosh.mp3",
-   "w": 45,
-   "dt": -0.15,
-   "dur": 1.8,
-   "db": -16
-  },
-  {
-   "id": "whip2",
-   "file": "whoosh.mp3",
-   "w": 92,
-   "dt": -0.15,
-   "dur": 1.8,
-   "db": -16
-  },
-  {
-   "id": "whip3",
-   "file": "whoosh.mp3",
-   "w": 178,
-   "dt": -0.15,
-   "dur": 1.8,
-   "db": -16
-  },
-  {
    "id": "music",
    "file": "music_bed.mp3",
    "dt": 0,
@@ -320,14 +288,6 @@
    "dur": 2.53,
    "db": -22,
    "w": 167
-  },
-  {
-   "id": "swap_zoom",
-   "file": "zoom_impact.mp3",
-   "dt": 0,
-   "dur": 1.25,
-   "db": -14,
-   "w": 98
   },
   {
    "id": "boing",
