@@ -1,0 +1,253 @@
+{
+ "source": "Mixkit (mixkit.co) free sound effects, Mixkit License",
+ "cues": [
+  {
+   "id": "door",
+   "file": "door_creak.mp3",
+   "w": 3,
+   "dt": -0.2,
+   "dur": 2.04,
+   "db": -16
+  },
+  {
+   "id": "unreal",
+   "file": "glass_hit.mp3",
+   "w": 22,
+   "dt": 0,
+   "dur": 2.53,
+   "db": -14
+  },
+  {
+   "id": "heart",
+   "file": "heartbeat.mp3",
+   "w": 33,
+   "dt": 0,
+   "dur": 1.15,
+   "db": -10
+  },
+  {
+   "id": "dead",
+   "file": "horror_hit.mp3",
+   "w": 43,
+   "dt": 0,
+   "dur": 2.25,
+   "db": -12
+  },
+  {
+   "id": "whip1",
+   "file": "whoosh.mp3",
+   "w": 45,
+   "dt": -0.15,
+   "dur": 1.8,
+   "db": -16
+  },
+  {
+   "id": "town",
+   "file": "church_bell.mp3",
+   "w": 52,
+   "dt": 0,
+   "dur": 3.03,
+   "db": -17
+  },
+  {
+   "id": "scope",
+   "file": "pop_click.mp3",
+   "w": 67,
+   "dt": 0,
+   "dur": 0.6,
+   "db": -14
+  },
+  {
+   "id": "typhus",
+   "file": "whoosh_deep.mp3",
+   "w": 78,
+   "dt": 0,
+   "dur": 1.83,
+   "db": -12
+  },
+  {
+   "id": "sealed",
+   "file": "wood_hit.mp3",
+   "w": 84,
+   "dt": 0.15,
+   "dur": 0.44,
+   "db": -10
+  },
+  {
+   "id": "whip2",
+   "file": "whoosh.mp3",
+   "w": 92,
+   "dt": -0.15,
+   "dur": 1.8,
+   "db": -16
+  },
+  {
+   "id": "positive1",
+   "file": "bell_ding.mp3",
+   "w": 113,
+   "dt": 0,
+   "dur": 1.57,
+   "db": -12
+  },
+  {
+   "id": "pin1",
+   "file": "bubble_pop.mp3",
+   "w": 141,
+   "dt": 0.05,
+   "dur": 0.42,
+   "db": -14
+  },
+  {
+   "id": "pin2",
+   "file": "bubble_pop.mp3",
+   "w": 142,
+   "dt": 0.05,
+   "dur": 0.42,
+   "db": -14
+  },
+  {
+   "id": "pin3",
+   "file": "bubble_pop.mp3",
+   "w": 143,
+   "dt": 0.05,
+   "dur": 0.42,
+   "db": -14
+  },
+  {
+   "id": "pin4",
+   "file": "bubble_pop.mp3",
+   "w": 144,
+   "dt": 0.05,
+   "dur": 0.42,
+   "db": -14
+  },
+  {
+   "id": "pin5",
+   "file": "bubble_pop.mp3",
+   "w": 145,
+   "dt": 0.05,
+   "dur": 0.42,
+   "db": -14
+  },
+  {
+   "id": "stamp1",
+   "file": "typewriter_hit.mp3",
+   "w": 155,
+   "dt": 0,
+   "dur": 0.71,
+   "db": -10
+  },
+  {
+   "id": "sign1",
+   "file": "hammer_wood.mp3",
+   "w": 157,
+   "dt": 0,
+   "dur": 0.52,
+   "db": -12
+  },
+  {
+   "id": "sign2",
+   "file": "hammer_wood.mp3",
+   "w": 157,
+   "dt": 0.24,
+   "dur": 0.52,
+   "db": -13
+  },
+  {
+   "id": "dance",
+   "file": "party_cheer.mp3",
+   "w": 171,
+   "dt": 0,
+   "dur": 3.03,
+   "db": -20
+  },
+  {
+   "id": "suspicious",
+   "file": "tension_roll.mp3",
+   "w": 175,
+   "dt": 0,
+   "dur": 2.2,
+   "db": -18
+  },
+  {
+   "id": "whip3",
+   "file": "whoosh.mp3",
+   "w": 178,
+   "dt": -0.15,
+   "dur": 1.8,
+   "db": -16
+  },
+  {
+   "id": "car_arrive",
+   "file": "old_car.mp3",
+   "w": 178,
+   "dt": 0.1,
+   "dur": 3.03,
+   "db": -16
+  },
+  {
+   "id": "party",
+   "file": "pub_loop.mp3",
+   "w": 187,
+   "dt": -0.3,
+   "dur": 7.03,
+   "db": -20
+  },
+  {
+   "id": "vodka",
+   "file": "bottles.mp3",
+   "w": 190,
+   "dt": 0.1,
+   "dur": 1.2,
+   "db": -12
+  },
+  {
+   "id": "toast",
+   "file": "glass_clink.mp3",
+   "w": 198,
+   "dt": 0,
+   "dur": 1.23,
+   "db": -12
+  },
+  {
+   "id": "cough",
+   "file": "cough_hard.mp3",
+   "w": 227,
+   "dt": 0.3,
+   "dur": 2.35,
+   "db": -12
+  },
+  {
+   "id": "door_slam",
+   "file": "car_door.mp3",
+   "w": 235,
+   "dt": 0.3,
+   "dur": 0.76,
+   "db": -12
+  },
+  {
+   "id": "stamp2",
+   "file": "typewriter_hit.mp3",
+   "w": 239,
+   "dt": 0,
+   "dur": 0.71,
+   "db": -10
+  },
+  {
+   "id": "drive_off",
+   "file": "car_driveby.mp3",
+   "w": 241,
+   "dt": 0,
+   "dur": 3.03,
+   "db": -14
+  },
+  {
+   "id": "cheer",
+   "file": "crowd_cheer.mp3",
+   "w": 256,
+   "dt": 0,
+   "dur": 3.53,
+   "db": -14
+  }
+ ]
+}

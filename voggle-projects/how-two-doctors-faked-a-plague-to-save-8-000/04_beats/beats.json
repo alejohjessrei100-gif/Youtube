@@ -1,26 +1,66 @@
 {
  "protagonist": "C1",
  "mainFaces": {
-  "S01_FULL": [],
-  "S08_FULL": [],
-  "S09_FULL": [],
-  "S15_FULL": [],
-  "S16_FULL": [],
-  "S17_FULL": [],
-  "S29_FULL": [],
-  "S31_FULL": [],
-  "S33_FULL": [],
-  "S34_FULL": [],
-  "S36_FULL": [],
-  "S49_FULL": [],
+  "S04_FULL": [
+   0
+  ],
+  "S07_FULL": [
+   0,
+   1
+  ],
+  "S11B_FULL": [
+   0
+  ],
+  "S14_FULL": [
+   1
+  ],
+  "S19B_FULL": [
+   1
+  ],
+  "S22A_FULL": [
+   1
+  ],
+  "S22B_FULL": [
+   1
+  ],
+  "S24_FULL": [
+   1,
+   2
+  ],
+  "S26_FULL": [
+   1,
+   2
+  ],
+  "S28_FULL": [
+   1,
+   2,
+   0
+  ],
+  "S32_FULL": [
+   0
+  ],
+  "S36_FULL": [
+   1
+  ],
+  "S37_FULL": [
+   2,
+   0,
+   1
+  ],
+  "S39_FULL": [
+   1
+  ],
+  "S47_FULL": [
+   1
+  ],
+  "S55_FULL": [
+   1
+  ],
   "S45_FULL": [
    0,
    1,
    2
-  ],
-  "S51_FULL": [],
-  "S52_FULL": [],
-  "S54_FULL": []
+  ]
  },
  "shots": [
   {
@@ -202,7 +242,23 @@
    "layers": [
     {
      "asset": "S54_FULL",
-     "kind": "full"
+     "kind": "full",
+     "faces": [
+      {
+       "face": "*",
+       "exprs": [
+        {
+         "w": 30,
+         "eyes": "E2",
+         "mouth": "M4",
+         "gaze": [
+          0,
+          -0.2
+         ]
+        }
+       ]
+      }
+     ]
     }
    ],
    "dof": 0
@@ -1144,7 +1200,17 @@
       },
       {
        "face": 1,
-       "hidden": true
+       "exprs": [
+        {
+         "w": 146,
+         "eyes": "E1",
+         "mouth": "M1",
+         "gaze": [
+          -0.5,
+          0
+         ]
+        }
+       ]
       }
      ]
     }
@@ -1322,7 +1388,23 @@
    "layers": [
     {
      "asset": "S34_FULL",
-     "kind": "full"
+     "kind": "full",
+     "faces": [
+      {
+       "face": "*",
+       "exprs": [
+        {
+         "w": 171,
+         "eyes": "E1",
+         "mouth": "M6",
+         "gaze": [
+          0,
+          -0.2
+         ]
+        }
+       ]
+      }
+     ]
     }
    ],
    "dof": 0
@@ -1646,7 +1728,7 @@
      "character": "C3",
      "faces": [
       {
-       "face": 0,
+       "face": 1,
        "exprs": [
         {
          "w": 207,
@@ -1654,6 +1736,20 @@
          "mouth": "M6",
          "gaze": [
           -0.5,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "face": "*",
+       "exprs": [
+        {
+         "w": 207,
+         "eyes": "E1",
+         "mouth": "M2",
+         "gaze": [
+          0.3,
           0
          ]
         }
@@ -1683,7 +1779,7 @@
      "kind": "full",
      "faces": [
       {
-       "face": "*",
+       "face": 2,
        "exprs": [
         {
          "w": 211,
@@ -1695,8 +1791,37 @@
          ]
         }
        ]
+      },
+      {
+       "face": 5,
+       "exprs": [
+        {
+         "w": 211,
+         "eyes": "E5",
+         "mouth": "M3",
+         "gaze": [
+          0,
+          0.3
+         ]
+        }
+       ]
+      },
+      {
+       "face": "*",
+       "exprs": [
+        {
+         "w": 211,
+         "eyes": "E1",
+         "mouth": "M2",
+         "gaze": [
+          0.3,
+          0
+         ]
+        }
+       ]
       }
-     ]
+     ],
+     "split": false
     }
    ],
    "dof": 2
@@ -1918,7 +2043,23 @@
    "layers": [
     {
      "asset": "S52_FULL",
-     "kind": "full"
+     "kind": "full",
+     "faces": [
+      {
+       "face": "*",
+       "exprs": [
+        {
+         "w": 244,
+         "eyes": "E3",
+         "mouth": "M2",
+         "gaze": [
+          0,
+          -0.2
+         ]
+        }
+       ]
+      }
+     ]
     }
    ],
    "dof": 0
@@ -1990,7 +2131,23 @@
    "layers": [
     {
      "asset": "S54_FULL",
-     "kind": "full"
+     "kind": "full",
+     "faces": [
+      {
+       "face": "*",
+       "exprs": [
+        {
+         "w": 255,
+         "eyes": "E1",
+         "mouth": "M6",
+         "gaze": [
+          0,
+          -0.2
+         ]
+        }
+       ]
+      }
+     ]
     }
    ],
    "dof": 0
@@ -2038,5 +2195,7 @@
    ],
    "dof": 3
   }
- ]
+ ],
+ "everyoneFaces": true,
+ "minFaceW": 0.023
 }

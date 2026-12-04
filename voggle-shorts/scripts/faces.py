@@ -1,6 +1,6 @@
 """Find every face in the processed layers and record where the cartoon eyes and mouth go.
 
-Usage: python faces.py <project> [--debug]
+Usage: python faces.py <project> [--debug] [--dense]
 
 Reads : 07_layers/*.png  (only kinds char / full / bg / ref from the manifest; props and inserts are skipped)
 Writes: 07_layers/faces.json   {asset_id: {w, h, faces: [ {...geometry in image pixels...} ]}}
@@ -29,9 +29,12 @@ def detector():
     from mediapipe.tasks.python import vision
     opts = vision.FaceLandmarkerOptions(
         base_options=BaseOptions(model_asset_path=str(MODELS / "face_landmarker.task")),
-        running_mode=vision.RunningMode.IMAGE, num_faces=12,
+        running_mode=vision.RunningMode.IMAGE, num_faces=24,
         min_face_detection_confidence=0.3, min_face_presence_confidence=0.3)
     return mp, vision.FaceLandmarker.create_from_options(opts)
+
+
+DENSE = False   # --dense: extra small tiles so faces in crowds and wide shots are found too
 
 
 def detect_all(mp, det, rgb_img):
@@ -49,7 +52,7 @@ def detect_all(mp, det, rgb_img):
             found.append(np.array([[x0 + p.x * tw, y0 + p.y * th] for p in lms]))
 
     run(0, 0, W, H)
-    for frac in (0.5, 0.3):                       # tile sizes relative to the shorter side
+    for frac in ((0.5, 0.3, 0.2, 0.13) if DENSE else (0.5, 0.3)):   # tile sizes relative to the shorter side
         t = int(min(W, H) * frac / 0.5625) if H > W else int(min(W, H) * frac)
         t = max(160, min(t, max(W, H)))
         step = max(1, int(t * 0.5))
@@ -161,6 +164,8 @@ def geometry(pts, w, h, rgb):
 def main():
     proj = project_dir(sys.argv[1])
     debug = "--debug" in sys.argv
+    global DENSE
+    DENSE = "--dense" in sys.argv
     ldir = d(proj, "layers")
     kinds = {a["id"]: a["kind"] for a in load_json(d(proj, "prompts") / "manifest.json")["assets"]}
     mp, det = detector()
@@ -194,6 +199,23 @@ def main():
             (ldir / "_debug").mkdir(exist_ok=True)
             dbg.convert("RGB").save(ldir / "_debug" / f"{aid}.jpg", quality=85)
         print(f"{aid}: {len(faces)} face(s)")
+    # hand-placed faces the detector cannot find (heads tilted back, profiles): 07_layers/faces_manual.json
+    # {asset_id: [ {...same geometry keys...} ]} — appended, then faces re-sorted left to right;
+    # an entry with "patchNear": [x, y] instead updates the detected face nearest that point (e.g. "yaw": 0.8
+    # so a three-quarter face the yaw estimate called a full profile still gets its overlay)
+    man = ldir / "faces_manual.json"
+    if man.exists():
+        for aid, extra in load_json(man).items():
+            if aid in out:
+                fl = out[aid]["faces"]
+                for g in extra:
+                    if "patchNear" in g and fl:   # {"patchNear": [x, y], "yaw": 0.8}: fix the detected face nearest (x, y)
+                        px, py = g["patchNear"]
+                        tgt = min(fl, key=lambda q: (q["center"][0] - px) ** 2 + (q["center"][1] - py) ** 2)
+                        tgt.update({k: v for k, v in g.items() if k != "patchNear"})
+                    elif "patchNear" not in g:
+                        fl.append(g)
+                out[aid]["faces"] = sorted(fl, key=lambda g: g["center"][0])
     # keep the split cut-outs' faces (split_layers copies them; re-running faces.py must not drop them)
     for aid in list(out):
         if (ldir / f"{aid}__fg.png").exists():

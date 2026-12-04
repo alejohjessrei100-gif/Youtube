@@ -46,6 +46,8 @@ def main():
     # Faces only on MAIN characters (user rule): beats.json "mainFaces": {asset: [face indices]}.
     # Assets not listed: keep all faces when there are 1-2 of them, none when 3+ (crowds stay natural).
     # Faces narrower than 4 % of the image are always dropped.
+    # Overrides: "everyoneFaces": true keeps every detected face on unlisted assets (crowds too);
+    # "minFaceW": 0.025 lowers the size floor so small background faces get eyes as well.
     mf = B.get("mainFaces", {})
     for a, v in list(faces.items()):
         fl = v.get("faces", [])
@@ -59,8 +61,8 @@ def main():
                 elif isinstance(sel, int) and sel < len(fl):
                     keep.append(fl[sel])
         else:
-            keep = fl if len(fl) <= 2 else []
-        keep = [g for g in keep if g["faceW"] >= 0.04 * v.get("w", 1080)]
+            keep = fl if (len(fl) <= 2 or B.get("everyoneFaces")) else []
+        keep = [g for g in keep if g["faceW"] >= B.get("minFaceW", 0.04) * v.get("w", 1080)]
         faces[a] = dict(v, faces=keep)
     boxes = {}
 

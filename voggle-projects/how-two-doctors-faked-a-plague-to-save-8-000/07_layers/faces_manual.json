@@ -1,0 +1,303 @@
+{
+ "S44_FULL": [
+  {
+   "eyeL": [
+    340.4,
+    584.3
+   ],
+   "eyeR": [
+    367.1,
+    580.6
+   ],
+   "eyeW": 24.4,
+   "mouth": [
+    347.4,
+    633.4
+   ],
+   "mouthW": 23.5,
+   "faceW": 66.4,
+   "faceH": 110.4,
+   "center": [
+    347.0,
+    609.3
+   ],
+   "roll": -8.0,
+   "yaw": -0.3,
+   "browY": 565.8,
+   "moustache": false,
+   "skin": "#b4694a"
+  },
+  {
+   "eyeL": [
+    756.0,
+    675.8
+   ],
+   "eyeR": [
+    785.4,
+    679.4
+   ],
+   "eyeW": 25.1,
+   "mouth": [
+    758.3,
+    725.3
+   ],
+   "mouthW": 24.1,
+   "faceW": 83.1,
+   "faceH": 113.6,
+   "center": [
+    762.7,
+    699.5
+   ],
+   "roll": 7.2,
+   "yaw": -0.3,
+   "browY": 660.1,
+   "moustache": false,
+   "skin": "#d18e6a"
+  },
+  {
+   "eyeL": [
+    98.0,
+    765.0
+   ],
+   "eyeR": [
+    138.0,
+    768.0
+   ],
+   "eyeW": 23.4,
+   "mouth": [
+    122.0,
+    808.0
+   ],
+   "mouthW": 22.5,
+   "faceW": 90.0,
+   "faceH": 108.0,
+   "center": [
+    118.0,
+    786.5
+   ],
+   "roll": 0.0,
+   "yaw": 0.4,
+   "browY": 751.5,
+   "moustache": true,
+   "skin": "#a07060",
+   "manual": true
+  },
+  {
+   "eyeL": [
+    256.0,
+    728.0
+   ],
+   "eyeR": [
+    290.0,
+    728.0
+   ],
+   "eyeW": 20.8,
+   "mouth": [
+    276.0,
+    770.0
+   ],
+   "mouthW": 20.0,
+   "faceW": 80.0,
+   "faceH": 96.0,
+   "center": [
+    273.0,
+    749.0
+   ],
+   "roll": 0.0,
+   "yaw": 0.6,
+   "browY": 716.0,
+   "moustache": false,
+   "skin": "#b88a70",
+   "manual": true
+  },
+  {
+   "eyeL": [
+    541.0,
+    648.0
+   ],
+   "eyeR": [
+    566.0,
+    648.0
+   ],
+   "eyeW": 13.0,
+   "mouth": [
+    554.0,
+    672.0
+   ],
+   "mouthW": 12.5,
+   "faceW": 50.0,
+   "faceH": 60.0,
+   "center": [
+    553.5,
+    660.0
+   ],
+   "roll": 0.0,
+   "yaw": 0.2,
+   "browY": 640.5,
+   "moustache": false,
+   "skin": "#a87a62",
+   "manual": true
+  },
+  {
+   "eyeL": [
+    601.0,
+    652.0
+   ],
+   "eyeR": [
+    629.0,
+    652.0
+   ],
+   "eyeW": 13.0,
+   "mouth": [
+    615.0,
+    680.0
+   ],
+   "mouthW": 12.5,
+   "faceW": 50.0,
+   "faceH": 60.0,
+   "center": [
+    615.0,
+    666.0
+   ],
+   "roll": 0.0,
+   "yaw": 0.0,
+   "browY": 644.5,
+   "moustache": false,
+   "skin": "#b08068",
+   "manual": true
+  },
+  {
+   "eyeL": [
+    943.0,
+    647.0
+   ],
+   "eyeR": [
+    970.0,
+    647.0
+   ],
+   "eyeW": 15.6,
+   "mouth": [
+    953.0,
+    682.0
+   ],
+   "mouthW": 15.0,
+   "faceW": 60.0,
+   "faceH": 72.0,
+   "center": [
+    956.5,
+    664.5
+   ],
+   "roll": 0.0,
+   "yaw": -0.5,
+   "browY": 638.0,
+   "moustache": false,
+   "skin": "#a07060",
+   "manual": true
+  }
+ ],
+ "S42B_FULL": [
+  {
+   "eyeL": [
+    792.0,
+    498.0
+   ],
+   "eyeR": [
+    838.0,
+    494.0
+   ],
+   "eyeW": 42.0,
+   "mouth": [
+    776.0,
+    552.0
+   ],
+   "mouthW": 44.0,
+   "faceW": 170.0,
+   "faceH": 200.0,
+   "center": [
+    805.0,
+    520.0
+   ],
+   "roll": -6.0,
+   "yaw": -0.7,
+   "browY": 470.0,
+   "moustache": true,
+   "skin": "#d6a088"
+  }
+ ],
+ "S24_FULL": [
+  {
+   "patchNear": [
+    480,
+    662
+   ],
+   "yaw": 0.8
+  }
+ ],
+ "S26_FULL": [
+  {
+   "patchNear": [
+    426,
+    679
+   ],
+   "yaw": 0.8
+  }
+ ],
+ "S43_FULL": [
+  {
+   "eyeL": [
+    140.0,
+    700.0
+   ],
+   "eyeR": [
+    190.0,
+    700.0
+   ],
+   "eyeW": 28.6,
+   "mouth": [
+    165.0,
+    757.0
+   ],
+   "mouthW": 27.5,
+   "faceW": 110.0,
+   "faceH": 132.0,
+   "center": [
+    165.0,
+    728.5
+   ],
+   "roll": 0.0,
+   "yaw": 0.1,
+   "browY": 683.5,
+   "moustache": false,
+   "skin": "#a87a62",
+   "manual": true
+  },
+  {
+   "eyeL": [
+    676.0,
+    715.0
+   ],
+   "eyeR": [
+    724.0,
+    715.0
+   ],
+   "eyeW": 26.0,
+   "mouth": [
+    703.0,
+    777.0
+   ],
+   "mouthW": 25.0,
+   "faceW": 100.0,
+   "faceH": 120.0,
+   "center": [
+    700.0,
+    746.0
+   ],
+   "roll": 0.0,
+   "yaw": -0.3,
+   "browY": 700.0,
+   "moustache": false,
+   "skin": "#9c6c58",
+   "manual": true
+  }
+ ]
+}
