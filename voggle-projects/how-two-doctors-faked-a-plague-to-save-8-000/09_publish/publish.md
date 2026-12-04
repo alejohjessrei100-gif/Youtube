@@ -13,7 +13,7 @@
 
 The true story behind two doctors who invented an epidemic to stop an entire region from being deported.
 
-Poland, 1942. German patrols take away any village that tests positive for nothing, and sealed-off villages are one thing the occupiers refuse to enter: typhus. A young doctor and his friend discover that a harmless injection makes a healthy person test positive for the disease, and they start filling the books with outbreaks that exist only on paper.
+Poland, 1942. The Germans can deport a whole region at will, but there is one thing they refuse to go near: typhus. When a young doctor and his friend discover that a harmless injection makes a healthy person test positive for the disease, they start filling the lab books with outbreaks that exist only on paper.
 
 Watch how a handful of needles, a microscope and one very long dinner turned a lie into a shield for thousands of lives.
 
