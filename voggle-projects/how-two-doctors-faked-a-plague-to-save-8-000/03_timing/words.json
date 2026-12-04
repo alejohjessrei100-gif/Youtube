@@ -1,1875 +1,1607 @@
 {
- "duration": 91.078,
- "estimated": true,
- "words": [
-  {
-   "i": 0,
-   "text": "Two",
-   "start": 0.15,
-   "end": 0.424,
-   "estimated": true
-  },
-  {
-   "i": 1,
-   "text": "German",
-   "start": 0.424,
-   "end": 0.752,
-   "estimated": true
-  },
-  {
-   "i": 2,
-   "text": "doctors",
-   "start": 0.752,
-   "end": 1.098,
-   "estimated": true
-  },
-  {
-   "i": 3,
-   "text": "step",
-   "start": 1.098,
-   "end": 1.39,
-   "estimated": true
-  },
-  {
-   "i": 4,
-   "text": "into",
-   "start": 1.39,
-   "end": 1.682,
-   "estimated": true
-  },
-  {
-   "i": 5,
-   "text": "a",
-   "start": 1.682,
-   "end": 1.92,
-   "estimated": true
-  },
-  {
-   "i": 6,
-   "text": "filthy",
-   "start": 1.92,
-   "end": 2.248,
-   "estimated": true
-  },
-  {
-   "i": 7,
-   "text": "hut.",
-   "start": 2.248,
-   "end": 2.522,
-   "estimated": true
-  },
-  {
-   "i": 8,
-   "text": "Lice",
-   "start": 2.682,
-   "end": 2.974,
-   "estimated": true
-  },
-  {
-   "i": 9,
-   "text": "crawl",
-   "start": 2.974,
-   "end": 3.284,
-   "estimated": true
-  },
-  {
-   "i": 10,
-   "text": "across",
-   "start": 3.284,
-   "end": 3.612,
-   "estimated": true
-  },
-  {
-   "i": 11,
-   "text": "the",
-   "start": 3.612,
-   "end": 3.886,
-   "estimated": true
-  },
-  {
-   "i": 12,
-   "text": "blanket.",
-   "start": 3.886,
-   "end": 4.232,
-   "estimated": true
-  },
-  {
-   "i": 13,
-   "text": "They're",
-   "start": 4.392,
-   "end": 4.72,
-   "estimated": true
-  },
-  {
-   "i": 14,
-   "text": "here",
-   "start": 4.72,
-   "end": 5.012,
-   "estimated": true
-  },
-  {
-   "i": 15,
-   "text": "to",
-   "start": 5.012,
-   "end": 5.268,
-   "estimated": true
-  },
-  {
-   "i": 16,
-   "text": "check",
-   "start": 5.268,
-   "end": 5.578,
-   "estimated": true
-  },
-  {
-   "i": 17,
-   "text": "a",
-   "start": 5.578,
-   "end": 5.816,
-   "estimated": true
-  },
-  {
-   "i": 18,
-   "text": "deadly",
-   "start": 5.816,
-   "end": 6.144,
-   "estimated": true
-  },
-  {
-   "i": 19,
-   "text": "epidemic.",
-   "start": 6.144,
-   "end": 6.508,
-   "estimated": true
-  },
-  {
-   "i": 20,
-   "text": "It",
-   "start": 6.668,
-   "end": 6.924,
-   "estimated": true
-  },
-  {
-   "i": 21,
-   "text": "isn't",
-   "start": 6.924,
-   "end": 7.216,
-   "estimated": true
-  },
-  {
-   "i": 22,
-   "text": "real.",
-   "start": 7.216,
-   "end": 7.508,
-   "estimated": true
-  },
-  {
-   "i": 23,
-   "text": "If",
-   "start": 7.668,
-   "end": 7.924,
-   "estimated": true
-  },
-  {
-   "i": 24,
-   "text": "one",
-   "start": 7.924,
-   "end": 8.198,
-   "estimated": true
-  },
-  {
-   "i": 25,
-   "text": "blood",
-   "start": 8.198,
-   "end": 8.508,
-   "estimated": true
-  },
-  {
-   "i": 26,
-   "text": "test",
-   "start": 8.508,
-   "end": 8.8,
-   "estimated": true
-  },
-  {
-   "i": 27,
-   "text": "comes",
-   "start": 8.8,
-   "end": 9.11,
-   "estimated": true
-  },
-  {
-   "i": 28,
-   "text": "back",
-   "start": 9.11,
-   "end": 9.402,
-   "estimated": true
-  },
-  {
-   "i": 29,
-   "text": "clean,",
-   "start": 9.402,
-   "end": 9.712,
-   "estimated": true
-  },
-  {
-   "i": 30,
-   "text": "eight",
-   "start": 9.782,
-   "end": 10.092,
-   "estimated": true
-  },
-  {
-   "i": 31,
-   "text": "thousand",
-   "start": 10.092,
-   "end": 10.456,
-   "estimated": true
-  },
-  {
-   "i": 32,
-   "text": "people",
-   "start": 10.456,
-   "end": 10.784,
-   "estimated": true
-  },
-  {
-   "i": 33,
-   "text": "get",
-   "start": 10.784,
-   "end": 11.058,
-   "estimated": true
-  },
-  {
-   "i": 34,
-   "text": "taken",
-   "start": 11.058,
-   "end": 11.368,
-   "estimated": true
-  },
-  {
-   "i": 35,
-   "text": "away.",
-   "start": 11.368,
-   "end": 11.66,
-   "estimated": true
-  },
-  {
-   "i": 36,
-   "text": "And",
-   "start": 11.82,
-   "end": 12.094,
-   "estimated": true
-  },
-  {
-   "i": 37,
-   "text": "the",
-   "start": 12.094,
-   "end": 12.368,
-   "estimated": true
-  },
-  {
-   "i": 38,
-   "text": "doctors",
-   "start": 12.368,
-   "end": 12.714,
-   "estimated": true
-  },
-  {
-   "i": 39,
-   "text": "who",
-   "start": 12.714,
-   "end": 12.988,
-   "estimated": true
-  },
-  {
-   "i": 40,
-   "text": "faked",
-   "start": 12.988,
-   "end": 13.298,
-   "estimated": true
-  },
-  {
-   "i": 41,
-   "text": "it",
-   "start": 13.298,
-   "end": 13.554,
-   "estimated": true
-  },
-  {
-   "i": 42,
-   "text": "are",
-   "start": 13.554,
-   "end": 13.828,
-   "estimated": true
-  },
-  {
-   "i": 43,
-   "text": "dead",
-   "start": 13.828,
-   "end": 14.12,
-   "estimated": true
-  },
-  {
-   "i": 44,
-   "text": "men.",
-   "start": 14.12,
-   "end": 14.394,
-   "estimated": true
-  },
-  {
-   "i": 45,
-   "text": "It's",
-   "start": 14.554,
-   "end": 14.828,
-   "estimated": true
-  },
-  {
-   "i": 46,
-   "text": "1942.",
-   "start": 14.828,
-   "end": 15.12,
-   "estimated": true
-  },
-  {
-   "i": 47,
-   "text": "Occupied",
-   "start": 15.28,
-   "end": 15.644,
-   "estimated": true
-  },
-  {
-   "i": 48,
-   "text": "Poland.",
-   "start": 15.644,
-   "end": 15.972,
-   "estimated": true
-  },
-  {
-   "i": 49,
-   "text": "A",
-   "start": 16.132,
-   "end": 16.37,
-   "estimated": true
-  },
-  {
-   "i": 50,
-   "text": "small",
-   "start": 16.37,
-   "end": 16.68,
-   "estimated": true
-  },
-  {
-   "i": 51,
-   "text": "town",
-   "start": 16.68,
-   "end": 16.972,
-   "estimated": true
-  },
-  {
-   "i": 52,
-   "text": "called",
-   "start": 16.972,
-   "end": 17.3,
-   "estimated": true
-  },
-  {
-   "i": 53,
-   "text": "Rozwadów.",
-   "start": 17.3,
-   "end": 17.664,
-   "estimated": true
-  },
-  {
-   "i": 54,
-   "text": "A",
-   "start": 17.824,
-   "end": 18.062,
-   "estimated": true
-  },
-  {
-   "i": 55,
-   "text": "young",
-   "start": 18.062,
-   "end": 18.372,
-   "estimated": true
-  },
-  {
-   "i": 56,
-   "text": "doctor",
-   "start": 18.372,
-   "end": 18.7,
-   "estimated": true
-  },
-  {
-   "i": 57,
-   "text": "named",
-   "start": 18.7,
-   "end": 19.01,
-   "estimated": true
-  },
-  {
-   "i": 58,
-   "text": "Eugene",
-   "start": 19.01,
-   "end": 19.338,
-   "estimated": true
-  },
-  {
-   "i": 59,
-   "text": "Łazowski",
-   "start": 19.338,
-   "end": 19.702,
-   "estimated": true
-  },
-  {
-   "i": 60,
-   "text": "has",
-   "start": 19.702,
-   "end": 19.976,
-   "estimated": true
-  },
-  {
-   "i": 61,
-   "text": "no",
-   "start": 19.976,
-   "end": 20.232,
-   "estimated": true
-  },
-  {
-   "i": 62,
-   "text": "guns.",
-   "start": 20.232,
-   "end": 20.524,
-   "estimated": true
-  },
-  {
-   "i": 63,
-   "text": "No",
-   "start": 20.684,
-   "end": 20.94,
-   "estimated": true
-  },
-  {
-   "i": 64,
-   "text": "army.",
-   "start": 20.94,
-   "end": 21.232,
-   "estimated": true
-  },
-  {
-   "i": 65,
-   "text": "Just",
-   "start": 21.392,
-   "end": 21.684,
-   "estimated": true
-  },
-  {
-   "i": 66,
-   "text": "a",
-   "start": 21.684,
-   "end": 21.922,
-   "estimated": true
-  },
-  {
-   "i": 67,
-   "text": "microscope.",
-   "start": 21.922,
-   "end": 22.322,
-   "estimated": true
-  },
-  {
-   "i": 68,
-   "text": "But",
-   "start": 22.482,
-   "end": 22.756,
-   "estimated": true
-  },
-  {
-   "i": 69,
-   "text": "the",
-   "start": 22.756,
-   "end": 23.03,
-   "estimated": true
-  },
-  {
-   "i": 70,
-   "text": "Germans",
-   "start": 23.03,
-   "end": 23.376,
-   "estimated": true
-  },
-  {
-   "i": 71,
-   "text": "fear",
-   "start": 23.376,
-   "end": 23.668,
-   "estimated": true
-  },
-  {
-   "i": 72,
-   "text": "one",
-   "start": 23.668,
-   "end": 23.942,
-   "estimated": true
-  },
-  {
-   "i": 73,
-   "text": "thing",
-   "start": 23.942,
-   "end": 24.252,
-   "estimated": true
-  },
-  {
-   "i": 74,
-   "text": "more",
-   "start": 24.252,
-   "end": 24.544,
-   "estimated": true
-  },
-  {
-   "i": 75,
-   "text": "than",
-   "start": 24.544,
-   "end": 24.836,
-   "estimated": true
-  },
-  {
-   "i": 76,
-   "text": "any",
-   "start": 24.836,
-   "end": 25.11,
-   "estimated": true
-  },
-  {
-   "i": 77,
-   "text": "enemy.",
-   "start": 25.11,
-   "end": 25.42,
-   "estimated": true
-  },
-  {
-   "i": 78,
-   "text": "Typhus.",
-   "start": 25.58,
-   "end": 25.908,
-   "estimated": true
-  },
-  {
-   "i": 79,
-   "text": "Any",
-   "start": 26.068,
-   "end": 26.342,
-   "estimated": true
-  },
-  {
-   "i": 80,
-   "text": "village",
-   "start": 26.342,
-   "end": 26.688,
-   "estimated": true
-  },
-  {
-   "i": 81,
-   "text": "with",
-   "start": 26.688,
-   "end": 26.98,
-   "estimated": true
-  },
-  {
-   "i": 82,
-   "text": "typhus",
-   "start": 26.98,
-   "end": 27.308,
-   "estimated": true
-  },
-  {
-   "i": 83,
-   "text": "gets",
-   "start": 27.308,
-   "end": 27.6,
-   "estimated": true
-  },
-  {
-   "i": 84,
-   "text": "sealed",
-   "start": 27.6,
-   "end": 27.928,
-   "estimated": true
-  },
-  {
-   "i": 85,
-   "text": "off.",
-   "start": 27.928,
-   "end": 28.202,
-   "estimated": true
-  },
-  {
-   "i": 86,
-   "text": "No",
-   "start": 28.362,
-   "end": 28.618,
-   "estimated": true
-  },
-  {
-   "i": 87,
-   "text": "soldiers.",
-   "start": 28.618,
-   "end": 28.982,
-   "estimated": true
-  },
-  {
-   "i": 88,
-   "text": "No",
-   "start": 29.142,
-   "end": 29.398,
-   "estimated": true
-  },
-  {
-   "i": 89,
-   "text": "raids.",
-   "start": 29.398,
-   "end": 29.708,
-   "estimated": true
-  },
-  {
-   "i": 90,
-   "text": "No",
-   "start": 29.868,
-   "end": 30.124,
-   "estimated": true
-  },
-  {
-   "i": 91,
-   "text": "trains.",
-   "start": 30.124,
-   "end": 30.452,
-   "estimated": true
-  },
-  {
-   "i": 92,
-   "text": "Then",
-   "start": 30.612,
-   "end": 30.904,
-   "estimated": true
-  },
-  {
-   "i": 93,
-   "text": "his",
-   "start": 30.904,
-   "end": 31.178,
-   "estimated": true
-  },
-  {
-   "i": 94,
-   "text": "friend,",
-   "start": 31.178,
-   "end": 31.506,
-   "estimated": true
-  },
-  {
-   "i": 95,
-   "text": "Stanisław",
-   "start": 31.576,
-   "end": 31.958,
-   "estimated": true
-  },
-  {
-   "i": 96,
-   "text": "Matulewicz,",
-   "start": 31.958,
-   "end": 32.358,
-   "estimated": true
-  },
-  {
-   "i": 97,
-   "text": "finds",
-   "start": 32.428,
-   "end": 32.738,
-   "estimated": true
-  },
-  {
-   "i": 98,
-   "text": "something",
-   "start": 32.738,
-   "end": 33.12,
-   "estimated": true
-  },
-  {
-   "i": 99,
-   "text": "strange.",
-   "start": 33.12,
-   "end": 33.466,
-   "estimated": true
-  },
-  {
-   "i": 100,
-   "text": "Inject",
-   "start": 33.626,
-   "end": 33.954,
-   "estimated": true
-  },
-  {
-   "i": 101,
-   "text": "a",
-   "start": 33.954,
-   "end": 34.192,
-   "estimated": true
-  },
-  {
-   "i": 102,
-   "text": "healthy",
-   "start": 34.192,
-   "end": 34.538,
-   "estimated": true
-  },
-  {
-   "i": 103,
-   "text": "man",
-   "start": 34.538,
-   "end": 34.812,
-   "estimated": true
-  },
-  {
-   "i": 104,
-   "text": "with",
-   "start": 34.812,
-   "end": 35.104,
-   "estimated": true
-  },
-  {
-   "i": 105,
-   "text": "dead",
-   "start": 35.104,
-   "end": 35.396,
-   "estimated": true
-  },
-  {
-   "i": 106,
-   "text": "bacteria,",
-   "start": 35.396,
-   "end": 35.76,
-   "estimated": true
-  },
-  {
-   "i": 107,
-   "text": "and",
-   "start": 35.83,
-   "end": 36.104,
-   "estimated": true
-  },
-  {
-   "i": 108,
-   "text": "his",
-   "start": 36.104,
-   "end": 36.378,
-   "estimated": true
-  },
-  {
-   "i": 109,
-   "text": "typhus",
-   "start": 36.378,
-   "end": 36.706,
-   "estimated": true
-  },
-  {
-   "i": 110,
-   "text": "test",
-   "start": 36.706,
-   "end": 36.998,
-   "estimated": true
-  },
-  {
-   "i": 111,
-   "text": "comes",
-   "start": 36.998,
-   "end": 37.308,
-   "estimated": true
-  },
-  {
-   "i": 112,
-   "text": "back",
-   "start": 37.308,
-   "end": 37.6,
-   "estimated": true
-  },
-  {
-   "i": 113,
-   "text": "positive.",
-   "start": 37.6,
-   "end": 37.964,
-   "estimated": true
-  },
-  {
-   "i": 114,
-   "text": "No",
-   "start": 38.124,
-   "end": 38.38,
-   "estimated": true
-  },
-  {
-   "i": 115,
-   "text": "fever.",
-   "start": 38.38,
-   "end": 38.69,
-   "estimated": true
-  },
-  {
-   "i": 116,
-   "text": "No",
-   "start": 38.85,
-   "end": 39.106,
-   "estimated": true
-  },
-  {
-   "i": 117,
-   "text": "danger.",
-   "start": 39.106,
-   "end": 39.434,
-   "estimated": true
-  },
-  {
-   "i": 118,
-   "text": "Just",
-   "start": 39.594,
-   "end": 39.886,
-   "estimated": true
-  },
-  {
-   "i": 119,
-   "text": "a",
-   "start": 39.886,
-   "end": 40.124,
-   "estimated": true
-  },
-  {
-   "i": 120,
-   "text": "lying",
-   "start": 40.124,
-   "end": 40.434,
-   "estimated": true
-  },
-  {
-   "i": 121,
-   "text": "blood",
-   "start": 40.434,
-   "end": 40.744,
-   "estimated": true
-  },
-  {
-   "i": 122,
-   "text": "test.",
-   "start": 40.744,
-   "end": 41.036,
-   "estimated": true
-  },
-  {
-   "i": 123,
-   "text": "\"So",
-   "start": 41.196,
-   "end": 41.452,
-   "estimated": true
-  },
-  {
-   "i": 124,
-   "text": "we",
-   "start": 41.452,
-   "end": 41.708,
-   "estimated": true
-  },
-  {
-   "i": 125,
-   "text": "can",
-   "start": 41.708,
-   "end": 41.982,
-   "estimated": true
-  },
-  {
-   "i": 126,
-   "text": "make",
-   "start": 41.982,
-   "end": 42.274,
-   "estimated": true
-  },
-  {
-   "i": 127,
-   "text": "anyone",
-   "start": 42.274,
-   "end": 42.602,
-   "estimated": true
-  },
-  {
-   "i": 128,
-   "text": "sick?\"",
-   "start": 42.602,
-   "end": 42.894,
-   "estimated": true
-  },
-  {
-   "i": 129,
-   "text": "\"Only",
-   "start": 43.054,
-   "end": 43.346,
-   "estimated": true
-  },
-  {
-   "i": 130,
-   "text": "on",
-   "start": 43.346,
-   "end": 43.602,
-   "estimated": true
-  },
-  {
-   "i": 131,
-   "text": "paper.\"",
-   "start": 43.602,
-   "end": 43.912,
-   "estimated": true
-  },
-  {
-   "i": 132,
-   "text": "So",
-   "start": 44.072,
-   "end": 44.328,
-   "estimated": true
-  },
-  {
-   "i": 133,
-   "text": "they",
-   "start": 44.328,
-   "end": 44.62,
-   "estimated": true
-  },
-  {
-   "i": 134,
-   "text": "start.",
-   "start": 44.62,
-   "end": 44.93,
-   "estimated": true
-  },
-  {
-   "i": 135,
-   "text": "One",
-   "start": 45.09,
-   "end": 45.364,
-   "estimated": true
-  },
-  {
-   "i": 136,
-   "text": "patient.",
-   "start": 45.364,
-   "end": 45.71,
-   "estimated": true
-  },
-  {
-   "i": 137,
-   "text": "Then",
-   "start": 45.87,
-   "end": 46.162,
-   "estimated": true
-  },
-  {
-   "i": 138,
-   "text": "ten.",
-   "start": 46.162,
-   "end": 46.436,
-   "estimated": true
-  },
-  {
-   "i": 139,
-   "text": "Then",
-   "start": 46.596,
-   "end": 46.888,
-   "estimated": true
-  },
-  {
-   "i": 140,
-   "text": "a",
-   "start": 46.888,
-   "end": 47.126,
-   "estimated": true
-  },
-  {
-   "i": 141,
-   "text": "whole",
-   "start": 47.126,
-   "end": 47.436,
-   "estimated": true
-  },
-  {
-   "i": 142,
-   "text": "village.",
-   "start": 47.436,
-   "end": 47.782,
-   "estimated": true
-  },
-  {
-   "i": 143,
-   "text": "Then",
-   "start": 47.942,
-   "end": 48.234,
-   "estimated": true
-  },
-  {
-   "i": 144,
-   "text": "twelve",
-   "start": 48.234,
-   "end": 48.562,
-   "estimated": true
-  },
-  {
-   "i": 145,
-   "text": "villages.",
-   "start": 48.562,
-   "end": 48.926,
-   "estimated": true
-  },
-  {
-   "i": 146,
-   "text": "They",
-   "start": 49.086,
-   "end": 49.378,
-   "estimated": true
-  },
-  {
-   "i": 147,
-   "text": "send",
-   "start": 49.378,
-   "end": 49.67,
-   "estimated": true
-  },
-  {
-   "i": 148,
-   "text": "the",
-   "start": 49.67,
-   "end": 49.944,
-   "estimated": true
-  },
-  {
-   "i": 149,
-   "text": "blood",
-   "start": 49.944,
-   "end": 50.254,
-   "estimated": true
-  },
-  {
-   "i": 150,
-   "text": "to",
-   "start": 50.254,
-   "end": 50.51,
-   "estimated": true
-  },
-  {
-   "i": 151,
-   "text": "German",
-   "start": 50.51,
-   "end": 50.838,
-   "estimated": true
-  },
-  {
-   "i": 152,
-   "text": "labs.",
-   "start": 50.838,
-   "end": 51.13,
-   "estimated": true
-  },
-  {
-   "i": 153,
-   "text": "Every",
-   "start": 51.29,
-   "end": 51.6,
-   "estimated": true
-  },
-  {
-   "i": 154,
-   "text": "sample,",
-   "start": 51.6,
-   "end": 51.928,
-   "estimated": true
-  },
-  {
-   "i": 155,
-   "text": "positive.",
-   "start": 51.998,
-   "end": 52.362,
-   "estimated": true
-  },
-  {
-   "i": 156,
-   "text": "Warning",
-   "start": 52.522,
-   "end": 52.868,
-   "estimated": true
-  },
-  {
-   "i": 157,
-   "text": "signs",
-   "start": 52.868,
-   "end": 53.178,
-   "estimated": true
-  },
-  {
-   "i": 158,
-   "text": "go",
-   "start": 53.178,
-   "end": 53.434,
-   "estimated": true
-  },
-  {
-   "i": 159,
-   "text": "up.",
-   "start": 53.434,
-   "end": 53.69,
-   "estimated": true
-  },
-  {
-   "i": 160,
-   "text": "The",
-   "start": 53.85,
-   "end": 54.124,
-   "estimated": true
-  },
-  {
-   "i": 161,
-   "text": "soldiers",
-   "start": 54.124,
-   "end": 54.488,
-   "estimated": true
-  },
-  {
-   "i": 162,
-   "text": "stay",
-   "start": 54.488,
-   "end": 54.78,
-   "estimated": true
-  },
-  {
-   "i": 163,
-   "text": "away.",
-   "start": 54.78,
-   "end": 55.072,
-   "estimated": true
-  },
-  {
-   "i": 164,
-   "text": "But",
-   "start": 55.232,
-   "end": 55.506,
-   "estimated": true
-  },
-  {
-   "i": 165,
-   "text": "there's",
-   "start": 55.506,
-   "end": 55.834,
-   "estimated": true
-  },
-  {
-   "i": 166,
-   "text": "a",
-   "start": 55.834,
-   "end": 56.072,
-   "estimated": true
-  },
-  {
-   "i": 167,
-   "text": "problem.",
-   "start": 56.072,
-   "end": 56.418,
-   "estimated": true
-  },
-  {
-   "i": 168,
-   "text": "Typhus",
-   "start": 56.578,
-   "end": 56.906,
-   "estimated": true
-  },
-  {
-   "i": 169,
-   "text": "kills",
-   "start": 56.906,
-   "end": 57.216,
-   "estimated": true
-  },
-  {
-   "i": 170,
-   "text": "people.",
-   "start": 57.216,
-   "end": 57.544,
-   "estimated": true
-  },
-  {
-   "i": 171,
-   "text": "Here,",
-   "start": 57.704,
-   "end": 57.996,
-   "estimated": true
-  },
-  {
-   "i": 172,
-   "text": "nobody",
-   "start": 58.066,
-   "end": 58.394,
-   "estimated": true
-  },
-  {
-   "i": 173,
-   "text": "dies.",
-   "start": 58.394,
-   "end": 58.686,
-   "estimated": true
-  },
-  {
-   "i": 174,
-   "text": "The",
-   "start": 58.846,
-   "end": 59.12,
-   "estimated": true
-  },
-  {
-   "i": 175,
-   "text": "Germans",
-   "start": 59.12,
-   "end": 59.466,
-   "estimated": true
-  },
-  {
-   "i": 176,
-   "text": "get",
-   "start": 59.466,
-   "end": 59.74,
-   "estimated": true
-  },
-  {
-   "i": 177,
-   "text": "suspicious.",
-   "start": 59.74,
-   "end": 60.14,
-   "estimated": true
-  },
-  {
-   "i": 178,
-   "text": "They",
-   "start": 60.3,
-   "end": 60.592,
-   "estimated": true
-  },
-  {
-   "i": 179,
-   "text": "send",
-   "start": 60.592,
-   "end": 60.884,
-   "estimated": true
-  },
-  {
-   "i": 180,
-   "text": "an",
-   "start": 60.884,
-   "end": 61.14,
-   "estimated": true
-  },
-  {
-   "i": 181,
-   "text": "inspection",
-   "start": 61.14,
-   "end": 61.54,
-   "estimated": true
-  },
-  {
-   "i": 182,
-   "text": "team.",
-   "start": 61.54,
-   "end": 61.832,
-   "estimated": true
-  },
-  {
-   "i": 183,
-   "text": "So",
-   "start": 61.992,
-   "end": 62.248,
-   "estimated": true
-  },
-  {
-   "i": 184,
-   "text": "Łazowski",
-   "start": 62.248,
-   "end": 62.612,
-   "estimated": true
-  },
-  {
-   "i": 185,
-   "text": "throws",
-   "start": 62.612,
-   "end": 62.94,
-   "estimated": true
-  },
-  {
-   "i": 186,
-   "text": "a",
-   "start": 62.94,
-   "end": 63.178,
-   "estimated": true
-  },
-  {
-   "i": 187,
-   "text": "party.",
-   "start": 63.178,
-   "end": 63.488,
-   "estimated": true
-  },
-  {
-   "i": 188,
-   "text": "Sausage.",
-   "start": 63.648,
-   "end": 63.994,
-   "estimated": true
-  },
-  {
-   "i": 189,
-   "text": "Music.",
-   "start": 64.154,
-   "end": 64.464,
-   "estimated": true
-  },
-  {
-   "i": 190,
-   "text": "A",
-   "start": 64.624,
-   "end": 64.862,
-   "estimated": true
-  },
-  {
-   "i": 191,
-   "text": "lot",
-   "start": 64.862,
-   "end": 65.136,
-   "estimated": true
-  },
-  {
-   "i": 192,
-   "text": "of",
-   "start": 65.136,
-   "end": 65.392,
-   "estimated": true
-  },
-  {
-   "i": 193,
-   "text": "vodka.",
-   "start": 65.392,
-   "end": 65.702,
-   "estimated": true
-  },
-  {
-   "i": 194,
-   "text": "\"Please,",
-   "start": 65.862,
-   "end": 66.19,
-   "estimated": true
-  },
-  {
-   "i": 195,
-   "text": "gentlemen.",
-   "start": 66.26,
-   "end": 66.642,
-   "estimated": true
-  },
-  {
-   "i": 196,
-   "text": "First,",
-   "start": 66.802,
-   "end": 67.112,
-   "estimated": true
-  },
-  {
-   "i": 197,
-   "text": "we",
-   "start": 67.182,
-   "end": 67.438,
-   "estimated": true
-  },
-  {
-   "i": 198,
-   "text": "eat.\"",
-   "start": 67.438,
-   "end": 67.712,
-   "estimated": true
-  },
-  {
-   "i": 199,
-   "text": "The",
-   "start": 67.872,
-   "end": 68.146,
-   "estimated": true
-  },
-  {
-   "i": 200,
-   "text": "senior",
-   "start": 68.146,
-   "end": 68.474,
-   "estimated": true
-  },
-  {
-   "i": 201,
-   "text": "German",
-   "start": 68.474,
-   "end": 68.802,
-   "estimated": true
-  },
-  {
-   "i": 202,
-   "text": "doctor",
-   "start": 68.802,
-   "end": 69.13,
-   "estimated": true
-  },
-  {
-   "i": 203,
-   "text": "sits",
-   "start": 69.13,
-   "end": 69.422,
-   "estimated": true
-  },
-  {
-   "i": 204,
-   "text": "down.",
-   "start": 69.422,
-   "end": 69.714,
-   "estimated": true
-  },
-  {
-   "i": 205,
-   "text": "And",
-   "start": 69.874,
-   "end": 70.148,
-   "estimated": true
-  },
-  {
-   "i": 206,
-   "text": "stays.",
-   "start": 70.148,
-   "end": 70.458,
-   "estimated": true
-  },
-  {
-   "i": 207,
-   "text": "The",
-   "start": 70.618,
-   "end": 70.892,
-   "estimated": true
-  },
-  {
-   "i": 208,
-   "text": "lice",
-   "start": 70.892,
-   "end": 71.184,
-   "estimated": true
-  },
-  {
-   "i": 209,
-   "text": "can",
-   "start": 71.184,
-   "end": 71.458,
-   "estimated": true
-  },
-  {
-   "i": 210,
-   "text": "wait.",
-   "start": 71.458,
-   "end": 71.75,
-   "estimated": true
-  },
-  {
-   "i": 211,
-   "text": "He",
-   "start": 71.91,
-   "end": 72.166,
-   "estimated": true
-  },
-  {
-   "i": 212,
-   "text": "sends",
-   "start": 72.166,
-   "end": 72.476,
-   "estimated": true
-  },
-  {
-   "i": 213,
-   "text": "two",
-   "start": 72.476,
-   "end": 72.75,
-   "estimated": true
-  },
-  {
-   "i": 214,
-   "text": "young",
-   "start": 72.75,
-   "end": 73.06,
-   "estimated": true
-  },
-  {
-   "i": 215,
-   "text": "assistants",
-   "start": 73.06,
-   "end": 73.46,
-   "estimated": true
-  },
-  {
-   "i": 216,
-   "text": "instead.",
-   "start": 73.46,
-   "end": 73.806,
-   "estimated": true
-  },
-  {
-   "i": 217,
-   "text": "Łazowski",
-   "start": 73.966,
-   "end": 74.33,
-   "estimated": true
-  },
-  {
-   "i": 218,
-   "text": "shows",
-   "start": 74.33,
-   "end": 74.64,
-   "estimated": true
-  },
-  {
-   "i": 219,
-   "text": "them",
-   "start": 74.64,
-   "end": 74.932,
-   "estimated": true
-  },
-  {
-   "i": 220,
-   "text": "the",
-   "start": 74.932,
-   "end": 75.206,
-   "estimated": true
-  },
-  {
-   "i": 221,
-   "text": "worst",
-   "start": 75.206,
-   "end": 75.516,
-   "estimated": true
-  },
-  {
-   "i": 222,
-   "text": "huts.",
-   "start": 75.516,
-   "end": 75.808,
-   "estimated": true
-  },
-  {
-   "i": 223,
-   "text": "The",
-   "start": 75.968,
-   "end": 76.242,
-   "estimated": true
-  },
-  {
-   "i": 224,
-   "text": "dirtiest",
-   "start": 76.242,
-   "end": 76.606,
-   "estimated": true
-  },
-  {
-   "i": 225,
-   "text": "blankets.",
-   "start": 76.606,
-   "end": 76.97,
-   "estimated": true
-  },
-  {
-   "i": 226,
-   "text": "The",
-   "start": 77.13,
-   "end": 77.404,
-   "estimated": true
-  },
-  {
-   "i": 227,
-   "text": "loudest",
-   "start": 77.404,
-   "end": 77.75,
-   "estimated": true
-  },
-  {
-   "i": 228,
-   "text": "coughs.",
-   "start": 77.75,
-   "end": 78.078,
-   "estimated": true
-  },
-  {
-   "i": 229,
-   "text": "Needle",
-   "start": 78.238,
-   "end": 78.566,
-   "estimated": true
-  },
-  {
-   "i": 230,
-   "text": "in.",
-   "start": 78.566,
-   "end": 78.822,
-   "estimated": true
-  },
-  {
-   "i": 231,
-   "text": "Blood",
-   "start": 78.982,
-   "end": 79.292,
-   "estimated": true
-  },
-  {
-   "i": 232,
-   "text": "out.",
-   "start": 79.292,
-   "end": 79.566,
-   "estimated": true
-  },
-  {
-   "i": 233,
-   "text": "Back",
-   "start": 79.726,
-   "end": 80.018,
-   "estimated": true
-  },
-  {
-   "i": 234,
-   "text": "to",
-   "start": 80.018,
-   "end": 80.274,
-   "estimated": true
-  },
-  {
-   "i": 235,
-   "text": "the",
-   "start": 80.274,
-   "end": 80.548,
-   "estimated": true
-  },
-  {
-   "i": 236,
-   "text": "car.",
-   "start": 80.548,
-   "end": 80.822,
-   "estimated": true
-  },
-  {
-   "i": 237,
-   "text": "Every",
-   "start": 80.982,
-   "end": 81.292,
-   "estimated": true
-  },
-  {
-   "i": 238,
-   "text": "test,",
-   "start": 81.292,
-   "end": 81.584,
-   "estimated": true
-  },
-  {
-   "i": 239,
-   "text": "positive.",
-   "start": 81.654,
-   "end": 82.018,
-   "estimated": true
-  },
-  {
-   "i": 240,
-   "text": "The",
-   "start": 82.178,
-   "end": 82.452,
-   "estimated": true
-  },
-  {
-   "i": 241,
-   "text": "car",
-   "start": 82.452,
-   "end": 82.726,
-   "estimated": true
-  },
-  {
-   "i": 242,
-   "text": "drives",
-   "start": 82.726,
-   "end": 83.054,
-   "estimated": true
-  },
-  {
-   "i": 243,
-   "text": "away.",
-   "start": 83.054,
-   "end": 83.346,
-   "estimated": true
-  },
-  {
-   "i": 244,
-   "text": "The",
-   "start": 83.506,
-   "end": 83.78,
-   "estimated": true
-  },
-  {
-   "i": 245,
-   "text": "villages",
-   "start": 83.78,
-   "end": 84.144,
-   "estimated": true
-  },
-  {
-   "i": 246,
-   "text": "are",
-   "start": 84.144,
-   "end": 84.418,
-   "estimated": true
-  },
-  {
-   "i": 247,
-   "text": "safe.",
-   "start": 84.418,
-   "end": 84.71,
-   "estimated": true
-  },
-  {
-   "i": 248,
-   "text": "Two",
-   "start": 84.87,
-   "end": 85.144,
-   "estimated": true
-  },
-  {
-   "i": 249,
-   "text": "doctors",
-   "start": 85.144,
-   "end": 85.49,
-   "estimated": true
-  },
-  {
-   "i": 250,
-   "text": "with",
-   "start": 85.49,
-   "end": 85.782,
-   "estimated": true
-  },
-  {
-   "i": 251,
-   "text": "no",
-   "start": 85.782,
-   "end": 86.038,
-   "estimated": true
-  },
-  {
-   "i": 252,
-   "text": "guns,",
-   "start": 86.038,
-   "end": 86.33,
-   "estimated": true
-  },
-  {
-   "i": 253,
-   "text": "only",
-   "start": 86.4,
-   "end": 86.692,
-   "estimated": true
-  },
-  {
-   "i": 254,
-   "text": "needles.",
-   "start": 86.692,
-   "end": 87.038,
-   "estimated": true
-  },
-  {
-   "i": 255,
-   "text": "They",
-   "start": 87.198,
-   "end": 87.49,
-   "estimated": true
-  },
-  {
-   "i": 256,
-   "text": "saved",
-   "start": 87.49,
-   "end": 87.8,
-   "estimated": true
-  },
-  {
-   "i": 257,
-   "text": "eight",
-   "start": 87.8,
-   "end": 88.11,
-   "estimated": true
-  },
-  {
-   "i": 258,
-   "text": "thousand",
-   "start": 88.11,
-   "end": 88.474,
-   "estimated": true
-  },
-  {
-   "i": 259,
-   "text": "people",
-   "start": 88.474,
-   "end": 88.802,
-   "estimated": true
-  },
-  {
-   "i": 260,
-   "text": "with",
-   "start": 88.802,
-   "end": 89.094,
-   "estimated": true
-  },
-  {
-   "i": 261,
-   "text": "a",
-   "start": 89.094,
-   "end": 89.332,
-   "estimated": true
-  },
-  {
-   "i": 262,
-   "text": "plague",
-   "start": 89.332,
-   "end": 89.66,
-   "estimated": true
-  },
-  {
-   "i": 263,
-   "text": "that",
-   "start": 89.66,
-   "end": 89.952,
-   "estimated": true
-  },
-  {
-   "i": 264,
-   "text": "never",
-   "start": 89.952,
-   "end": 90.262,
-   "estimated": true
-  },
-  {
-   "i": 265,
-   "text": "killed",
-   "start": 90.262,
-   "end": 90.59,
-   "estimated": true
-  },
-  {
-   "i": 266,
-   "text": "anyone.",
-   "start": 90.59,
-   "end": 90.918,
-   "estimated": true
-  }
- ]
+  "duration": 82.786,
+  "words": [
+    {
+      "i": 0,
+      "text": "Two",
+      "start": 0.0,
+      "end": 0.24
+    },
+    {
+      "i": 1,
+      "text": "German",
+      "start": 0.24,
+      "end": 0.46
+    },
+    {
+      "i": 2,
+      "text": "doctors",
+      "start": 0.46,
+      "end": 0.86
+    },
+    {
+      "i": 3,
+      "text": "step",
+      "start": 0.86,
+      "end": 1.2
+    },
+    {
+      "i": 4,
+      "text": "into",
+      "start": 1.2,
+      "end": 1.44
+    },
+    {
+      "i": 5,
+      "text": "a",
+      "start": 1.44,
+      "end": 1.6
+    },
+    {
+      "i": 6,
+      "text": "filthy",
+      "start": 1.6,
+      "end": 1.88
+    },
+    {
+      "i": 7,
+      "text": "hut.",
+      "start": 1.88,
+      "end": 2.16
+    },
+    {
+      "i": 8,
+      "text": "Lice",
+      "start": 2.64,
+      "end": 2.74
+    },
+    {
+      "i": 9,
+      "text": "crawl",
+      "start": 2.74,
+      "end": 3.08
+    },
+    {
+      "i": 10,
+      "text": "across",
+      "start": 3.08,
+      "end": 3.36
+    },
+    {
+      "i": 11,
+      "text": "the",
+      "start": 3.36,
+      "end": 3.54
+    },
+    {
+      "i": 12,
+      "text": "blanket.",
+      "start": 3.54,
+      "end": 3.82
+    },
+    {
+      "i": 13,
+      "text": "They're",
+      "start": 4.1,
+      "end": 4.24
+    },
+    {
+      "i": 14,
+      "text": "here",
+      "start": 4.24,
+      "end": 4.34
+    },
+    {
+      "i": 15,
+      "text": "to",
+      "start": 4.34,
+      "end": 4.48
+    },
+    {
+      "i": 16,
+      "text": "check",
+      "start": 4.48,
+      "end": 4.66
+    },
+    {
+      "i": 17,
+      "text": "a",
+      "start": 4.66,
+      "end": 4.9
+    },
+    {
+      "i": 18,
+      "text": "deadly",
+      "start": 4.9,
+      "end": 5.16
+    },
+    {
+      "i": 19,
+      "text": "epidemic.",
+      "start": 5.16,
+      "end": 5.54
+    },
+    {
+      "i": 20,
+      "text": "It",
+      "start": 5.86,
+      "end": 5.96
+    },
+    {
+      "i": 21,
+      "text": "isn't",
+      "start": 5.96,
+      "end": 6.18
+    },
+    {
+      "i": 22,
+      "text": "real.",
+      "start": 6.18,
+      "end": 6.4
+    },
+    {
+      "i": 23,
+      "text": "If",
+      "start": 6.66,
+      "end": 6.74
+    },
+    {
+      "i": 24,
+      "text": "one",
+      "start": 6.74,
+      "end": 6.98
+    },
+    {
+      "i": 25,
+      "text": "blood",
+      "start": 6.98,
+      "end": 7.18
+    },
+    {
+      "i": 26,
+      "text": "test",
+      "start": 7.18,
+      "end": 7.38
+    },
+    {
+      "i": 27,
+      "text": "comes",
+      "start": 7.38,
+      "end": 7.58
+    },
+    {
+      "i": 28,
+      "text": "back",
+      "start": 7.58,
+      "end": 7.82
+    },
+    {
+      "i": 29,
+      "text": "clean,",
+      "start": 7.82,
+      "end": 8.18
+    },
+    {
+      "i": 30,
+      "text": "eight",
+      "start": 8.18,
+      "end": 8.549
+    },
+    {
+      "i": 31,
+      "text": "thousand",
+      "start": 8.549,
+      "end": 9.14
+    },
+    {
+      "i": 32,
+      "text": "people",
+      "start": 9.14,
+      "end": 9.4
+    },
+    {
+      "i": 33,
+      "text": "get",
+      "start": 9.4,
+      "end": 9.58
+    },
+    {
+      "i": 34,
+      "text": "taken",
+      "start": 9.58,
+      "end": 9.8
+    },
+    {
+      "i": 35,
+      "text": "away.",
+      "start": 9.8,
+      "end": 10.08
+    },
+    {
+      "i": 36,
+      "text": "And",
+      "start": 10.18,
+      "end": 10.34
+    },
+    {
+      "i": 37,
+      "text": "the",
+      "start": 10.34,
+      "end": 10.44
+    },
+    {
+      "i": 38,
+      "text": "doctors",
+      "start": 10.44,
+      "end": 10.66
+    },
+    {
+      "i": 39,
+      "text": "who",
+      "start": 10.66,
+      "end": 10.88
+    },
+    {
+      "i": 40,
+      "text": "faked",
+      "start": 10.88,
+      "end": 11.1
+    },
+    {
+      "i": 41,
+      "text": "it",
+      "start": 11.1,
+      "end": 11.36
+    },
+    {
+      "i": 42,
+      "text": "are",
+      "start": 11.36,
+      "end": 11.6
+    },
+    {
+      "i": 43,
+      "text": "dead",
+      "start": 11.6,
+      "end": 11.86
+    },
+    {
+      "i": 44,
+      "text": "men.",
+      "start": 11.86,
+      "end": 12.08
+    },
+    {
+      "i": 45,
+      "text": "It's",
+      "start": 12.32,
+      "end": 12.48
+    },
+    {
+      "i": 46,
+      "text": "1942.",
+      "start": 12.48,
+      "end": 13.04
+    },
+    {
+      "i": 47,
+      "text": "Occupied",
+      "start": 13.9,
+      "end": 13.9
+    },
+    {
+      "i": 48,
+      "text": "Poland.",
+      "start": 13.92,
+      "end": 14.28
+    },
+    {
+      "i": 49,
+      "text": "A",
+      "start": 14.54,
+      "end": 14.66
+    },
+    {
+      "i": 50,
+      "text": "small",
+      "start": 14.66,
+      "end": 14.88
+    },
+    {
+      "i": 51,
+      "text": "town",
+      "start": 14.88,
+      "end": 15.14
+    },
+    {
+      "i": 52,
+      "text": "called",
+      "start": 15.14,
+      "end": 15.48
+    },
+    {
+      "i": 53,
+      "text": "Rozwadów.",
+      "start": 15.48,
+      "end": 16.24
+    },
+    {
+      "i": 54,
+      "text": "A",
+      "start": 16.24,
+      "end": 16.38
+    },
+    {
+      "i": 55,
+      "text": "young",
+      "start": 16.38,
+      "end": 16.56
+    },
+    {
+      "i": 56,
+      "text": "doctor",
+      "start": 16.56,
+      "end": 16.88
+    },
+    {
+      "i": 57,
+      "text": "named",
+      "start": 16.88,
+      "end": 17.12
+    },
+    {
+      "i": 58,
+      "text": "Eugene",
+      "start": 17.12,
+      "end": 17.5
+    },
+    {
+      "i": 59,
+      "text": "Łazowski",
+      "start": 17.5,
+      "end": 17.98
+    },
+    {
+      "i": 60,
+      "text": "has",
+      "start": 17.98,
+      "end": 18.28
+    },
+    {
+      "i": 61,
+      "text": "no",
+      "start": 18.28,
+      "end": 18.58
+    },
+    {
+      "i": 62,
+      "text": "guns.",
+      "start": 18.58,
+      "end": 18.88
+    },
+    {
+      "i": 63,
+      "text": "No",
+      "start": 19.18,
+      "end": 19.36
+    },
+    {
+      "i": 64,
+      "text": "army.",
+      "start": 19.36,
+      "end": 19.62
+    },
+    {
+      "i": 65,
+      "text": "Just",
+      "start": 19.84,
+      "end": 19.98
+    },
+    {
+      "i": 66,
+      "text": "a",
+      "start": 19.98,
+      "end": 20.12
+    },
+    {
+      "i": 67,
+      "text": "microscope.",
+      "start": 20.12,
+      "end": 20.48
+    },
+    {
+      "i": 68,
+      "text": "But",
+      "start": 20.8,
+      "end": 20.88
+    },
+    {
+      "i": 69,
+      "text": "the",
+      "start": 20.88,
+      "end": 21.0
+    },
+    {
+      "i": 70,
+      "text": "Germans",
+      "start": 21.0,
+      "end": 21.24
+    },
+    {
+      "i": 71,
+      "text": "fear",
+      "start": 21.24,
+      "end": 21.5
+    },
+    {
+      "i": 72,
+      "text": "one",
+      "start": 21.5,
+      "end": 21.78
+    },
+    {
+      "i": 73,
+      "text": "thing",
+      "start": 21.78,
+      "end": 22.08
+    },
+    {
+      "i": 74,
+      "text": "more",
+      "start": 22.08,
+      "end": 22.3
+    },
+    {
+      "i": 75,
+      "text": "than",
+      "start": 22.3,
+      "end": 22.44
+    },
+    {
+      "i": 76,
+      "text": "any",
+      "start": 22.44,
+      "end": 22.7
+    },
+    {
+      "i": 77,
+      "text": "enemy.",
+      "start": 22.7,
+      "end": 23.02
+    },
+    {
+      "i": 78,
+      "text": "Typhus.",
+      "start": 23.36,
+      "end": 23.58
+    },
+    {
+      "i": 79,
+      "text": "Any",
+      "start": 23.82,
+      "end": 23.98
+    },
+    {
+      "i": 80,
+      "text": "village",
+      "start": 23.98,
+      "end": 24.2
+    },
+    {
+      "i": 81,
+      "text": "with",
+      "start": 24.2,
+      "end": 24.38
+    },
+    {
+      "i": 82,
+      "text": "typhus",
+      "start": 24.38,
+      "end": 24.74
+    },
+    {
+      "i": 83,
+      "text": "gets",
+      "start": 24.74,
+      "end": 24.88
+    },
+    {
+      "i": 84,
+      "text": "sealed",
+      "start": 24.88,
+      "end": 25.16
+    },
+    {
+      "i": 85,
+      "text": "off.",
+      "start": 25.16,
+      "end": 25.46
+    },
+    {
+      "i": 86,
+      "text": "No",
+      "start": 25.68,
+      "end": 25.82
+    },
+    {
+      "i": 87,
+      "text": "soldiers.",
+      "start": 25.82,
+      "end": 26.14
+    },
+    {
+      "i": 88,
+      "text": "No",
+      "start": 26.46,
+      "end": 26.64
+    },
+    {
+      "i": 89,
+      "text": "raids.",
+      "start": 26.64,
+      "end": 26.96
+    },
+    {
+      "i": 90,
+      "text": "No",
+      "start": 27.3,
+      "end": 27.42
+    },
+    {
+      "i": 91,
+      "text": "trains.",
+      "start": 27.42,
+      "end": 27.74
+    },
+    {
+      "i": 92,
+      "text": "Then",
+      "start": 27.74,
+      "end": 28.18
+    },
+    {
+      "i": 93,
+      "text": "his",
+      "start": 28.18,
+      "end": 28.34
+    },
+    {
+      "i": 94,
+      "text": "friend,",
+      "start": 28.34,
+      "end": 28.68
+    },
+    {
+      "i": 95,
+      "text": "Stanisław",
+      "start": 28.68,
+      "end": 29.3
+    },
+    {
+      "i": 96,
+      "text": "Matulewicz,",
+      "start": 29.3,
+      "end": 30.0
+    },
+    {
+      "i": 97,
+      "text": "finds",
+      "start": 30.0,
+      "end": 30.26
+    },
+    {
+      "i": 98,
+      "text": "something",
+      "start": 30.26,
+      "end": 30.6
+    },
+    {
+      "i": 99,
+      "text": "strange.",
+      "start": 30.6,
+      "end": 31.12
+    },
+    {
+      "i": 100,
+      "text": "Inject",
+      "start": 31.4,
+      "end": 31.58
+    },
+    {
+      "i": 101,
+      "text": "a",
+      "start": 31.58,
+      "end": 31.76
+    },
+    {
+      "i": 102,
+      "text": "healthy",
+      "start": 31.76,
+      "end": 32.0
+    },
+    {
+      "i": 103,
+      "text": "man",
+      "start": 32.0,
+      "end": 32.24
+    },
+    {
+      "i": 104,
+      "text": "with",
+      "start": 32.24,
+      "end": 32.42
+    },
+    {
+      "i": 105,
+      "text": "dead",
+      "start": 32.42,
+      "end": 32.62
+    },
+    {
+      "i": 106,
+      "text": "bacteria,",
+      "start": 32.62,
+      "end": 33.06
+    },
+    {
+      "i": 107,
+      "text": "and",
+      "start": 33.38,
+      "end": 33.54
+    },
+    {
+      "i": 108,
+      "text": "his",
+      "start": 33.54,
+      "end": 33.7
+    },
+    {
+      "i": 109,
+      "text": "typhus",
+      "start": 33.7,
+      "end": 34.04
+    },
+    {
+      "i": 110,
+      "text": "test",
+      "start": 34.04,
+      "end": 34.2
+    },
+    {
+      "i": 111,
+      "text": "comes",
+      "start": 34.2,
+      "end": 34.42
+    },
+    {
+      "i": 112,
+      "text": "back",
+      "start": 34.42,
+      "end": 34.64
+    },
+    {
+      "i": 113,
+      "text": "positive.",
+      "start": 34.64,
+      "end": 35.06
+    },
+    {
+      "i": 114,
+      "text": "No",
+      "start": 35.38,
+      "end": 35.5
+    },
+    {
+      "i": 115,
+      "text": "fever.",
+      "start": 35.5,
+      "end": 35.74
+    },
+    {
+      "i": 116,
+      "text": "No",
+      "start": 36.06,
+      "end": 36.28
+    },
+    {
+      "i": 117,
+      "text": "danger.",
+      "start": 36.28,
+      "end": 36.56
+    },
+    {
+      "i": 118,
+      "text": "Just",
+      "start": 36.72,
+      "end": 36.94
+    },
+    {
+      "i": 119,
+      "text": "a",
+      "start": 36.94,
+      "end": 37.12
+    },
+    {
+      "i": 120,
+      "text": "lying",
+      "start": 37.12,
+      "end": 37.38
+    },
+    {
+      "i": 121,
+      "text": "blood",
+      "start": 37.38,
+      "end": 37.64
+    },
+    {
+      "i": 122,
+      "text": "test.",
+      "start": 37.64,
+      "end": 37.9
+    },
+    {
+      "i": 123,
+      "text": "\"So",
+      "start": 38.16,
+      "end": 38.3
+    },
+    {
+      "i": 124,
+      "text": "we",
+      "start": 38.3,
+      "end": 38.42
+    },
+    {
+      "i": 125,
+      "text": "can",
+      "start": 38.42,
+      "end": 38.54
+    },
+    {
+      "i": 126,
+      "text": "make",
+      "start": 38.54,
+      "end": 38.68
+    },
+    {
+      "i": 127,
+      "text": "anyone",
+      "start": 38.68,
+      "end": 39.06
+    },
+    {
+      "i": 128,
+      "text": "sick?\"",
+      "start": 39.06,
+      "end": 39.42
+    },
+    {
+      "i": 129,
+      "text": "\"Only",
+      "start": 39.66,
+      "end": 39.82
+    },
+    {
+      "i": 130,
+      "text": "on",
+      "start": 39.82,
+      "end": 39.98
+    },
+    {
+      "i": 131,
+      "text": "paper.\"",
+      "start": 39.98,
+      "end": 40.2
+    },
+    {
+      "i": 132,
+      "text": "So",
+      "start": 40.54,
+      "end": 40.66
+    },
+    {
+      "i": 133,
+      "text": "they",
+      "start": 40.66,
+      "end": 40.76
+    },
+    {
+      "i": 134,
+      "text": "start.",
+      "start": 40.76,
+      "end": 41.04
+    },
+    {
+      "i": 135,
+      "text": "One",
+      "start": 41.36,
+      "end": 41.48
+    },
+    {
+      "i": 136,
+      "text": "patient.",
+      "start": 41.48,
+      "end": 41.8
+    },
+    {
+      "i": 137,
+      "text": "Then",
+      "start": 42.1,
+      "end": 42.24
+    },
+    {
+      "i": 138,
+      "text": "ten.",
+      "start": 42.24,
+      "end": 42.72
+    },
+    {
+      "i": 139,
+      "text": "Then",
+      "start": 42.72,
+      "end": 42.84
+    },
+    {
+      "i": 140,
+      "text": "a",
+      "start": 42.84,
+      "end": 42.96
+    },
+    {
+      "i": 141,
+      "text": "whole",
+      "start": 42.96,
+      "end": 43.2
+    },
+    {
+      "i": 142,
+      "text": "village.",
+      "start": 43.2,
+      "end": 43.56
+    },
+    {
+      "i": 143,
+      "text": "Then",
+      "start": 43.84,
+      "end": 43.96
+    },
+    {
+      "i": 144,
+      "text": "twelve",
+      "start": 43.96,
+      "end": 44.32
+    },
+    {
+      "i": 145,
+      "text": "villages.",
+      "start": 44.32,
+      "end": 44.7
+    },
+    {
+      "i": 146,
+      "text": "They",
+      "start": 45.02,
+      "end": 45.14
+    },
+    {
+      "i": 147,
+      "text": "send",
+      "start": 45.14,
+      "end": 45.32
+    },
+    {
+      "i": 148,
+      "text": "the",
+      "start": 45.32,
+      "end": 45.44
+    },
+    {
+      "i": 149,
+      "text": "blood",
+      "start": 45.44,
+      "end": 45.62
+    },
+    {
+      "i": 150,
+      "text": "to",
+      "start": 45.62,
+      "end": 45.8
+    },
+    {
+      "i": 151,
+      "text": "German",
+      "start": 45.8,
+      "end": 46.04
+    },
+    {
+      "i": 152,
+      "text": "labs.",
+      "start": 46.04,
+      "end": 46.34
+    },
+    {
+      "i": 153,
+      "text": "Every",
+      "start": 46.66,
+      "end": 46.84
+    },
+    {
+      "i": 154,
+      "text": "sample,",
+      "start": 46.84,
+      "end": 47.22
+    },
+    {
+      "i": 155,
+      "text": "positive.",
+      "start": 47.52,
+      "end": 47.8
+    },
+    {
+      "i": 156,
+      "text": "Warning",
+      "start": 48.24,
+      "end": 48.3
+    },
+    {
+      "i": 157,
+      "text": "signs",
+      "start": 48.3,
+      "end": 48.58
+    },
+    {
+      "i": 158,
+      "text": "go",
+      "start": 48.58,
+      "end": 48.8
+    },
+    {
+      "i": 159,
+      "text": "up.",
+      "start": 48.8,
+      "end": 49.0
+    },
+    {
+      "i": 160,
+      "text": "The",
+      "start": 49.28,
+      "end": 49.4
+    },
+    {
+      "i": 161,
+      "text": "soldiers",
+      "start": 49.4,
+      "end": 49.64
+    },
+    {
+      "i": 162,
+      "text": "stay",
+      "start": 49.64,
+      "end": 49.96
+    },
+    {
+      "i": 163,
+      "text": "away.",
+      "start": 49.96,
+      "end": 50.24
+    },
+    {
+      "i": 164,
+      "text": "But",
+      "start": 50.38,
+      "end": 50.5
+    },
+    {
+      "i": 165,
+      "text": "there's",
+      "start": 50.5,
+      "end": 50.68
+    },
+    {
+      "i": 166,
+      "text": "a",
+      "start": 50.68,
+      "end": 50.74
+    },
+    {
+      "i": 167,
+      "text": "problem.",
+      "start": 50.74,
+      "end": 51.04
+    },
+    {
+      "i": 168,
+      "text": "Typhus",
+      "start": 51.44,
+      "end": 51.66
+    },
+    {
+      "i": 169,
+      "text": "kills",
+      "start": 51.66,
+      "end": 51.88
+    },
+    {
+      "i": 170,
+      "text": "people.",
+      "start": 51.88,
+      "end": 52.3
+    },
+    {
+      "i": 171,
+      "text": "Here,",
+      "start": 52.54,
+      "end": 52.76
+    },
+    {
+      "i": 172,
+      "text": "nobody",
+      "start": 53.12,
+      "end": 53.3
+    },
+    {
+      "i": 173,
+      "text": "dies.",
+      "start": 53.3,
+      "end": 53.66
+    },
+    {
+      "i": 174,
+      "text": "The",
+      "start": 53.94,
+      "end": 54.06
+    },
+    {
+      "i": 175,
+      "text": "Germans",
+      "start": 54.06,
+      "end": 54.32
+    },
+    {
+      "i": 176,
+      "text": "get",
+      "start": 54.32,
+      "end": 54.56
+    },
+    {
+      "i": 177,
+      "text": "suspicious.",
+      "start": 54.56,
+      "end": 54.9
+    },
+    {
+      "i": 178,
+      "text": "They",
+      "start": 55.24,
+      "end": 55.36
+    },
+    {
+      "i": 179,
+      "text": "send",
+      "start": 55.36,
+      "end": 55.52
+    },
+    {
+      "i": 180,
+      "text": "an",
+      "start": 55.52,
+      "end": 55.64
+    },
+    {
+      "i": 181,
+      "text": "inspection",
+      "start": 55.64,
+      "end": 55.96
+    },
+    {
+      "i": 182,
+      "text": "team.",
+      "start": 55.96,
+      "end": 56.32
+    },
+    {
+      "i": 183,
+      "text": "So",
+      "start": 56.32,
+      "end": 56.74
+    },
+    {
+      "i": 184,
+      "text": "Łazowski",
+      "start": 56.74,
+      "end": 57.26
+    },
+    {
+      "i": 185,
+      "text": "throws",
+      "start": 57.26,
+      "end": 57.5
+    },
+    {
+      "i": 186,
+      "text": "a",
+      "start": 57.5,
+      "end": 57.64
+    },
+    {
+      "i": 187,
+      "text": "party.",
+      "start": 57.64,
+      "end": 57.94
+    },
+    {
+      "i": 188,
+      "text": "Sausage.",
+      "start": 58.28,
+      "end": 58.58
+    },
+    {
+      "i": 189,
+      "text": "Music.",
+      "start": 58.82,
+      "end": 59.02
+    },
+    {
+      "i": 190,
+      "text": "A",
+      "start": 59.34,
+      "end": 59.42
+    },
+    {
+      "i": 191,
+      "text": "lot",
+      "start": 59.42,
+      "end": 59.68
+    },
+    {
+      "i": 192,
+      "text": "of",
+      "start": 59.68,
+      "end": 59.82
+    },
+    {
+      "i": 193,
+      "text": "vodka.",
+      "start": 59.82,
+      "end": 60.06
+    },
+    {
+      "i": 194,
+      "text": "\"Please,",
+      "start": 60.4,
+      "end": 60.58
+    },
+    {
+      "i": 195,
+      "text": "gentlemen.",
+      "start": 60.58,
+      "end": 60.82
+    },
+    {
+      "i": 196,
+      "text": "First,",
+      "start": 61.2,
+      "end": 61.44
+    },
+    {
+      "i": 197,
+      "text": "we",
+      "start": 61.44,
+      "end": 61.8
+    },
+    {
+      "i": 198,
+      "text": "eat.\"",
+      "start": 61.8,
+      "end": 62.0
+    },
+    {
+      "i": 199,
+      "text": "The",
+      "start": 62.24,
+      "end": 62.3
+    },
+    {
+      "i": 200,
+      "text": "senior",
+      "start": 62.3,
+      "end": 62.54
+    },
+    {
+      "i": 201,
+      "text": "German",
+      "start": 62.54,
+      "end": 62.82
+    },
+    {
+      "i": 202,
+      "text": "doctor",
+      "start": 62.82,
+      "end": 63.1
+    },
+    {
+      "i": 203,
+      "text": "sits",
+      "start": 63.1,
+      "end": 63.32
+    },
+    {
+      "i": 204,
+      "text": "down.",
+      "start": 63.32,
+      "end": 63.68
+    },
+    {
+      "i": 205,
+      "text": "And",
+      "start": 63.68,
+      "end": 64.08
+    },
+    {
+      "i": 206,
+      "text": "stays.",
+      "start": 64.08,
+      "end": 64.4
+    },
+    {
+      "i": 207,
+      "text": "The",
+      "start": 64.72,
+      "end": 64.78
+    },
+    {
+      "i": 208,
+      "text": "lice",
+      "start": 64.78,
+      "end": 64.94
+    },
+    {
+      "i": 209,
+      "text": "can",
+      "start": 64.94,
+      "end": 65.12
+    },
+    {
+      "i": 210,
+      "text": "wait.",
+      "start": 65.12,
+      "end": 65.34
+    },
+    {
+      "i": 211,
+      "text": "He",
+      "start": 65.58,
+      "end": 65.64
+    },
+    {
+      "i": 212,
+      "text": "sends",
+      "start": 65.64,
+      "end": 65.84
+    },
+    {
+      "i": 213,
+      "text": "two",
+      "start": 65.84,
+      "end": 66.1
+    },
+    {
+      "i": 214,
+      "text": "young",
+      "start": 66.1,
+      "end": 66.3
+    },
+    {
+      "i": 215,
+      "text": "assistants",
+      "start": 66.3,
+      "end": 66.62
+    },
+    {
+      "i": 216,
+      "text": "instead.",
+      "start": 66.62,
+      "end": 67.1
+    },
+    {
+      "i": 217,
+      "text": "Łazowski",
+      "start": 67.1,
+      "end": 67.74
+    },
+    {
+      "i": 218,
+      "text": "shows",
+      "start": 67.74,
+      "end": 68.0
+    },
+    {
+      "i": 219,
+      "text": "them",
+      "start": 68.0,
+      "end": 68.22
+    },
+    {
+      "i": 220,
+      "text": "the",
+      "start": 68.22,
+      "end": 68.38
+    },
+    {
+      "i": 221,
+      "text": "worst",
+      "start": 68.38,
+      "end": 68.62
+    },
+    {
+      "i": 222,
+      "text": "huts.",
+      "start": 68.62,
+      "end": 68.94
+    },
+    {
+      "i": 223,
+      "text": "The",
+      "start": 69.28,
+      "end": 69.36
+    },
+    {
+      "i": 224,
+      "text": "dirtiest",
+      "start": 69.36,
+      "end": 69.78
+    },
+    {
+      "i": 225,
+      "text": "blankets.",
+      "start": 69.78,
+      "end": 70.14
+    },
+    {
+      "i": 226,
+      "text": "The",
+      "start": 70.4,
+      "end": 70.52
+    },
+    {
+      "i": 227,
+      "text": "loudest",
+      "start": 70.52,
+      "end": 70.98
+    },
+    {
+      "i": 228,
+      "text": "coughs.",
+      "start": 70.98,
+      "end": 71.58
+    },
+    {
+      "i": 229,
+      "text": "Needle",
+      "start": 71.62,
+      "end": 71.8
+    },
+    {
+      "i": 230,
+      "text": "in.",
+      "start": 71.8,
+      "end": 72.0
+    },
+    {
+      "i": 231,
+      "text": "Blood",
+      "start": 72.3,
+      "end": 72.44
+    },
+    {
+      "i": 232,
+      "text": "out.",
+      "start": 72.44,
+      "end": 72.7
+    },
+    {
+      "i": 233,
+      "text": "Back",
+      "start": 72.88,
+      "end": 73.0
+    },
+    {
+      "i": 234,
+      "text": "to",
+      "start": 73.0,
+      "end": 73.12
+    },
+    {
+      "i": 235,
+      "text": "the",
+      "start": 73.12,
+      "end": 73.22
+    },
+    {
+      "i": 236,
+      "text": "car.",
+      "start": 73.22,
+      "end": 73.42
+    },
+    {
+      "i": 237,
+      "text": "Every",
+      "start": 73.66,
+      "end": 73.86
+    },
+    {
+      "i": 238,
+      "text": "test,",
+      "start": 73.86,
+      "end": 74.2
+    },
+    {
+      "i": 239,
+      "text": "positive.",
+      "start": 74.42,
+      "end": 74.72
+    },
+    {
+      "i": 240,
+      "text": "The",
+      "start": 75.06,
+      "end": 75.14
+    },
+    {
+      "i": 241,
+      "text": "car",
+      "start": 75.14,
+      "end": 75.3
+    },
+    {
+      "i": 242,
+      "text": "drives",
+      "start": 75.3,
+      "end": 75.56
+    },
+    {
+      "i": 243,
+      "text": "away.",
+      "start": 75.56,
+      "end": 75.82
+    },
+    {
+      "i": 244,
+      "text": "The",
+      "start": 76.06,
+      "end": 76.12
+    },
+    {
+      "i": 245,
+      "text": "villages",
+      "start": 76.12,
+      "end": 76.34
+    },
+    {
+      "i": 246,
+      "text": "are",
+      "start": 76.34,
+      "end": 76.68
+    },
+    {
+      "i": 247,
+      "text": "safe.",
+      "start": 76.68,
+      "end": 76.96
+    },
+    {
+      "i": 248,
+      "text": "Two",
+      "start": 77.2,
+      "end": 77.32
+    },
+    {
+      "i": 249,
+      "text": "doctors",
+      "start": 77.32,
+      "end": 77.64
+    },
+    {
+      "i": 250,
+      "text": "with",
+      "start": 77.64,
+      "end": 77.86
+    },
+    {
+      "i": 251,
+      "text": "no",
+      "start": 77.86,
+      "end": 78.12
+    },
+    {
+      "i": 252,
+      "text": "guns,",
+      "start": 78.12,
+      "end": 78.46
+    },
+    {
+      "i": 253,
+      "text": "only",
+      "start": 78.7,
+      "end": 78.86
+    },
+    {
+      "i": 254,
+      "text": "needles.",
+      "start": 78.86,
+      "end": 79.22
+    },
+    {
+      "i": 255,
+      "text": "They",
+      "start": 79.5,
+      "end": 79.58
+    },
+    {
+      "i": 256,
+      "text": "saved",
+      "start": 79.58,
+      "end": 79.84
+    },
+    {
+      "i": 257,
+      "text": "eight",
+      "start": 79.84,
+      "end": 80.117
+    },
+    {
+      "i": 258,
+      "text": "thousand",
+      "start": 80.117,
+      "end": 80.56
+    },
+    {
+      "i": 259,
+      "text": "people",
+      "start": 80.56,
+      "end": 80.88
+    },
+    {
+      "i": 260,
+      "text": "with",
+      "start": 80.88,
+      "end": 81.06
+    },
+    {
+      "i": 261,
+      "text": "a",
+      "start": 81.06,
+      "end": 81.14
+    },
+    {
+      "i": 262,
+      "text": "plague",
+      "start": 81.14,
+      "end": 81.38
+    },
+    {
+      "i": 263,
+      "text": "that",
+      "start": 81.38,
+      "end": 81.56
+    },
+    {
+      "i": 264,
+      "text": "never",
+      "start": 81.56,
+      "end": 81.84
+    },
+    {
+      "i": 265,
+      "text": "killed",
+      "start": 81.84,
+      "end": 82.08
+    },
+    {
+      "i": 266,
+      "text": "anyone.",
+      "start": 82.08,
+      "end": 82.44
+    }
+  ]
 }
