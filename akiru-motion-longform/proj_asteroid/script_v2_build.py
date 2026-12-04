@@ -7,7 +7,7 @@ def b(i, name, vo, vis, hud=''):
     B.append((i, name, ' '.join(vo.split()), vis, hud))
 
 b('O1', 'Hook: bold claim + visual contradiction',
-  "Sixty-six million years ago, a rock wider than Mount Everest is tall hit Mexico and ended the dinosaurs. This time, it misses.",
+  "Sixty-six million years ago, a rock bigger than Mount Everest slammed into Mexico and ended the dinosaurs. This time, it misses.",
   "space page: asteroid streaks at Earth (riser) → whips PAST it on 'misses' (whoosh, shake, music drops out for 0.5 s)", "hidden")
 b('O2', 'Rules + stakes',
   "Same Earth. Same climate. One change. We fast-forward sixty-six million years and see who's still standing.",
