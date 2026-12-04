@@ -4,3 +4,4 @@ proj_trex/render.log
 proj_trex/grids/
 proj_trex/*.mp4
 proj_trex/shorts/*.mp4
+__pycache__/
