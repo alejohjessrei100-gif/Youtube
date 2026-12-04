@@ -128,7 +128,7 @@
     },
     {
       "src": "sfx_pub_loop.wav",
-      "t": 57.283,
+      "t": 56.392,
       "dur": 7.03,
       "vol": 0.1
     },
@@ -352,6 +352,186 @@
       "src": "sfx_handgun_click.wav",
       "t": 71.75,
       "dur": 0.97,
+      "vol": 0.0794
+    },
+    {
+      "src": "sfx_creak_slow.wav",
+      "t": 6.017,
+      "dur": 1.18,
+      "vol": 0.1259
+    },
+    {
+      "src": "sfx_creak_floor.wav",
+      "t": 4.408,
+      "dur": 1.07,
+      "vol": 0.1
+    },
+    {
+      "src": "sfx_glass_tink.wav",
+      "t": 6.708,
+      "dur": 1.25,
+      "vol": 0.1259
+    },
+    {
+      "src": "sfx_truck_steady.wav",
+      "t": 12.592,
+      "dur": 3.53,
+      "vol": 0.0631
+    },
+    {
+      "src": "sfx_trombone.wav",
+      "t": 18.25,
+      "dur": 2.69,
+      "vol": 0.1585
+    },
+    {
+      "src": "sfx_clock_knob.wav",
+      "t": 19.958,
+      "dur": 2.04,
+      "vol": 0.1585
+    },
+    {
+      "src": "sfx_truck_start.wav",
+      "t": 20.75,
+      "dur": 3.03,
+      "vol": 0.0631
+    },
+    {
+      "src": "sfx_nose_blow.wav",
+      "t": 23.792,
+      "dur": 1.07,
+      "vol": 0.1995
+    },
+    {
+      "src": "sfx_creak_scrap.wav",
+      "t": 23.958,
+      "dur": 2.04,
+      "vol": 0.1585
+    },
+    {
+      "src": "sfx_door_open.wav",
+      "t": 25.792,
+      "dur": 2.64,
+      "vol": 0.1585
+    },
+    {
+      "src": "sfx_train_horn.wav",
+      "t": 27.45,
+      "dur": 3.03,
+      "vol": 0.1259
+    },
+    {
+      "src": "sfx_glass_metal.wav",
+      "t": 28.125,
+      "dur": 0.6,
+      "vol": 0.1585
+    },
+    {
+      "src": "sfx_bubble.wav",
+      "t": 31.542,
+      "dur": 1.1,
+      "vol": 0.1585
+    },
+    {
+      "src": "sfx_glass_tink.wav",
+      "t": 33.5,
+      "dur": 1.25,
+      "vol": 0.1585
+    },
+    {
+      "src": "sfx_glass_tink.wav",
+      "t": 36.917,
+      "dur": 1.25,
+      "vol": 0.1259
+    },
+    {
+      "src": "sfx_gasp_male.wav",
+      "t": 30.108,
+      "dur": 1.31,
+      "vol": 0.1585
+    },
+    {
+      "src": "sfx_glass_metal.wav",
+      "t": 38.25,
+      "dur": 0.6,
+      "vol": 0.1585
+    },
+    {
+      "src": "sfx_bandage.wav",
+      "t": 40.625,
+      "dur": 2.17,
+      "vol": 0.1585
+    },
+    {
+      "src": "sfx_bag_drop.wav",
+      "t": 45.392,
+      "dur": 1.25,
+      "vol": 0.1995
+    },
+    {
+      "src": "sfx_fry.wav",
+      "t": 58.25,
+      "dur": 2.53,
+      "vol": 0.1995
+    },
+    {
+      "src": "sfx_folk_music.wav",
+      "t": 58.792,
+      "dur": 7.55,
+      "vol": 0.1413
+    },
+    {
+      "src": "sfx_creak_floor.wav",
+      "t": 63.042,
+      "dur": 1.07,
+      "vol": 0.1995
+    },
+    {
+      "src": "sfx_chew.wav",
+      "t": 64.967,
+      "dur": 0.97,
+      "vol": 0.2512
+    },
+    {
+      "src": "sfx_cutlery.wav",
+      "t": 64.95,
+      "dur": 1.23,
+      "vol": 0.1995
+    },
+    {
+      "src": "sfx_plate.wav",
+      "t": 65.583,
+      "dur": 1.91,
+      "vol": 0.1995
+    },
+    {
+      "src": "sfx_cloth_rustle.wav",
+      "t": 69.333,
+      "dur": 0.94,
+      "vol": 0.1585
+    },
+    {
+      "src": "sfx_gasp_old.wav",
+      "t": 70.475,
+      "dur": 2.04,
+      "vol": 0.1259
+    },
+    {
+      "src": "sfx_bubble.wav",
+      "t": 72.25,
+      "dur": 1.1,
+      "vol": 0.1585
+    },
+    {
+      "src": "sfx_kids.wav",
+      "t": 76.0,
+      "dur": 3.24,
+      "vol": 0.0794
+    },
+    {
+      "src": "sfx_old_car.wav",
+      "t": 75.2,
+      "dur": 3.03,
       "vol": 0.0794
     }
   ],
