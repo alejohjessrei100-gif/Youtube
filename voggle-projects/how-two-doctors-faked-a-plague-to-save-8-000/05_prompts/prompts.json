@@ -715,7 +715,7 @@
   },
   {
    "id": "S48B_INS",
-   "kind": "full",
+   "kind": "insert",
    "edit_of": "S48A_INS",
    "change": "the syringe barrel is now filled with dark red blood and is being pulled away from the arm",
    "used_in": [
