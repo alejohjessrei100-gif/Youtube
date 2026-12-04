@@ -1,0 +1,3407 @@
+{
+  "slug": "how-two-doctors-faked-a-plague-to-save-8-000",
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "duration": 91.33333333333333,
+  "audio": "vo.wav",
+  "sfx": [],
+  "shots": [
+    {
+      "energy": 0.2,
+      "id": "S01",
+      "start": 0.0,
+      "end": 2.625,
+      "text": "Two German doctors step into a filthy hut.",
+      "template": "T1",
+      "grade": "COOL",
+      "gradeFlip": null,
+      "camera": {
+        "move": "push",
+        "amount": 0.05,
+        "focus": [
+          0.5,
+          0.4
+        ]
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 0,
+      "vignette": 0.8,
+      "layers": [
+        {
+          "asset": "S01_FULL",
+          "kind": "full",
+          "faces": [],
+          "swaps": [],
+          "loops": [],
+          "split": false
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S02",
+      "start": 2.625,
+      "end": 4.3333,
+      "text": "Lice crawl across the blanket.",
+      "template": "T9",
+      "grade": "WARM",
+      "gradeFlip": null,
+      "camera": {
+        "move": "push",
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "tilt": 1.2
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 0,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S02_INS",
+          "kind": "insert",
+          "split": false,
+          "loops": [
+            {
+              "type": "jitter",
+              "amp": 0.002,
+              "period": 3,
+              "t0": 2.625,
+              "t1": 4.3333
+            }
+          ],
+          "swaps": [],
+          "faces": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S03",
+      "start": 4.3333,
+      "end": 6.625,
+      "text": "They're here to check a deadly epidemic.",
+      "template": "T5",
+      "grade": "COOL",
+      "gradeFlip": null,
+      "camera": {
+        "move": "creep",
+        "focus": [
+          0.5,
+          0.33
+        ],
+        "pulses": [
+          {
+            "t": 6.0833
+          }
+        ]
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 3,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S03_FULL",
+          "kind": "full",
+          "faces": [],
+          "swaps": [],
+          "loops": [],
+          "split": false
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S04",
+      "start": 6.625,
+      "end": 7.625,
+      "text": "It isn't real.",
+      "template": "T6",
+      "grade": "WARM",
+      "gradeFlip": null,
+      "camera": {
+        "move": "punch",
+        "focus": [
+          0.5,
+          0.33
+        ]
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 3,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S04_FULL",
+          "kind": "full",
+          "character": "C1",
+          "split": false,
+          "faces": [],
+          "swaps": [],
+          "loops": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S05",
+      "start": 7.625,
+      "end": 9.75,
+      "text": "If one blood test comes back clean,",
+      "template": "T9",
+      "grade": "COOL",
+      "gradeFlip": null,
+      "camera": {
+        "move": "push",
+        "focus": [
+          0.5,
+          0.45
+        ],
+        "pulses": [
+          {
+            "t": 9.375
+          }
+        ]
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 0,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S05_INS",
+          "kind": "insert",
+          "split": false,
+          "swaps": [],
+          "loops": [],
+          "faces": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S06",
+      "start": 9.75,
+      "end": 11.7917,
+      "text": "eight thousand people get taken away.",
+      "template": "T13",
+      "grade": "MONO",
+      "gradeFlip": null,
+      "camera": {
+        "move": "pan_r",
+        "amount": 0.08
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 0,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S06_FULL",
+          "kind": "full",
+          "swaps": [],
+          "loops": [],
+          "split": false,
+          "faces": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S07",
+      "start": 11.7917,
+      "end": 14.5,
+      "text": "And the doctors who faked it are dead men.",
+      "template": "T13",
+      "grade": "MONO",
+      "gradeFlip": null,
+      "camera": {
+        "move": "push",
+        "focus": [
+          0.5,
+          0.35
+        ],
+        "pulses": [
+          {
+            "t": 13.7917
+          }
+        ]
+      },
+      "transition": "cut",
+      "exit": "zoomblur",
+      "dof": 2,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S07_FULL",
+          "kind": "full",
+          "faces": [],
+          "swaps": [],
+          "loops": [],
+          "split": false
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S08",
+      "start": 14.5,
+      "end": 16.0833,
+      "text": "It's 1942. Occupied Poland.",
+      "template": "T2",
+      "grade": "WARM",
+      "gradeFlip": null,
+      "camera": {
+        "move": "pull",
+        "amount": 0.05
+      },
+      "transition": "whip",
+      "exit": null,
+      "dof": 0,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S08_FULL",
+          "kind": "full",
+          "swaps": [],
+          "loops": [],
+          "split": false,
+          "faces": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S09",
+      "start": 16.0833,
+      "end": 17.7917,
+      "text": "A small town called Rozwadów.",
+      "template": "T2",
+      "grade": "WARM",
+      "gradeFlip": null,
+      "camera": {
+        "move": "pan_l",
+        "amount": 0.08
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 0,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S09_FULL",
+          "kind": "full",
+          "swaps": [],
+          "loops": [],
+          "split": false,
+          "faces": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S10",
+      "start": 17.7917,
+      "end": 19.6667,
+      "text": "A young doctor named Eugene Łazowski",
+      "template": "T4",
+      "grade": "WARM",
+      "gradeFlip": null,
+      "camera": {
+        "move": "dolly_face",
+        "from": 1.0,
+        "to": 1.16,
+        "until": {
+          "w": 59
+        },
+        "faceY": 0.32
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 3,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S10_FULL",
+          "kind": "full",
+          "character": "C1",
+          "split": false,
+          "faces": [],
+          "swaps": [],
+          "loops": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S11",
+      "start": 19.6667,
+      "end": 21.3333,
+      "text": "has no guns. No army.",
+      "template": "T3",
+      "grade": "WARM",
+      "gradeFlip": null,
+      "camera": {
+        "move": "frame_face",
+        "s": 1.15,
+        "tilt": -1.2
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 3,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S11A_FULL",
+          "kind": "full",
+          "character": "C1",
+          "split": false,
+          "faces": [],
+          "swaps": [
+            {
+              "t": 20.625,
+              "asset": "S11B_FULL",
+              "blur": true,
+              "pop": 0,
+              "keepBg": false,
+              "matchFace": false,
+              "matchBody": false,
+              "zoom": 1.15
+            }
+          ],
+          "loops": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S12",
+      "start": 21.3333,
+      "end": 22.4583,
+      "text": "Just a microscope.",
+      "template": "T9",
+      "grade": "WARM",
+      "gradeFlip": null,
+      "camera": {
+        "move": "push",
+        "focus": [
+          0.5,
+          0.45
+        ],
+        "pulses": [
+          {
+            "t": 21.875
+          }
+        ]
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 0,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S12_INS",
+          "kind": "insert",
+          "split": false,
+          "swaps": [],
+          "loops": [],
+          "faces": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S13",
+      "start": 22.4583,
+      "end": 25.5417,
+      "text": "But the Germans fear one thing more than any enemy.",
+      "template": "T4",
+      "grade": "COOL",
+      "gradeFlip": null,
+      "camera": {
+        "move": "push",
+        "focus": [
+          0.5,
+          0.3
+        ],
+        "pulses": [
+          {
+            "t": 25.0833
+          }
+        ]
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 3,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S13_FULL",
+          "kind": "full",
+          "split": false,
+          "faces": [],
+          "swaps": [],
+          "loops": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S14",
+      "start": 25.5417,
+      "end": 26.0417,
+      "text": "Typhus.",
+      "template": "T6",
+      "grade": "COOL",
+      "gradeFlip": null,
+      "camera": {
+        "move": "punch",
+        "focus": [
+          0.5,
+          0.32
+        ]
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 3,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S14_FULL",
+          "kind": "full",
+          "split": false,
+          "faces": [],
+          "loops": [
+            {
+              "type": "shake",
+              "amp": 0.004,
+              "period": 5,
+              "t0": 25.5417,
+              "t1": 26.0417
+            }
+          ],
+          "swaps": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S15",
+      "start": 26.0417,
+      "end": 28.3333,
+      "text": "Any village with typhus gets sealed off.",
+      "template": "T2",
+      "grade": "COOL",
+      "gradeFlip": null,
+      "camera": {
+        "move": "pull",
+        "amount": 0.05,
+        "tilt": 1.0
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 0,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S15_FULL",
+          "kind": "full",
+          "swaps": [],
+          "loops": [],
+          "split": false,
+          "faces": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S16",
+      "start": 28.3333,
+      "end": 29.8333,
+      "text": "No soldiers. No raids.",
+      "template": "T17",
+      "grade": "COOL",
+      "gradeFlip": null,
+      "camera": {
+        "move": "static",
+        "drift": 0.02
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 0,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S16_FULL",
+          "kind": "full",
+          "swaps": [],
+          "loops": [],
+          "split": false,
+          "faces": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S17",
+      "start": 29.8333,
+      "end": 30.5833,
+      "text": "No trains.",
+      "template": "T2",
+      "grade": "COOL",
+      "gradeFlip": null,
+      "camera": {
+        "move": "push",
+        "amount": 0.04,
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 0,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S17_FULL",
+          "kind": "full",
+          "swaps": [],
+          "loops": [],
+          "split": false,
+          "faces": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S18",
+      "start": 30.5833,
+      "end": 32.375,
+      "text": "Then his friend, Stanisław Matulewicz,",
+      "template": "T3",
+      "grade": "WARM",
+      "gradeFlip": null,
+      "camera": {
+        "move": "dolly_face",
+        "from": 1.0,
+        "to": 1.15,
+        "until": {
+          "w": 96
+        },
+        "faceY": 0.32
+      },
+      "transition": "whip",
+      "exit": null,
+      "dof": 3,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S18_FULL",
+          "kind": "full",
+          "character": "C2",
+          "split": false,
+          "faces": [],
+          "swaps": [],
+          "loops": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S19",
+      "start": 32.375,
+      "end": 33.5833,
+      "text": "finds something strange.",
+      "template": "T5",
+      "grade": "WARM",
+      "gradeFlip": null,
+      "camera": {
+        "move": "creep",
+        "focus": [
+          0.5,
+          0.33
+        ],
+        "tilt": 1.0
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 3,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S19A_FULL",
+          "kind": "full",
+          "character": "C2",
+          "split": false,
+          "faces": [],
+          "swaps": [
+            {
+              "t": 32.7083,
+              "asset": "S19B_FULL",
+              "blur": true,
+              "pop": 0,
+              "keepBg": false,
+              "matchFace": false,
+              "matchBody": false,
+              "zoom": 1.2
+            }
+          ],
+          "loops": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S20",
+      "start": 33.5833,
+      "end": 35.7917,
+      "text": "Inject a healthy man with dead bacteria,",
+      "template": "T9",
+      "grade": "WARM",
+      "gradeFlip": null,
+      "camera": {
+        "move": "push",
+        "focus": [
+          0.5,
+          0.45
+        ],
+        "pulses": [
+          {
+            "t": 35.0417
+          }
+        ]
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 0,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S20_INS",
+          "kind": "insert",
+          "split": false,
+          "swaps": [],
+          "loops": [],
+          "faces": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S21",
+      "start": 35.7917,
+      "end": 38.0833,
+      "text": "and his typhus test comes back positive.",
+      "template": "T9",
+      "grade": "TEAL",
+      "gradeFlip": null,
+      "camera": {
+        "move": "push",
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "pulses": [
+          {
+            "t": 37.5417
+          }
+        ]
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 0,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S21_INS",
+          "kind": "insert",
+          "split": false,
+          "swaps": [],
+          "loops": [],
+          "faces": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S22",
+      "start": 38.0833,
+      "end": 39.5417,
+      "text": "No fever. No danger.",
+      "template": "T3",
+      "grade": "WARM",
+      "gradeFlip": null,
+      "camera": {
+        "move": "frame_face",
+        "s": 1.12
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 3,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S22A_FULL",
+          "kind": "full",
+          "split": false,
+          "faces": [],
+          "swaps": [
+            {
+              "t": 38.7917,
+              "asset": "S22B_FULL",
+              "blur": true,
+              "pop": 0,
+              "keepBg": false,
+              "matchFace": false,
+              "matchBody": false,
+              "zoom": 1.15
+            }
+          ],
+          "loops": [
+            {
+              "type": "rock",
+              "amp": 1.2,
+              "period": 3,
+              "t0": 38.7917,
+              "t1": 39.5417
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S23",
+      "start": 39.5417,
+      "end": 41.1667,
+      "text": "Just a lying blood test.",
+      "template": "T9",
+      "grade": "COOL",
+      "gradeFlip": null,
+      "camera": {
+        "move": "push",
+        "focus": [
+          0.5,
+          0.45
+        ],
+        "pulses": [
+          {
+            "t": 40.0833
+          }
+        ]
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 0,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S05_INS",
+          "kind": "insert",
+          "split": false,
+          "swaps": [],
+          "loops": [],
+          "faces": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S24",
+      "start": 41.1667,
+      "end": 43.0,
+      "text": "\"So we can make anyone sick?\"",
+      "template": "T8",
+      "grade": "WARM",
+      "gradeFlip": null,
+      "camera": {
+        "move": "creep",
+        "focus": [
+          0.4,
+          0.33
+        ]
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 2,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S24_FULL",
+          "kind": "full",
+          "faces": [],
+          "swaps": [],
+          "loops": [],
+          "split": false
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S25",
+      "start": 43.0,
+      "end": 44.0417,
+      "text": "\"Only on paper.\"",
+      "template": "T5",
+      "grade": "WARM",
+      "gradeFlip": null,
+      "camera": {
+        "move": "punch",
+        "focus": [
+          0.5,
+          0.33
+        ]
+      },
+      "transition": "cut",
+      "exit": "zoomblur",
+      "dof": 3,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S25_FULL",
+          "kind": "full",
+          "character": "C2",
+          "split": false,
+          "faces": [],
+          "swaps": [],
+          "loops": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S26",
+      "start": 44.0417,
+      "end": 46.5417,
+      "text": "So they start. One patient. Then ten.",
+      "template": "T3",
+      "grade": "WARM",
+      "gradeFlip": null,
+      "camera": {
+        "move": "creep",
+        "focus": [
+          0.45,
+          0.35
+        ],
+        "pulses": [
+          {
+            "t": 45.3333
+          }
+        ]
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 2,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S26_FULL",
+          "kind": "full",
+          "faces": [],
+          "swaps": [],
+          "loops": [],
+          "split": false
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S27",
+      "start": 46.5417,
+      "end": 49.0417,
+      "text": "Then a whole village. Then twelve villages.",
+      "template": "T12",
+      "grade": "WARM",
+      "gradeFlip": null,
+      "camera": {
+        "move": "creep",
+        "amount": 0.06,
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 0,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S27_INS",
+          "kind": "insert",
+          "split": false,
+          "swaps": [],
+          "loops": [],
+          "faces": []
+        },
+        {
+          "asset": "ROUTE",
+          "kind": "route",
+          "route": {
+            "points": [
+              [
+                0.3,
+                0.3
+              ],
+              [
+                0.45,
+                0.38
+              ],
+              [
+                0.62,
+                0.33
+              ],
+              [
+                0.7,
+                0.48
+              ],
+              [
+                0.55,
+                0.6
+              ],
+              [
+                0.4,
+                0.68
+              ],
+              [
+                0.28,
+                0.58
+              ],
+              [
+                0.35,
+                0.47
+              ],
+              [
+                0.6,
+                0.72
+              ],
+              [
+                0.72,
+                0.66
+              ],
+              [
+                0.5,
+                0.25
+              ],
+              [
+                0.68,
+                0.22
+              ]
+            ],
+            "color": "#c0201a",
+            "width": 6,
+            "pins": [
+              {
+                "at": [
+                  0.3,
+                  0.3
+                ],
+                "w": 141,
+                "t": 47.0833
+              },
+              {
+                "at": [
+                  0.45,
+                  0.38
+                ],
+                "w": 142,
+                "t": 47.375
+              },
+              {
+                "at": [
+                  0.62,
+                  0.33
+                ],
+                "w": 143,
+                "t": 47.9167
+              },
+              {
+                "at": [
+                  0.7,
+                  0.48
+                ],
+                "w": 143,
+                "t": 47.9167
+              },
+              {
+                "at": [
+                  0.55,
+                  0.6
+                ],
+                "w": 144,
+                "t": 48.2083
+              },
+              {
+                "at": [
+                  0.4,
+                  0.68
+                ],
+                "w": 144,
+                "t": 48.2083
+              },
+              {
+                "at": [
+                  0.28,
+                  0.58
+                ],
+                "w": 144,
+                "t": 48.2083
+              },
+              {
+                "at": [
+                  0.35,
+                  0.47
+                ],
+                "w": 145,
+                "t": 48.5
+              },
+              {
+                "at": [
+                  0.6,
+                  0.72
+                ],
+                "w": 145,
+                "t": 48.5
+              },
+              {
+                "at": [
+                  0.72,
+                  0.66
+                ],
+                "w": 145,
+                "t": 48.5
+              },
+              {
+                "at": [
+                  0.5,
+                  0.25
+                ],
+                "w": 145,
+                "t": 48.5
+              },
+              {
+                "at": [
+                  0.68,
+                  0.22
+                ],
+                "w": 145,
+                "t": 48.5
+              }
+            ],
+            "t0": 46.5417,
+            "t1": 48.5
+          },
+          "swaps": [],
+          "loops": [],
+          "split": false,
+          "faces": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S28",
+      "start": 49.0417,
+      "end": 51.25,
+      "text": "They send the blood to German labs.",
+      "template": "T3",
+      "grade": "COOL",
+      "gradeFlip": null,
+      "camera": {
+        "move": "creep",
+        "focus": [
+          0.45,
+          0.35
+        ]
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 2,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S28_FULL",
+          "kind": "full",
+          "faces": [],
+          "swaps": [],
+          "loops": [],
+          "split": false
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S29",
+      "start": 51.25,
+      "end": 52.5,
+      "text": "Every sample, positive.",
+      "template": "T9",
+      "grade": "TEAL",
+      "gradeFlip": null,
+      "camera": {
+        "move": "push",
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "pulses": [
+          {
+            "t": 51.9583
+          }
+        ]
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 0,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S29_INS",
+          "kind": "insert",
+          "split": false,
+          "swaps": [],
+          "loops": [],
+          "faces": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S30",
+      "start": 52.5,
+      "end": 53.7917,
+      "text": "Warning signs go up.",
+      "template": "T3",
+      "grade": "COOL",
+      "gradeFlip": null,
+      "camera": {
+        "move": "creep",
+        "focus": [
+          0.5,
+          0.4
+        ]
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 2,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S30_FULL",
+          "kind": "full",
+          "faces": [],
+          "swaps": [],
+          "loops": [],
+          "split": false
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S31",
+      "start": 53.7917,
+      "end": 55.2083,
+      "text": "The soldiers stay away.",
+      "template": "T17",
+      "grade": "COOL",
+      "gradeFlip": null,
+      "camera": {
+        "move": "push",
+        "amount": 0.04,
+        "focus": [
+          0.5,
+          0.45
+        ]
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 0,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S31_FULL",
+          "kind": "full",
+          "swaps": [],
+          "loops": [],
+          "split": false,
+          "faces": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S32",
+      "start": 55.2083,
+      "end": 56.5417,
+      "text": "But there's a problem.",
+      "template": "T16",
+      "grade": "WARM",
+      "gradeFlip": {
+        "t": 56.0417,
+        "to": "COOL"
+      },
+      "camera": {
+        "move": "push",
+        "focus": [
+          0.5,
+          0.32
+        ],
+        "pulses": [
+          {
+            "t": 56.0417
+          }
+        ]
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 3,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S32_FULL",
+          "kind": "full",
+          "character": "C1",
+          "split": false,
+          "faces": [],
+          "swaps": [],
+          "loops": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S33",
+      "start": 56.5417,
+      "end": 57.6667,
+      "text": "Typhus kills people.",
+      "template": "T13",
+      "grade": "MONO",
+      "gradeFlip": null,
+      "camera": {
+        "move": "creep",
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "tilt": -1.0
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 0,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S33_FULL",
+          "kind": "full",
+          "swaps": [],
+          "loops": [],
+          "split": false,
+          "faces": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S34",
+      "start": 57.6667,
+      "end": 58.7917,
+      "text": "Here, nobody dies.",
+      "template": "T7",
+      "grade": "WARM",
+      "gradeFlip": null,
+      "camera": {
+        "move": "pan_l",
+        "amount": 0.08
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 0,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S34_FULL",
+          "kind": "full",
+          "swaps": [],
+          "loops": [],
+          "split": false,
+          "faces": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S35",
+      "start": 58.7917,
+      "end": 60.25,
+      "text": "The Germans get suspicious.",
+      "template": "T5",
+      "grade": "COOL",
+      "gradeFlip": null,
+      "camera": {
+        "move": "dolly_face",
+        "from": 1.0,
+        "to": 1.15,
+        "until": {
+          "w": 177
+        },
+        "faceY": 0.32
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 3,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S35_FULL",
+          "kind": "full",
+          "character": "C3",
+          "split": false,
+          "faces": [],
+          "swaps": [],
+          "loops": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S36",
+      "start": 60.25,
+      "end": 61.9583,
+      "text": "They send an inspection team.",
+      "template": "T2",
+      "grade": "COOL",
+      "gradeFlip": null,
+      "camera": {
+        "move": "pan_r",
+        "amount": 0.08
+      },
+      "transition": "whip",
+      "exit": "zoomblur",
+      "dof": 0,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S36_FULL",
+          "kind": "full",
+          "swaps": [],
+          "loops": [],
+          "split": false,
+          "faces": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S37",
+      "start": 61.9583,
+      "end": 63.625,
+      "text": "So Łazowski throws a party.",
+      "template": "T4",
+      "grade": "WARM",
+      "gradeFlip": null,
+      "camera": {
+        "move": "push",
+        "focus": [
+          0.5,
+          0.32
+        ],
+        "pulses": [
+          {
+            "t": 63.125
+          }
+        ]
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 3,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S37_FULL",
+          "kind": "full",
+          "character": "C1",
+          "split": false,
+          "faces": [],
+          "swaps": [],
+          "loops": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S38",
+      "start": 63.625,
+      "end": 64.125,
+      "text": "Sausage.",
+      "template": "T9",
+      "grade": "WARM",
+      "gradeFlip": null,
+      "camera": {
+        "move": "punch",
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 0,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S38_INS",
+          "kind": "insert",
+          "split": false,
+          "swaps": [],
+          "loops": [],
+          "faces": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S39",
+      "start": 64.125,
+      "end": 64.5833,
+      "text": "Music.",
+      "template": "T3",
+      "grade": "WARM",
+      "gradeFlip": null,
+      "camera": {
+        "move": "creep",
+        "focus": [
+          0.5,
+          0.33
+        ],
+        "tilt": 1.2
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 3,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S39_FULL",
+          "kind": "full",
+          "split": false,
+          "faces": [],
+          "loops": [
+            {
+              "type": "rock",
+              "amp": 1.2,
+              "period": 3,
+              "t0": 64.125,
+              "t1": 64.5833
+            }
+          ],
+          "swaps": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S40",
+      "start": 64.5833,
+      "end": 65.8333,
+      "text": "A lot of vodka.",
+      "template": "T10",
+      "grade": "WARM",
+      "gradeFlip": null,
+      "camera": {
+        "move": "static",
+        "drift": 0.01
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 0,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "BG_TABLE",
+          "kind": "bg",
+          "swaps": [],
+          "loops": [],
+          "split": false,
+          "faces": []
+        },
+        {
+          "asset": "P_VODKA",
+          "kind": "prop",
+          "x": 0.3,
+          "y": 0.78,
+          "h": 0.2,
+          "depth": 1.1,
+          "anim": {
+            "type": "drop",
+            "w": 190,
+            "dur": 0.3,
+            "t": 64.5833
+          },
+          "repeat": {
+            "n": 5,
+            "dx": 0.1,
+            "dy": 0.015,
+            "every": 0.18,
+            "scaleJitter": 0.08
+          },
+          "swaps": [],
+          "loops": [],
+          "split": false,
+          "faces": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S41",
+      "start": 65.8333,
+      "end": 67.8333,
+      "text": "\"Please, gentlemen. First, we eat.\"",
+      "template": "T8",
+      "grade": "WARM",
+      "gradeFlip": null,
+      "camera": {
+        "move": "creep",
+        "focus": [
+          0.55,
+          0.33
+        ],
+        "pulses": [
+          {
+            "t": 67.125
+          }
+        ]
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 3,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S41_FULL",
+          "kind": "full",
+          "character": "C1",
+          "split": false,
+          "faces": [],
+          "swaps": [],
+          "loops": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S42",
+      "start": 67.8333,
+      "end": 70.5833,
+      "text": "The senior German doctor sits down. And stays.",
+      "template": "T3",
+      "grade": "WARM",
+      "gradeFlip": null,
+      "camera": {
+        "move": "frame_face",
+        "s": 1.12
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 3,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S42A_FULL",
+          "kind": "full",
+          "character": "C3",
+          "split": false,
+          "faces": [],
+          "swaps": [
+            {
+              "t": 69.8333,
+              "asset": "S42B_FULL",
+              "blur": true,
+              "pop": 0,
+              "keepBg": false,
+              "matchFace": false,
+              "matchBody": false,
+              "zoom": 1.15
+            }
+          ],
+          "loops": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S43",
+      "start": 70.5833,
+      "end": 71.875,
+      "text": "The lice can wait.",
+      "template": "T5",
+      "grade": "WARM",
+      "gradeFlip": null,
+      "camera": {
+        "move": "punch",
+        "focus": [
+          0.5,
+          0.33
+        ]
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 3,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S43_FULL",
+          "kind": "full",
+          "character": "C3",
+          "split": false,
+          "faces": [],
+          "swaps": [],
+          "loops": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S44",
+      "start": 71.875,
+      "end": 73.9167,
+      "text": "He sends two young assistants instead.",
+      "template": "T8",
+      "grade": "WARM",
+      "gradeFlip": null,
+      "camera": {
+        "move": "creep",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 2,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S44_FULL",
+          "kind": "full",
+          "faces": [],
+          "swaps": [],
+          "loops": [],
+          "split": false
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S45",
+      "start": 73.9167,
+      "end": 75.9167,
+      "text": "Łazowski shows them the worst huts.",
+      "template": "T3",
+      "grade": "COOL",
+      "gradeFlip": null,
+      "camera": {
+        "move": "push",
+        "focus": [
+          0.4,
+          0.35
+        ]
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 1,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S45_FULL",
+          "kind": "full",
+          "faces": [],
+          "swaps": [],
+          "loops": [],
+          "split": false
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S46",
+      "start": 75.9167,
+      "end": 77.0833,
+      "text": "The dirtiest blankets.",
+      "template": "T9",
+      "grade": "WARM",
+      "gradeFlip": null,
+      "camera": {
+        "move": "punch",
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 0,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S02_INS",
+          "kind": "insert",
+          "split": false,
+          "swaps": [],
+          "loops": [],
+          "faces": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S47",
+      "start": 77.0833,
+      "end": 78.2083,
+      "text": "The loudest coughs.",
+      "template": "T5",
+      "grade": "WARM",
+      "gradeFlip": null,
+      "camera": {
+        "move": "creep",
+        "focus": [
+          0.5,
+          0.33
+        ]
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 3,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S47_FULL",
+          "kind": "full",
+          "split": false,
+          "faces": [],
+          "loops": [
+            {
+              "type": "shake",
+              "amp": 0.004,
+              "period": 4,
+              "t0": 77.0833,
+              "t1": 77.7083
+            }
+          ],
+          "swaps": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S48",
+      "start": 78.2083,
+      "end": 79.6667,
+      "text": "Needle in. Blood out.",
+      "template": "T9",
+      "grade": "COOL",
+      "gradeFlip": null,
+      "camera": {
+        "move": "push",
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 0,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S48A_INS",
+          "kind": "insert",
+          "split": false,
+          "swaps": [
+            {
+              "t": 78.9583,
+              "asset": "S48B_INS",
+              "blur": true,
+              "pop": 0,
+              "keepBg": false,
+              "matchFace": false,
+              "matchBody": false,
+              "zoom": 1.0
+            }
+          ],
+          "loops": [],
+          "faces": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S49",
+      "start": 79.6667,
+      "end": 80.9583,
+      "text": "Back to the car.",
+      "template": "T17",
+      "grade": "COOL",
+      "gradeFlip": null,
+      "camera": {
+        "move": "pull",
+        "amount": 0.04
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 1,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S49_FULL",
+          "kind": "full",
+          "loops": [
+            {
+              "type": "bob",
+              "amp": 0.004,
+              "period": 3,
+              "t0": 79.6667,
+              "t1": 80.9583
+            }
+          ],
+          "swaps": [],
+          "split": false,
+          "faces": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S50",
+      "start": 80.9583,
+      "end": 82.125,
+      "text": "Every test, positive.",
+      "template": "T9",
+      "grade": "TEAL",
+      "gradeFlip": null,
+      "camera": {
+        "move": "punch",
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 0,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S29_INS",
+          "kind": "insert",
+          "split": false,
+          "swaps": [],
+          "loops": [],
+          "faces": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S51",
+      "start": 82.125,
+      "end": 83.4583,
+      "text": "The car drives away.",
+      "template": "T18",
+      "grade": "COOL",
+      "gradeFlip": null,
+      "camera": {
+        "move": "pull",
+        "amount": 0.04
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 0,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S51_FULL",
+          "kind": "full",
+          "swaps": [],
+          "loops": [],
+          "split": false,
+          "faces": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S52",
+      "start": 83.4583,
+      "end": 84.8333,
+      "text": "The villages are safe.",
+      "template": "T18",
+      "grade": "WARM",
+      "gradeFlip": null,
+      "camera": {
+        "move": "static",
+        "drift": 0.015
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 0,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S52_FULL",
+          "kind": "full",
+          "swaps": [],
+          "loops": [],
+          "split": false,
+          "faces": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S53",
+      "start": 84.8333,
+      "end": 87.1667,
+      "text": "Two doctors with no guns, only needles.",
+      "template": "T4",
+      "grade": "WARM",
+      "gradeFlip": null,
+      "camera": {
+        "move": "push",
+        "focus": [
+          0.5,
+          0.35
+        ],
+        "pulses": [
+          {
+            "t": 86.6667
+          }
+        ]
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 2,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S53_FULL",
+          "kind": "full",
+          "faces": [],
+          "swaps": [],
+          "loops": [],
+          "split": false
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S54",
+      "start": 87.1667,
+      "end": 88.75,
+      "text": "They saved eight thousand people",
+      "template": "T10",
+      "grade": "WARM",
+      "gradeFlip": null,
+      "camera": {
+        "move": "pan_r",
+        "amount": 0.08
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 0,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S54_FULL",
+          "kind": "full",
+          "swaps": [],
+          "loops": [],
+          "split": false,
+          "faces": []
+        }
+      ]
+    },
+    {
+      "energy": 0.2,
+      "id": "S55",
+      "start": 88.75,
+      "end": 91.33333333333333,
+      "text": "with a plague that never killed anyone.",
+      "template": "T19",
+      "grade": "WARM",
+      "gradeFlip": null,
+      "camera": {
+        "move": "creep",
+        "focus": [
+          0.5,
+          0.33
+        ],
+        "pulses": [
+          {
+            "t": 89.9167
+          }
+        ]
+      },
+      "transition": "cut",
+      "exit": null,
+      "dof": 3,
+      "vignette": 0.75,
+      "layers": [
+        {
+          "asset": "S55_FULL",
+          "kind": "full",
+          "character": "C1",
+          "split": false,
+          "faces": [],
+          "swaps": [],
+          "loops": []
+        }
+      ]
+    }
+  ],
+  "captions": [
+    {
+      "text": "Two",
+      "start": 0.0,
+      "end": 0.375
+    },
+    {
+      "text": "German",
+      "start": 0.375,
+      "end": 0.7083333333333334
+    },
+    {
+      "text": "doctors",
+      "start": 0.7083333333333334,
+      "end": 1.0416666666666667
+    },
+    {
+      "text": "step",
+      "start": 1.0416666666666667,
+      "end": 1.3333333333333333
+    },
+    {
+      "text": "into",
+      "start": 1.3333333333333333,
+      "end": 1.625
+    },
+    {
+      "text": "a",
+      "start": 1.625,
+      "end": 1.875
+    },
+    {
+      "text": "filthy",
+      "start": 1.875,
+      "end": 2.2083333333333335
+    },
+    {
+      "text": "hut.",
+      "start": 2.2083333333333335,
+      "end": 2.625
+    },
+    {
+      "text": "Lice",
+      "start": 2.625,
+      "end": 2.9166666666666665
+    },
+    {
+      "text": "crawl",
+      "start": 2.9166666666666665,
+      "end": 3.25
+    },
+    {
+      "text": "across",
+      "start": 3.25,
+      "end": 3.5833333333333335
+    },
+    {
+      "text": "the",
+      "start": 3.5833333333333335,
+      "end": 3.8333333333333335
+    },
+    {
+      "text": "blanket.",
+      "start": 3.8333333333333335,
+      "end": 4.333333333333333
+    },
+    {
+      "text": "They're",
+      "start": 4.333333333333333,
+      "end": 4.666666666666667
+    },
+    {
+      "text": "here",
+      "start": 4.666666666666667,
+      "end": 4.958333333333333
+    },
+    {
+      "text": "to",
+      "start": 4.958333333333333,
+      "end": 5.208333333333333
+    },
+    {
+      "text": "check",
+      "start": 5.208333333333333,
+      "end": 5.541666666666667
+    },
+    {
+      "text": "a",
+      "start": 5.541666666666667,
+      "end": 5.791666666666667
+    },
+    {
+      "text": "deadly",
+      "start": 5.791666666666667,
+      "end": 6.083333333333333
+    },
+    {
+      "text": "epidemic.",
+      "start": 6.083333333333333,
+      "end": 6.625
+    },
+    {
+      "text": "It",
+      "start": 6.625,
+      "end": 6.875
+    },
+    {
+      "text": "isn't",
+      "start": 6.875,
+      "end": 7.166666666666667
+    },
+    {
+      "text": "real.",
+      "start": 7.166666666666667,
+      "end": 7.625
+    },
+    {
+      "text": "If",
+      "start": 7.625,
+      "end": 7.875
+    },
+    {
+      "text": "one",
+      "start": 7.875,
+      "end": 8.166666666666666
+    },
+    {
+      "text": "blood",
+      "start": 8.166666666666666,
+      "end": 8.458333333333334
+    },
+    {
+      "text": "test",
+      "start": 8.458333333333334,
+      "end": 8.75
+    },
+    {
+      "text": "comes",
+      "start": 8.75,
+      "end": 9.083333333333334
+    },
+    {
+      "text": "back",
+      "start": 9.083333333333334,
+      "end": 9.375
+    },
+    {
+      "text": "clean,",
+      "start": 9.375,
+      "end": 9.75
+    },
+    {
+      "text": "eight",
+      "start": 9.75,
+      "end": 10.041666666666666
+    },
+    {
+      "text": "thousand",
+      "start": 10.041666666666666,
+      "end": 10.416666666666666
+    },
+    {
+      "text": "people",
+      "start": 10.416666666666666,
+      "end": 10.75
+    },
+    {
+      "text": "get",
+      "start": 10.75,
+      "end": 11.0
+    },
+    {
+      "text": "taken",
+      "start": 11.0,
+      "end": 11.333333333333334
+    },
+    {
+      "text": "away.",
+      "start": 11.333333333333334,
+      "end": 11.791666666666666
+    },
+    {
+      "text": "And",
+      "start": 11.791666666666666,
+      "end": 12.041666666666666
+    },
+    {
+      "text": "the",
+      "start": 12.041666666666666,
+      "end": 12.333333333333334
+    },
+    {
+      "text": "doctors",
+      "start": 12.333333333333334,
+      "end": 12.666666666666666
+    },
+    {
+      "text": "who",
+      "start": 12.666666666666666,
+      "end": 12.958333333333334
+    },
+    {
+      "text": "faked",
+      "start": 12.958333333333334,
+      "end": 13.25
+    },
+    {
+      "text": "it",
+      "start": 13.25,
+      "end": 13.5
+    },
+    {
+      "text": "are",
+      "start": 13.5,
+      "end": 13.791666666666666
+    },
+    {
+      "text": "dead",
+      "start": 13.791666666666666,
+      "end": 14.083333333333334
+    },
+    {
+      "text": "men.",
+      "start": 14.083333333333334,
+      "end": 14.5
+    },
+    {
+      "text": "It's",
+      "start": 14.5,
+      "end": 14.791666666666666
+    },
+    {
+      "text": "1942.",
+      "start": 14.791666666666666,
+      "end": 15.25
+    },
+    {
+      "text": "Occupied",
+      "start": 15.25,
+      "end": 15.583333333333334
+    },
+    {
+      "text": "Poland.",
+      "start": 15.583333333333334,
+      "end": 16.083333333333332
+    },
+    {
+      "text": "A",
+      "start": 16.083333333333332,
+      "end": 16.333333333333332
+    },
+    {
+      "text": "small",
+      "start": 16.333333333333332,
+      "end": 16.625
+    },
+    {
+      "text": "town",
+      "start": 16.625,
+      "end": 16.916666666666668
+    },
+    {
+      "text": "called",
+      "start": 16.916666666666668,
+      "end": 17.25
+    },
+    {
+      "text": "Rozwadów.",
+      "start": 17.25,
+      "end": 17.791666666666668
+    },
+    {
+      "text": "A",
+      "start": 17.791666666666668,
+      "end": 18.0
+    },
+    {
+      "text": "young",
+      "start": 18.0,
+      "end": 18.333333333333332
+    },
+    {
+      "text": "doctor",
+      "start": 18.333333333333332,
+      "end": 18.666666666666668
+    },
+    {
+      "text": "named",
+      "start": 18.666666666666668,
+      "end": 18.958333333333332
+    },
+    {
+      "text": "Eugene",
+      "start": 18.958333333333332,
+      "end": 19.291666666666668
+    },
+    {
+      "text": "Łazowski",
+      "start": 19.291666666666668,
+      "end": 19.666666666666668
+    },
+    {
+      "text": "has",
+      "start": 19.666666666666668,
+      "end": 19.916666666666668
+    },
+    {
+      "text": "no",
+      "start": 19.916666666666668,
+      "end": 20.208333333333332
+    },
+    {
+      "text": "guns.",
+      "start": 20.208333333333332,
+      "end": 20.625
+    },
+    {
+      "text": "No",
+      "start": 20.625,
+      "end": 20.916666666666668
+    },
+    {
+      "text": "army.",
+      "start": 20.916666666666668,
+      "end": 21.333333333333332
+    },
+    {
+      "text": "Just",
+      "start": 21.333333333333332,
+      "end": 21.625
+    },
+    {
+      "text": "a",
+      "start": 21.625,
+      "end": 21.875
+    },
+    {
+      "text": "microscope.",
+      "start": 21.875,
+      "end": 22.458333333333332
+    },
+    {
+      "text": "But",
+      "start": 22.458333333333332,
+      "end": 22.708333333333332
+    },
+    {
+      "text": "the",
+      "start": 22.708333333333332,
+      "end": 23.0
+    },
+    {
+      "text": "Germans",
+      "start": 23.0,
+      "end": 23.333333333333332
+    },
+    {
+      "text": "fear",
+      "start": 23.333333333333332,
+      "end": 23.625
+    },
+    {
+      "text": "one",
+      "start": 23.625,
+      "end": 23.916666666666668
+    },
+    {
+      "text": "thing",
+      "start": 23.916666666666668,
+      "end": 24.208333333333332
+    },
+    {
+      "text": "more",
+      "start": 24.208333333333332,
+      "end": 24.5
+    },
+    {
+      "text": "than",
+      "start": 24.5,
+      "end": 24.791666666666668
+    },
+    {
+      "text": "any",
+      "start": 24.791666666666668,
+      "end": 25.083333333333332
+    },
+    {
+      "text": "enemy.",
+      "start": 25.083333333333332,
+      "end": 25.541666666666668
+    },
+    {
+      "text": "Typhus.",
+      "start": 25.541666666666668,
+      "end": 26.041666666666668
+    },
+    {
+      "text": "Any",
+      "start": 26.041666666666668,
+      "end": 26.291666666666668
+    },
+    {
+      "text": "village",
+      "start": 26.291666666666668,
+      "end": 26.666666666666668
+    },
+    {
+      "text": "with",
+      "start": 26.666666666666668,
+      "end": 26.958333333333332
+    },
+    {
+      "text": "typhus",
+      "start": 26.958333333333332,
+      "end": 27.25
+    },
+    {
+      "text": "gets",
+      "start": 27.25,
+      "end": 27.541666666666668
+    },
+    {
+      "text": "sealed",
+      "start": 27.541666666666668,
+      "end": 27.875
+    },
+    {
+      "text": "off.",
+      "start": 27.875,
+      "end": 28.333333333333332
+    },
+    {
+      "text": "No",
+      "start": 28.333333333333332,
+      "end": 28.583333333333332
+    },
+    {
+      "text": "soldiers.",
+      "start": 28.583333333333332,
+      "end": 29.083333333333332
+    },
+    {
+      "text": "No",
+      "start": 29.083333333333332,
+      "end": 29.375
+    },
+    {
+      "text": "raids.",
+      "start": 29.375,
+      "end": 29.833333333333332
+    },
+    {
+      "text": "No",
+      "start": 29.833333333333332,
+      "end": 30.083333333333332
+    },
+    {
+      "text": "trains.",
+      "start": 30.083333333333332,
+      "end": 30.583333333333332
+    },
+    {
+      "text": "Then",
+      "start": 30.583333333333332,
+      "end": 30.875
+    },
+    {
+      "text": "his",
+      "start": 30.875,
+      "end": 31.125
+    },
+    {
+      "text": "friend,",
+      "start": 31.125,
+      "end": 31.541666666666668
+    },
+    {
+      "text": "Stanisław",
+      "start": 31.541666666666668,
+      "end": 31.916666666666668
+    },
+    {
+      "text": "Matulewicz,",
+      "start": 31.916666666666668,
+      "end": 32.375
+    },
+    {
+      "text": "finds",
+      "start": 32.375,
+      "end": 32.708333333333336
+    },
+    {
+      "text": "something",
+      "start": 32.708333333333336,
+      "end": 33.083333333333336
+    },
+    {
+      "text": "strange.",
+      "start": 33.083333333333336,
+      "end": 33.583333333333336
+    },
+    {
+      "text": "Inject",
+      "start": 33.583333333333336,
+      "end": 33.916666666666664
+    },
+    {
+      "text": "a",
+      "start": 33.916666666666664,
+      "end": 34.166666666666664
+    },
+    {
+      "text": "healthy",
+      "start": 34.166666666666664,
+      "end": 34.5
+    },
+    {
+      "text": "man",
+      "start": 34.5,
+      "end": 34.75
+    },
+    {
+      "text": "with",
+      "start": 34.75,
+      "end": 35.041666666666664
+    },
+    {
+      "text": "dead",
+      "start": 35.041666666666664,
+      "end": 35.375
+    },
+    {
+      "text": "bacteria,",
+      "start": 35.375,
+      "end": 35.791666666666664
+    },
+    {
+      "text": "and",
+      "start": 35.791666666666664,
+      "end": 36.041666666666664
+    },
+    {
+      "text": "his",
+      "start": 36.041666666666664,
+      "end": 36.333333333333336
+    },
+    {
+      "text": "typhus",
+      "start": 36.333333333333336,
+      "end": 36.666666666666664
+    },
+    {
+      "text": "test",
+      "start": 36.666666666666664,
+      "end": 36.958333333333336
+    },
+    {
+      "text": "comes",
+      "start": 36.958333333333336,
+      "end": 37.25
+    },
+    {
+      "text": "back",
+      "start": 37.25,
+      "end": 37.541666666666664
+    },
+    {
+      "text": "positive.",
+      "start": 37.541666666666664,
+      "end": 38.083333333333336
+    },
+    {
+      "text": "No",
+      "start": 38.083333333333336,
+      "end": 38.333333333333336
+    },
+    {
+      "text": "fever.",
+      "start": 38.333333333333336,
+      "end": 38.791666666666664
+    },
+    {
+      "text": "No",
+      "start": 38.791666666666664,
+      "end": 39.083333333333336
+    },
+    {
+      "text": "danger.",
+      "start": 39.083333333333336,
+      "end": 39.541666666666664
+    },
+    {
+      "text": "Just",
+      "start": 39.541666666666664,
+      "end": 39.833333333333336
+    },
+    {
+      "text": "a",
+      "start": 39.833333333333336,
+      "end": 40.083333333333336
+    },
+    {
+      "text": "lying",
+      "start": 40.083333333333336,
+      "end": 40.375
+    },
+    {
+      "text": "blood",
+      "start": 40.375,
+      "end": 40.708333333333336
+    },
+    {
+      "text": "test.",
+      "start": 40.708333333333336,
+      "end": 41.166666666666664
+    },
+    {
+      "text": "\"So",
+      "start": 41.166666666666664,
+      "end": 41.416666666666664
+    },
+    {
+      "text": "we",
+      "start": 41.416666666666664,
+      "end": 41.666666666666664
+    },
+    {
+      "text": "can",
+      "start": 41.666666666666664,
+      "end": 41.958333333333336
+    },
+    {
+      "text": "make",
+      "start": 41.958333333333336,
+      "end": 42.25
+    },
+    {
+      "text": "anyone",
+      "start": 42.25,
+      "end": 42.541666666666664
+    },
+    {
+      "text": "sick?\"",
+      "start": 42.541666666666664,
+      "end": 43.0
+    },
+    {
+      "text": "\"Only",
+      "start": 43.0,
+      "end": 43.291666666666664
+    },
+    {
+      "text": "on",
+      "start": 43.291666666666664,
+      "end": 43.541666666666664
+    },
+    {
+      "text": "paper.\"",
+      "start": 43.541666666666664,
+      "end": 44.041666666666664
+    },
+    {
+      "text": "So",
+      "start": 44.041666666666664,
+      "end": 44.291666666666664
+    },
+    {
+      "text": "they",
+      "start": 44.291666666666664,
+      "end": 44.583333333333336
+    },
+    {
+      "text": "start.",
+      "start": 44.583333333333336,
+      "end": 45.041666666666664
+    },
+    {
+      "text": "One",
+      "start": 45.041666666666664,
+      "end": 45.333333333333336
+    },
+    {
+      "text": "patient.",
+      "start": 45.333333333333336,
+      "end": 45.833333333333336
+    },
+    {
+      "text": "Then",
+      "start": 45.833333333333336,
+      "end": 46.125
+    },
+    {
+      "text": "ten.",
+      "start": 46.125,
+      "end": 46.541666666666664
+    },
+    {
+      "text": "Then",
+      "start": 46.541666666666664,
+      "end": 46.833333333333336
+    },
+    {
+      "text": "a",
+      "start": 46.833333333333336,
+      "end": 47.083333333333336
+    },
+    {
+      "text": "whole",
+      "start": 47.083333333333336,
+      "end": 47.375
+    },
+    {
+      "text": "village.",
+      "start": 47.375,
+      "end": 47.916666666666664
+    },
+    {
+      "text": "Then",
+      "start": 47.916666666666664,
+      "end": 48.208333333333336
+    },
+    {
+      "text": "twelve",
+      "start": 48.208333333333336,
+      "end": 48.5
+    },
+    {
+      "text": "villages.",
+      "start": 48.5,
+      "end": 49.041666666666664
+    },
+    {
+      "text": "They",
+      "start": 49.041666666666664,
+      "end": 49.333333333333336
+    },
+    {
+      "text": "send",
+      "start": 49.333333333333336,
+      "end": 49.625
+    },
+    {
+      "text": "the",
+      "start": 49.625,
+      "end": 49.916666666666664
+    },
+    {
+      "text": "blood",
+      "start": 49.916666666666664,
+      "end": 50.208333333333336
+    },
+    {
+      "text": "to",
+      "start": 50.208333333333336,
+      "end": 50.458333333333336
+    },
+    {
+      "text": "German",
+      "start": 50.458333333333336,
+      "end": 50.791666666666664
+    },
+    {
+      "text": "labs.",
+      "start": 50.791666666666664,
+      "end": 51.25
+    },
+    {
+      "text": "Every",
+      "start": 51.25,
+      "end": 51.541666666666664
+    },
+    {
+      "text": "sample,",
+      "start": 51.541666666666664,
+      "end": 51.958333333333336
+    },
+    {
+      "text": "positive.",
+      "start": 51.958333333333336,
+      "end": 52.5
+    },
+    {
+      "text": "Warning",
+      "start": 52.5,
+      "end": 52.833333333333336
+    },
+    {
+      "text": "signs",
+      "start": 52.833333333333336,
+      "end": 53.125
+    },
+    {
+      "text": "go",
+      "start": 53.125,
+      "end": 53.375
+    },
+    {
+      "text": "up.",
+      "start": 53.375,
+      "end": 53.791666666666664
+    },
+    {
+      "text": "The",
+      "start": 53.791666666666664,
+      "end": 54.083333333333336
+    },
+    {
+      "text": "soldiers",
+      "start": 54.083333333333336,
+      "end": 54.458333333333336
+    },
+    {
+      "text": "stay",
+      "start": 54.458333333333336,
+      "end": 54.75
+    },
+    {
+      "text": "away.",
+      "start": 54.75,
+      "end": 55.208333333333336
+    },
+    {
+      "text": "But",
+      "start": 55.208333333333336,
+      "end": 55.458333333333336
+    },
+    {
+      "text": "there's",
+      "start": 55.458333333333336,
+      "end": 55.791666666666664
+    },
+    {
+      "text": "a",
+      "start": 55.791666666666664,
+      "end": 56.041666666666664
+    },
+    {
+      "text": "problem.",
+      "start": 56.041666666666664,
+      "end": 56.541666666666664
+    },
+    {
+      "text": "Typhus",
+      "start": 56.541666666666664,
+      "end": 56.875
+    },
+    {
+      "text": "kills",
+      "start": 56.875,
+      "end": 57.166666666666664
+    },
+    {
+      "text": "people.",
+      "start": 57.166666666666664,
+      "end": 57.666666666666664
+    },
+    {
+      "text": "Here,",
+      "start": 57.666666666666664,
+      "end": 58.041666666666664
+    },
+    {
+      "text": "nobody",
+      "start": 58.041666666666664,
+      "end": 58.333333333333336
+    },
+    {
+      "text": "dies.",
+      "start": 58.333333333333336,
+      "end": 58.791666666666664
+    },
+    {
+      "text": "The",
+      "start": 58.791666666666664,
+      "end": 59.083333333333336
+    },
+    {
+      "text": "Germans",
+      "start": 59.083333333333336,
+      "end": 59.416666666666664
+    },
+    {
+      "text": "get",
+      "start": 59.416666666666664,
+      "end": 59.708333333333336
+    },
+    {
+      "text": "suspicious.",
+      "start": 59.708333333333336,
+      "end": 60.25
+    },
+    {
+      "text": "They",
+      "start": 60.25,
+      "end": 60.541666666666664
+    },
+    {
+      "text": "send",
+      "start": 60.541666666666664,
+      "end": 60.833333333333336
+    },
+    {
+      "text": "an",
+      "start": 60.833333333333336,
+      "end": 61.083333333333336
+    },
+    {
+      "text": "inspection",
+      "start": 61.083333333333336,
+      "end": 61.5
+    },
+    {
+      "text": "team.",
+      "start": 61.5,
+      "end": 61.958333333333336
+    },
+    {
+      "text": "So",
+      "start": 61.958333333333336,
+      "end": 62.208333333333336
+    },
+    {
+      "text": "Łazowski",
+      "start": 62.208333333333336,
+      "end": 62.583333333333336
+    },
+    {
+      "text": "throws",
+      "start": 62.583333333333336,
+      "end": 62.916666666666664
+    },
+    {
+      "text": "a",
+      "start": 62.916666666666664,
+      "end": 63.125
+    },
+    {
+      "text": "party.",
+      "start": 63.125,
+      "end": 63.625
+    },
+    {
+      "text": "Sausage.",
+      "start": 63.625,
+      "end": 64.125
+    },
+    {
+      "text": "Music.",
+      "start": 64.125,
+      "end": 64.58333333333333
+    },
+    {
+      "text": "A",
+      "start": 64.58333333333333,
+      "end": 64.83333333333333
+    },
+    {
+      "text": "lot",
+      "start": 64.83333333333333,
+      "end": 65.08333333333333
+    },
+    {
+      "text": "of",
+      "start": 65.08333333333333,
+      "end": 65.33333333333333
+    },
+    {
+      "text": "vodka.",
+      "start": 65.33333333333333,
+      "end": 65.83333333333333
+    },
+    {
+      "text": "\"Please,",
+      "start": 65.83333333333333,
+      "end": 66.20833333333333
+    },
+    {
+      "text": "gentlemen.",
+      "start": 66.20833333333333,
+      "end": 66.75
+    },
+    {
+      "text": "First,",
+      "start": 66.75,
+      "end": 67.125
+    },
+    {
+      "text": "we",
+      "start": 67.125,
+      "end": 67.41666666666667
+    },
+    {
+      "text": "eat.\"",
+      "start": 67.41666666666667,
+      "end": 67.83333333333333
+    },
+    {
+      "text": "The",
+      "start": 67.83333333333333,
+      "end": 68.125
+    },
+    {
+      "text": "senior",
+      "start": 68.125,
+      "end": 68.41666666666667
+    },
+    {
+      "text": "German",
+      "start": 68.41666666666667,
+      "end": 68.75
+    },
+    {
+      "text": "doctor",
+      "start": 68.75,
+      "end": 69.08333333333333
+    },
+    {
+      "text": "sits",
+      "start": 69.08333333333333,
+      "end": 69.375
+    },
+    {
+      "text": "down.",
+      "start": 69.375,
+      "end": 69.83333333333333
+    },
+    {
+      "text": "And",
+      "start": 69.83333333333333,
+      "end": 70.125
+    },
+    {
+      "text": "stays.",
+      "start": 70.125,
+      "end": 70.58333333333333
+    },
+    {
+      "text": "The",
+      "start": 70.58333333333333,
+      "end": 70.83333333333333
+    },
+    {
+      "text": "lice",
+      "start": 70.83333333333333,
+      "end": 71.125
+    },
+    {
+      "text": "can",
+      "start": 71.125,
+      "end": 71.41666666666667
+    },
+    {
+      "text": "wait.",
+      "start": 71.41666666666667,
+      "end": 71.875
+    },
+    {
+      "text": "He",
+      "start": 71.875,
+      "end": 72.125
+    },
+    {
+      "text": "sends",
+      "start": 72.125,
+      "end": 72.41666666666667
+    },
+    {
+      "text": "two",
+      "start": 72.41666666666667,
+      "end": 72.70833333333333
+    },
+    {
+      "text": "young",
+      "start": 72.70833333333333,
+      "end": 73.0
+    },
+    {
+      "text": "assistants",
+      "start": 73.0,
+      "end": 73.41666666666667
+    },
+    {
+      "text": "instead.",
+      "start": 73.41666666666667,
+      "end": 73.91666666666667
+    },
+    {
+      "text": "Łazowski",
+      "start": 73.91666666666667,
+      "end": 74.29166666666667
+    },
+    {
+      "text": "shows",
+      "start": 74.29166666666667,
+      "end": 74.58333333333333
+    },
+    {
+      "text": "them",
+      "start": 74.58333333333333,
+      "end": 74.875
+    },
+    {
+      "text": "the",
+      "start": 74.875,
+      "end": 75.16666666666667
+    },
+    {
+      "text": "worst",
+      "start": 75.16666666666667,
+      "end": 75.45833333333333
+    },
+    {
+      "text": "huts.",
+      "start": 75.45833333333333,
+      "end": 75.91666666666667
+    },
+    {
+      "text": "The",
+      "start": 75.91666666666667,
+      "end": 76.20833333333333
+    },
+    {
+      "text": "dirtiest",
+      "start": 76.20833333333333,
+      "end": 76.58333333333333
+    },
+    {
+      "text": "blankets.",
+      "start": 76.58333333333333,
+      "end": 77.08333333333333
+    },
+    {
+      "text": "The",
+      "start": 77.08333333333333,
+      "end": 77.375
+    },
+    {
+      "text": "loudest",
+      "start": 77.375,
+      "end": 77.70833333333333
+    },
+    {
+      "text": "coughs.",
+      "start": 77.70833333333333,
+      "end": 78.20833333333333
+    },
+    {
+      "text": "Needle",
+      "start": 78.20833333333333,
+      "end": 78.54166666666667
+    },
+    {
+      "text": "in.",
+      "start": 78.54166666666667,
+      "end": 78.95833333333333
+    },
+    {
+      "text": "Blood",
+      "start": 78.95833333333333,
+      "end": 79.25
+    },
+    {
+      "text": "out.",
+      "start": 79.25,
+      "end": 79.66666666666667
+    },
+    {
+      "text": "Back",
+      "start": 79.66666666666667,
+      "end": 79.95833333333333
+    },
+    {
+      "text": "to",
+      "start": 79.95833333333333,
+      "end": 80.25
+    },
+    {
+      "text": "the",
+      "start": 80.25,
+      "end": 80.5
+    },
+    {
+      "text": "car.",
+      "start": 80.5,
+      "end": 80.95833333333333
+    },
+    {
+      "text": "Every",
+      "start": 80.95833333333333,
+      "end": 81.25
+    },
+    {
+      "text": "test,",
+      "start": 81.25,
+      "end": 81.625
+    },
+    {
+      "text": "positive.",
+      "start": 81.625,
+      "end": 82.125
+    },
+    {
+      "text": "The",
+      "start": 82.125,
+      "end": 82.41666666666667
+    },
+    {
+      "text": "car",
+      "start": 82.41666666666667,
+      "end": 82.66666666666667
+    },
+    {
+      "text": "drives",
+      "start": 82.66666666666667,
+      "end": 83.0
+    },
+    {
+      "text": "away.",
+      "start": 83.0,
+      "end": 83.45833333333333
+    },
+    {
+      "text": "The",
+      "start": 83.45833333333333,
+      "end": 83.75
+    },
+    {
+      "text": "villages",
+      "start": 83.75,
+      "end": 84.08333333333333
+    },
+    {
+      "text": "are",
+      "start": 84.08333333333333,
+      "end": 84.375
+    },
+    {
+      "text": "safe.",
+      "start": 84.375,
+      "end": 84.83333333333333
+    },
+    {
+      "text": "Two",
+      "start": 84.83333333333333,
+      "end": 85.08333333333333
+    },
+    {
+      "text": "doctors",
+      "start": 85.08333333333333,
+      "end": 85.45833333333333
+    },
+    {
+      "text": "with",
+      "start": 85.45833333333333,
+      "end": 85.75
+    },
+    {
+      "text": "no",
+      "start": 85.75,
+      "end": 86.0
+    },
+    {
+      "text": "guns,",
+      "start": 86.0,
+      "end": 86.375
+    },
+    {
+      "text": "only",
+      "start": 86.375,
+      "end": 86.66666666666667
+    },
+    {
+      "text": "needles.",
+      "start": 86.66666666666667,
+      "end": 87.16666666666667
+    },
+    {
+      "text": "They",
+      "start": 87.16666666666667,
+      "end": 87.45833333333333
+    },
+    {
+      "text": "saved",
+      "start": 87.45833333333333,
+      "end": 87.75
+    },
+    {
+      "text": "eight",
+      "start": 87.75,
+      "end": 88.08333333333333
+    },
+    {
+      "text": "thousand",
+      "start": 88.08333333333333,
+      "end": 88.41666666666667
+    },
+    {
+      "text": "people",
+      "start": 88.41666666666667,
+      "end": 88.75
+    },
+    {
+      "text": "with",
+      "start": 88.75,
+      "end": 89.04166666666667
+    },
+    {
+      "text": "a",
+      "start": 89.04166666666667,
+      "end": 89.29166666666667
+    },
+    {
+      "text": "plague",
+      "start": 89.29166666666667,
+      "end": 89.625
+    },
+    {
+      "text": "that",
+      "start": 89.625,
+      "end": 89.91666666666667
+    },
+    {
+      "text": "never",
+      "start": 89.91666666666667,
+      "end": 90.20833333333333
+    },
+    {
+      "text": "killed",
+      "start": 90.20833333333333,
+      "end": 90.54166666666667
+    },
+    {
+      "text": "anyone.",
+      "start": 90.54166666666667,
+      "end": 91.33333333333333
+    }
+  ],
+  "faces": {},
+  "boxes": {}
+}
