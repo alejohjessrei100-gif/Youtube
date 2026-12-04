@@ -1,10 +1,22 @@
 import React from 'react';
-import {AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
-import {loadFont} from '@remotion/google-fonts/Nunito';
+import {AbsoluteFill, Audio, Sequence, continueRender, delayRender, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {Timeline} from './types';
 import {Shot} from './Shot';
 
-const {fontFamily} = loadFont('normal', {weights: ['900'], subsets: ['latin']});
+// Caption font ships with the engine (public/fonts), so renders never depend on Google Fonts being reachable.
+// latin + latin-ext (Polish and other accented names: Ł, ó, ś ...).
+const fontFamily = 'Nunito';
+const LATIN_EXT = 'U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF';
+if (typeof document !== 'undefined') {
+  const handle = delayRender('Loading Nunito font');
+  const faces = [
+    new FontFace(fontFamily, `url(${staticFile('fonts/nunito-900.woff2')}) format('woff2')`, {weight: '900'}),
+    new FontFace(fontFamily, `url(${staticFile('fonts/nunito-900-latin-ext.woff2')}) format('woff2')`, {weight: '900', unicodeRange: LATIN_EXT}),
+  ];
+  Promise.all(faces.map((f) => f.load()))
+    .then((loaded) => { loaded.forEach((f) => document.fonts.add(f)); continueRender(handle); })
+    .catch((e) => { console.error('font load failed', e); continueRender(handle); });
+}
 
 // One word at a time, instant swap, MASTER_BLUEPRINT §6.4.
 const Captions: React.FC<{tl: Timeline}> = ({tl}) => {
