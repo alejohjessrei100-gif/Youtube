@@ -690,7 +690,7 @@
               "exprs": [
                 {
                   "eyes": "E2",
-                  "mouth": "M9",
+                  "mouth": "M8",
                   "gaze": [
                     -0.5,
                     0
@@ -888,7 +888,7 @@
       ]
     },
     {
-      "energy": 1.0,
+      "energy": 0.5,
       "id": "S19",
       "start": 32.375,
       "end": 33.5833,
@@ -913,7 +913,7 @@
           "asset": "S19A_FULL",
           "kind": "full",
           "character": "C2",
-          "split": true,
+          "split": false,
           "faces": [
             {
               "face": 0,
@@ -952,11 +952,7 @@
               "zoom": 1.2
             }
           ],
-          "loops": [],
-          "base": [
-            0.6477,
-            0.9995
-          ]
+          "loops": []
         }
       ]
     },
@@ -1109,7 +1105,7 @@
               "keepBg": false,
               "matchFace": false,
               "matchBody": false,
-              "zoom": 1.15
+              "zoom": 1.0
             }
           ],
           "loops": [
@@ -2327,7 +2323,7 @@
               "exprs": [
                 {
                   "eyes": "E3",
-                  "mouth": "M5",
+                  "mouth": "M6",
                   "gaze": [
                     -0.5,
                     0
@@ -2513,7 +2509,7 @@
               "exprs": [
                 {
                   "eyes": "E6",
-                  "mouth": "M9",
+                  "mouth": "M8",
                   "gaze": [
                     1,
                     0
@@ -6930,18 +6926,6 @@
       0.238,
       0.1562,
       0.8806,
-      0.9995
-    ],
-    "S19A_FULL": [
-      0.3278,
-      0.1938,
-      0.9676,
-      0.9995
-    ],
-    "S19B_FULL": [
-      0.2352,
-      0.1953,
-      0.9667,
       0.9995
     ],
     "S22A_FULL": [

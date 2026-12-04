@@ -482,7 +482,7 @@
         {
          "w": 78,
          "eyes": "E2",
-         "mouth": "M9",
+         "mouth": "M8",
          "gaze": [
           -0.5,
           0
@@ -620,7 +620,7 @@
      "asset": "S19A_FULL",
      "kind": "full",
      "character": "C2",
-     "split": true,
+     "split": false,
      "faces": [
       {
        "face": 0,
@@ -751,8 +751,7 @@
       {
        "w": 116,
        "asset": "S22B_FULL",
-       "blur": true,
-       "zoom": 1.15
+       "blur": true
       }
      ],
      "loops": [
@@ -1652,7 +1651,7 @@
         {
          "w": 207,
          "eyes": "E3",
-         "mouth": "M5",
+         "mouth": "M6",
          "gaze": [
           -0.5,
           0
@@ -1795,7 +1794,7 @@
         {
          "w": 226,
          "eyes": "E6",
-         "mouth": "M9",
+         "mouth": "M8",
          "gaze": [
           1,
           0
