@@ -62,10 +62,4 @@
 
 ## Checks
 
-- warning: S10: dolly_face needs a main face on S10_FULL
-- warning: S11: frame_face needs a main face on S11A_FULL
-- warning: S18: dolly_face needs a main face on S18_FULL
-- warning: S22: frame_face needs a main face on S22A_FULL
-- warning: S35: dolly_face needs a main face on S35_FULL
-- warning: S42: frame_face needs a main face on S42A_FULL
 - warning: 10 sentence starts without a cut: Occupied, No, No, No, One, Then, Then, First,

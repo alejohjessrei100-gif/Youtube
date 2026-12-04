@@ -1,0 +1,8 @@
+# big media: originals live in Google Drive, the rest is rebuilt by the scripts
+*/06_images/
+*/07_layers/
+*/08_render/*.mp4
+*/08_render/storyboard/
+*/03_timing/*.wav
+*/02_voice/*.mp3
+*/02_voice/*.wav

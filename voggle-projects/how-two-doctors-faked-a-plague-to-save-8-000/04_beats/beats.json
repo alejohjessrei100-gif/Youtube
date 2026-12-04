@@ -1409,7 +1409,6 @@
      "asset": "S37_FULL",
      "kind": "full",
      "character": "C1",
-     "split": true,
      "faces": [
       {
        "face": 0,
@@ -1425,7 +1424,8 @@
         }
        ]
       }
-     ]
+     ],
+     "split": false
     }
    ],
    "dof": 3
@@ -1549,7 +1549,6 @@
      "asset": "S41_FULL",
      "kind": "full",
      "character": "C1",
-     "split": true,
      "faces": [
       {
        "face": 0,
@@ -1574,7 +1573,8 @@
         }
        ]
       }
-     ]
+     ],
+     "split": false
     }
    ],
    "dof": 3
@@ -1622,7 +1622,8 @@
        "blur": true,
        "zoom": 1.15
       }
-     ]
+     ],
+     "sway": 0.4
     }
    ],
    "dof": 3
@@ -1644,7 +1645,6 @@
      "asset": "S43_FULL",
      "kind": "full",
      "character": "C3",
-     "split": true,
      "faces": [
       {
        "face": 0,
@@ -1660,7 +1660,8 @@
         }
        ]
       }
-     ]
+     ],
+     "split": false
     }
    ],
    "dof": 3
@@ -1787,7 +1788,6 @@
     {
      "asset": "S47_FULL",
      "kind": "full",
-     "split": true,
      "faces": [
       {
        "face": 0,
@@ -1813,7 +1813,8 @@
         "w": 228
        }
       }
-     ]
+     ],
+     "split": false
     }
    ],
    "dof": 3
