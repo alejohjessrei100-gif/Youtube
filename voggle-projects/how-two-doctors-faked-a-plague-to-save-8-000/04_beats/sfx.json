@@ -34,14 +34,6 @@
    "db": -12
   },
   {
-   "id": "whip1",
-   "file": "whoosh.mp3",
-   "w": 45,
-   "dt": -0.15,
-   "dur": 1.8,
-   "db": -16
-  },
-  {
    "id": "town",
    "file": "church_bell.mp3",
    "w": 52,
@@ -72,14 +64,6 @@
    "dt": 0.15,
    "dur": 0.44,
    "db": -10
-  },
-  {
-   "id": "whip2",
-   "file": "whoosh.mp3",
-   "w": 92,
-   "dt": -0.15,
-   "dur": 1.8,
-   "db": -16
   },
   {
    "id": "positive1",
@@ -170,14 +154,6 @@
    "db": -18
   },
   {
-   "id": "whip3",
-   "file": "whoosh.mp3",
-   "w": 178,
-   "dt": -0.15,
-   "dur": 1.8,
-   "db": -16
-  },
-  {
    "id": "car_arrive",
    "file": "old_car.mp3",
    "w": 178,
@@ -248,6 +224,30 @@
    "dt": 0,
    "dur": 3.53,
    "db": -14
+  },
+  {
+   "id": "whip1",
+   "file": "whoosh.mp3",
+   "w": 45,
+   "dt": -0.15,
+   "dur": 1.8,
+   "db": -16
+  },
+  {
+   "id": "whip2",
+   "file": "whoosh.mp3",
+   "w": 92,
+   "dt": -0.15,
+   "dur": 1.8,
+   "db": -16
+  },
+  {
+   "id": "whip3",
+   "file": "whoosh.mp3",
+   "w": 178,
+   "dt": -0.15,
+   "dur": 1.8,
+   "db": -16
   }
  ]
 }
