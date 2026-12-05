@@ -256,7 +256,8 @@ def main():
         fdir0.mkdir(exist_ok=True)
         for i, b in enumerate(regen, 1):
             (fdir0 / f"regen_{i:02d}.txt").write_text(b.replace("IMAGE GENERATION TASK", "IMAGE REGENERATION TASK (replace earlier versions)"), encoding="utf-8")
-        print(f"regeneration: {len(sub)} images in {len(regen)} batch(es) -> {fdir0}")
+        (pdir / "REGENERATE_FOR_GEMINI.txt").write_text(single_file(regen, P.get("title", proj.name), regen=True), encoding="utf-8")
+        print(f"regeneration: {len(sub)} images in {len(regen)} batch(es) -> {fdir0}; one file: {pdir / 'REGENERATE_FOR_GEMINI.txt'}")
         # keep the full batch_NN.txt files and prompts.html as they are (they used to be replaced by the regen batch)
         return
     fdir = pdir / "flow"
@@ -266,7 +267,35 @@ def main():
     for i, b in enumerate(batches, 1):
         (fdir / f"batch_{i:02d}.txt").write_text(b, encoding="utf-8")
     (pdir / "prompts.html").write_text(html_sheet(P, order, batches), encoding="utf-8")
+    (pdir / "ALL_PROMPTS_FOR_GEMINI.txt").write_text(single_file(batches, P.get("title", proj.name)), encoding="utf-8")
     print(f"{len(order)} prompts -> {pdir / 'prompts.md'} | {len(batches)} Flow-agent batches -> {fdir}")
+
+
+def single_file(batches, title, regen=False):
+    """ALL prompts in ONE paste-ready file for Gemini / the Flow agent (the default way the user sends them)."""
+    sep = "=" * 60
+    items = []
+    for b in batches:
+        items.append(b.split(sep + "\n", 1)[1].strip("\n"))
+    body = "\n\n".join(items)
+    n = body.count("\nPrompt: ") + (1 if body.startswith("ID: ") and "Prompt: " in body else 0)
+    ids = [ln[4:].strip() for ln in body.splitlines() if ln.startswith("ID: ")]
+    head = [
+        ("IMAGE REGENERATION TASK (replace earlier versions)" if regen else "IMAGE GENERATION TASK") + f", project \"{title}\", {len(ids)} images in ONE list",
+        "",
+        "Please generate ALL the images below with the Nano Banana image model, one after another, in the order listed.",
+        "Rules:",
+        "1. Exactly ONE image per item, vertical 9:16, in the order listed. Do not skip, merge or reorder items.",
+        "2. NAME each image exactly with its ID (for example C1_REF). When it is downloaded, the file name must be <ID>.png. Do not rename, number or add words to the IDs.",
+        "3. Use each prompt word for word. Do not shorten it, change it or add text to the image.",
+        "4. \"Reference images\" are images generated EARLIER in this same list, found by their ID name. Give them to the model as reference images (ingredients) for that item, so the character, plane or place stays identical. The list is ordered so every reference exists before it is needed.",
+        "5. Items that ask for a green background must have a flat, pure chroma-key green background with nothing else on it.",
+        "6. If an item fails or breaks a rule (text in the image, extra people, wrong costume, symbols), regenerate it once. If it still fails, skip it and carry on.",
+        "7. When finished, reply with the list of IDs you created and the list of IDs you could not make.",
+        "",
+        sep,
+    ]
+    return "\n".join(head) + "\n\n" + body + "\n"
 
 
 FLOW_BATCH = 8
