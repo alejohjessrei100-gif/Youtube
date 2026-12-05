@@ -94,7 +94,7 @@ Lines marked *(speculation)* are framed as such in the narration.
 > And dinosaurs already know the fix. On islands in Cretaceous Europe, sauropods shrank to about the weight of a cow. Real fossils.
 
 [Close-up: a young, long-legged, fuzzy T. rex sprinting. Label: JUVENILE T. REX.]
-> T. rex has a fix too. Every T. rex started life small, long-legged and fast. *(speculation)* So here's our best guess: the cold just stops it from growing up.
+> T. rex has a fix too. Every T. rex started life small, long-legged and fast. So here's our best guess: the cold just stops it from growing up.
 
 [Morph: giant T. rex shrinks into a lean, feathered, horse-sized hunter. Music hit.]
 > The T. rex line doesn't die. It gets smaller, faster, and covered in feathers.
@@ -107,7 +107,7 @@ Lines marked *(speculation)* are framed as such in the narration.
 ## MID-VIDEO RESET (2:50–3:05)
 
 [Recap cards flip: asteroid whoosh / mud wallow / shrinking T. rex. Then a single primate hand on a tree branch, close-up.]
-> So far, every time the planet changed, the dinosaurs changed with it. Rock, fever, ice. But in the trees, a small mammal has been watching all of it. And it's about to come down.
+> So far, every time the planet changed, the dinosaurs changed with it. Volcanoes, fever, ice. But in the trees, a small mammal has been watching all of it. And it's about to come down.
 
 ---
 
@@ -122,8 +122,8 @@ Lines marked *(speculation)* are framed as such in the narration.
 [Fossil-dung card, grass blade circled.]
 > They were eating grass long before any of this. It's been found in fossilized dinosaur dung.
 
-[Stamp: NO COWS. NO HORSES. DUCK-BILLS. Record row 4.]
-> No cows. No horses. Duck-bills.
+[Stamp: NO COWS. NO HORSES. Record row 4.]
+> No cows. No horses. Something else is eating the grass now.
 
 [Tree canopy; the primate hand again, climbing down.]
 > And then something comes down from the trees.
@@ -141,8 +141,8 @@ Lines marked *(speculation)* are framed as such in the narration.
 [Fire on a stick; the predators back off.]
 > Fire works on feathers too.
 
-[A human leads a duck-bill calf on a rope. Label *(speculation)*.]
-> And when humans start farming, there's no wild cow to tame. There's a calm, grass-eating animal that lives in herds and lays eggs.
+[A human leads something on a rope; it stays just off-frame. Label *(speculation)*.]
+> And when humans start farming, there's no wild cow to tame. So they find something else.
 
 [Stamp: HUMANS. SURROUNDED. ADAPTING. Record row 5.]
 > Humans. Surrounded. Adapting.
@@ -157,8 +157,8 @@ Lines marked *(speculation)* are framed as such in the narration.
 [Airport radar screen with flock blips; label "DINO STRIKE RISK".]
 > Bird strikes are still a problem. Some of the birds are bigger.
 
-[Highway sign: yellow diamond with a duck-bill silhouette.]
-> On the highway, the crossing signs show a duck-bill.
+[Highway sign: yellow diamond, the silhouette on it is not a deer; car passes and blocks it.]
+> On the highway, the animal-crossing signs don't show deer.
 
 [Back to the farm from the cold open. The out-of-focus shape steps out: a duck-billed dinosaur, ear tag, googly eyes, chewing.]
 > And the animal on the farm, the one you guessed? It's a duck-bill. Bred for meat, for eggs and for mowing the grass.
@@ -177,7 +177,7 @@ Lines marked *(speculation)* are framed as such in the narration.
 ## Voiceover (paste into your TTS)
 
 ```
-There's an animal on almost every farm in America. It isn't a cow. At Denver's airport, there's a fence six meters high. It isn't for people. And T. rex is still alive. Just not the way you picture it. All of it comes from one night, sixty-six million years ago. A light rises over North America. Ten kilometers of rock. Bigger than Mount Everest. In our history, it hits Mexico and ends the age of dinosaurs. In this one, it keeps going. Same Earth. One change. Before we start, lock in your guess. What's on the farm? The morning after. T. rex is still here. Twelve meters long, and a bite that crushes bone the way a junkyard press crushes a car door. Underneath it, mammals. Most are the size of a rat. They've been stuck that way for a hundred million years. In India, volcanoes are pouring lava over an area bigger than France. Some scientists think the dinosaurs were already struggling. We'll take the harder case. They lose some species. They don't lose the planet. A small mammal checks outside. It sees a Triceratops. It goes back underground. Asteroid missed. Dinosaurs stay boss. Ten million years later, the planet starts to cook. Carbon floods the sky. The planet warms by around five degrees, fast. T. rex probably dumps heat the way birds do. Mouth open. Panting. Triceratops likely does what elephants do. Finds mud. Stays there. A sauropod stands in a river for six hours. Nobody asks why. Crocodiles move into the Arctic. That one actually happened. A global fever. Dinosaurs, unbothered. The next threat is slow. That's the problem. Thirty-four million years ago, Antarctica freezes over. That's real, in both timelines. Forests shrink. Food gets scarce. A sauropod needs hundreds of kilos of plants a day. In a shrinking forest, being huge stops being an advantage. And dinosaurs already know the fix. On islands in Cretaceous Europe, sauropods shrank to about the weight of a cow. Real fossils. T. rex has a fix too. Every T. rex started life small, long-legged and fast. So here's our best guess: the cold just stops it from growing up. The T. rex line doesn't die. It gets smaller, faster, and covered in feathers. The giants shrink. Nobody leaves. So far, every time the planet changed, the dinosaurs changed with it. Rock, fever, ice. But in the trees, a small mammal has been watching all of it. And it's about to come down. Twenty million years ago, grass takes over the continents. Grass is like sandpaper. It's loaded with silica that grinds teeth down. In our history, cows and horses won the grasslands. Here, they never get the chance. Duck-billed dinosaurs already have hundreds of teeth packed into one grinding surface, replaced for life. They were eating grass long before any of this. It's been found in fossilized dinosaur dung. No cows. No horses. Duck-bills. And then something comes down from the trees. Here's the honest part. With dinosaurs everywhere, many scientists doubt big apes would ever evolve. We're taking the version where they do. Otherwise this is a very quiet video. Early humans walk onto plains already owned by feathered predators the size of a person. So they stay close to the trees. Longer than we did. Fire works on feathers too. And when humans start farming, there's no wild cow to tame. There's a calm, grass-eating animal that lives in herds and lays eggs. Humans. Surrounded. Adapting. You're on the shuttle at Denver's airport. Remember the six-meter fence? This is who it's for. Bird strikes are still a problem. Some of the birds are bigger. On the highway, the crossing signs show a duck-bill. And the animal on the farm, the one you guessed? It's a duck-bill. Bred for meat, for eggs and for mowing the grass. Six a.m. in Nebraska. The school bus waits for the herd to cross. Nobody on it looks up.
+There's an animal on almost every farm in America. It isn't a cow. At Denver's airport, there's a fence six meters high. It isn't for people. And T. rex is still alive. Just not the way you picture it. All of it comes from one night, sixty-six million years ago. A light rises over North America. Ten kilometers of rock. Bigger than Mount Everest. In our history, it hits Mexico and ends the age of dinosaurs. In this one, it keeps going. Same Earth. One change. Before we start, lock in your guess. What's on the farm? The morning after. T. rex is still here. Twelve meters long, and a bite that crushes bone the way a junkyard press crushes a car door. Underneath it, mammals. Most are the size of a rat. They've been stuck that way for a hundred million years. In India, volcanoes are pouring lava over an area bigger than France. Some scientists think the dinosaurs were already struggling. We'll take the harder case. They lose some species. They don't lose the planet. A small mammal checks outside. It sees a Triceratops. It goes back underground. Asteroid missed. Dinosaurs stay boss. Ten million years later, the planet starts to cook. Carbon floods the sky. The planet warms by around five degrees, fast. T. rex probably dumps heat the way birds do. Mouth open. Panting. Triceratops likely does what elephants do. Finds mud. Stays there. A sauropod stands in a river for six hours. Nobody asks why. Crocodiles move into the Arctic. That one actually happened. A global fever. Dinosaurs, unbothered. The next threat is slow. That's the problem. Thirty-four million years ago, Antarctica freezes over. That's real, in both timelines. Forests shrink. Food gets scarce. A sauropod needs hundreds of kilos of plants a day. In a shrinking forest, being huge stops being an advantage. And dinosaurs already know the fix. On islands in Cretaceous Europe, sauropods shrank to about the weight of a cow. Real fossils. T. rex has a fix too. Every T. rex started life small, long-legged and fast. So here's our best guess: the cold just stops it from growing up. The T. rex line doesn't die. It gets smaller, faster, and covered in feathers. The giants shrink. Nobody leaves. So far, every time the planet changed, the dinosaurs changed with it. Volcanoes, fever, ice. But in the trees, a small mammal has been watching all of it. And it's about to come down. Twenty million years ago, grass takes over the continents. Grass is like sandpaper. It's loaded with silica that grinds teeth down. In our history, cows and horses won the grasslands. Here, they never get the chance. Duck-billed dinosaurs already have hundreds of teeth packed into one grinding surface, replaced for life. They were eating grass long before any of this. It's been found in fossilized dinosaur dung. No cows. No horses. Something else is eating the grass now. And then something comes down from the trees. Here's the honest part. With dinosaurs everywhere, many scientists doubt big apes would ever evolve. We're taking the version where they do. Otherwise this is a very quiet video. Early humans walk onto plains already owned by feathered predators the size of a person. So they stay close to the trees. Longer than we did. Fire works on feathers too. And when humans start farming, there's no wild cow to tame. So they find something else. Humans. Surrounded. Adapting. You're on the shuttle at Denver's airport. Remember the six-meter fence? This is who it's for. Bird strikes are still a problem. Some of the birds are bigger. On the highway, the animal-crossing signs don't show deer. And the animal on the farm, the one you guessed? It's a duck-bill. Bred for meat, for eggs and for mowing the grass. Six a.m. in Nebraska. The school bus waits for the herd to cross. Nobody on it looks up.
 ```
 
 ## Facts to verify before recording
