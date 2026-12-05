@@ -8,3 +8,8 @@ __pycache__/
 proj_asteroid/work/
 proj_asteroid/render.log
 proj_asteroid/*.mp4
+proj_predino/vo_mp3/
+proj_predino/transcribe.log
+proj_predino/work/
+proj_predino/render.log
+proj_predino/*_1080p.mp4

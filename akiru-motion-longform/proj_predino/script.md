@@ -3,18 +3,18 @@
 Format: channel rules v5 gauntlet. 7 creatures, only one survives, Record to Beat, halfway scoreboard after Run 4.
 Length: 2711 words, about 15.5 min at our voice pace. Second person throughout; the comment prompt is only in the last 10 s.
 
-## Chapter map (estimated times)
+## Chapter map (real times from the recorded voiceover, 16:25)
 | Time | Chapter | Clock stop | Record after |
 |---|---|---|---|
 | 0:00 | Cold open: the thermal camera over a Texas ranch, then the rules | | |
-| 0:43 | 1. Dimetrodon (Texas red beds) | 5 months: a helicopter hog hunt | Dimetrodon 5 mo |
-| 2:56 | 2. Diplocaulus (Texas stock pond) | 3 weeks: chytrid fungus | Dimetrodon 5 mo |
-| 5:02 | 3. Weigeltisaurus (Lower Saxony, Germany) | 11 days: a glass bus stop | Dimetrodon 5 mo |
-| 6:58 | 4. Scutosaurus (Northern Dvina, Arkhangelsk) | 3 months: a winter ice road | Dimetrodon 5 mo |
-| 8:56 | Halfway scoreboard | | |
-| 9:11 | 5. Inostrancevia (same riverbank) | 2 months: a dashcam on the M8 | Dimetrodon 5 mo |
-| 11:11 | 6. Helicoprion (Idaho, so the Oregon coast) | 8 months: orcas | Helicoprion 8 mo |
-| 13:17 | 7. Lystrosaurus (Karoo, South Africa) | still alive | Lystrosaurus |
+| 0:50 | 1. Dimetrodon (Texas red beds) | 5 months: a helicopter hog hunt | Dimetrodon 5 mo |
+| 3:15 | 2. Diplocaulus (Texas stock pond) | 3 weeks: chytrid fungus | Dimetrodon 5 mo |
+| 5:29 | 3. Weigeltisaurus (Lower Saxony, Germany) | 11 days: a glass bus stop | Dimetrodon 5 mo |
+| 7:36 | 4. Scutosaurus (Northern Dvina, Arkhangelsk) | 3 months: a winter ice road | Dimetrodon 5 mo |
+| 9:35 | Halfway scoreboard | | |
+| 9:55 | 5. Inostrancevia (same riverbank) | 2 months: a dashcam on the M8 | Dimetrodon 5 mo |
+| 11:54 | 6. Helicoprion (Idaho, so the Oregon coast) | 8 months: orcas | Helicoprion 8 mo |
+| 14:04 | 7. Lystrosaurus (Karoo, South Africa) | still alive | Lystrosaurus |
 
 Each run follows the 6 beats: dig-site drop, "So that's the plan: be a ___", false hope, modern twist, clock stop, bridge.
 
