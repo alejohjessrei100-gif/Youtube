@@ -456,8 +456,24 @@ def hud_fight(t, seg):
     d.rounded_rectangle([x0, y0, x1, y1], radius=8 * SS, outline=(230, 230, 230), width=2 * SS)
     return im
 
+def hud_era(t, seg):
+    """Timeline HUD: a label (e.g. THIS TIMELINE), the year counting between keys (negative = BC) and a status line."""
+    y = lerp_keys(seg['keys'], t)[0]
+    status = ''
+    for a, s in seg.get('status', []):
+        if t >= a: status = s
+    w, h = 450 * SS, 128 * SS
+    im = Image.new('RGBA', (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle([4 * SS, 4 * SS, w - 4 * SS, h - 4 * SS], radius=22 * SS, fill=(14, 18, 24, 235), outline=(80, 110, 150), width=4 * SS)
+    d.text((28 * SS, 14 * SS), seg.get('name', 'THIS TIMELINE'), font=F(22, True), fill=(150, 200, 255))
+    txt = f'{int(round(-y)):,} BC' if y < 0 else f'{int(round(y))} AD'
+    d.text((28 * SS, 44 * SS), txt, font=F(44 if len(txt) < 13 else 38, True), fill=(240, 244, 248))
+    d.text((28 * SS, 96 * SS), status, font=F(21, True), fill=(255, 205, 60))
+    return im
+
 def hud_sprite(t, seg):
     if seg.get('mode') == 'fight': return hud_fight(t, seg)
+    if seg.get('mode') == 'era': return hud_era(t, seg)
     m = lerp_keys(seg['keys'], t)[0]
     d_, hh, mm = int(m // 1440), int((m % 1440) // 60), int(m % 60)
     red = t >= seg.get('red_at', 1e9)

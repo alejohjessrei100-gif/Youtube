@@ -1,0 +1,4192 @@
+{
+ "meta": {
+  "title": "What If the Asteroid Missed?",
+  "voiceover": "voiceover.mp3",
+  "workdir": "work",
+  "bubbles": [
+   0,
+   0
+  ],
+  "title_lines": [],
+  "title_end": 0.1,
+  "auto_pops": true,
+  "ambience": 0.0,
+  "sfx_gain": 0.45
+ },
+ "backgrounds": {
+  "farm_dawn": "img/bg_farm_dawn.jpg",
+  "denver_fence": "img/bg_denver_fence.jpg",
+  "fog_forest": "img/bg_fog_forest.jpg",
+  "cretaceous_night": "img/bg_cretaceous_night.jpg",
+  "lava_india": "img/bg_lava_india.jpg",
+  "hot_swamp": "img/bg_hot_swamp.jpg",
+  "river_jungle": "img/bg_river_jungle.jpg",
+  "mud_wallow": "img/bg_mud_wallow.jpg",
+  "arctic_eocene": "img/bg_arctic_eocene.jpg",
+  "freeze": "img/bg_freeze.jpg",
+  "island_coast": "img/bg_island_coast.jpg",
+  "canopy": "img/bg_canopy.jpg",
+  "grassland": "img/bg_grassland.jpg",
+  "grass_edge": "img/bg_grass_edge.jpg",
+  "shuttle_window": "img/bg_shuttle_window.jpg",
+  "highway_sign": "img/bg_highway_sign.jpg",
+  "nebraska_bus": "img/bg_nebraska_bus.jpg",
+  "cretaceous": "img/bg_cretaceous.jpg"
+ },
+ "cutouts": {
+  "trex_side": {
+   "src": "img/trex_side.jpg",
+   "eyes": [
+    [
+     107,
+     52,
+     15,
+     -0.45,
+     0.05
+    ]
+   ]
+  },
+  "trex_roar": {
+   "src": "img/trex_roar.jpg",
+   "eyes": [
+    [
+     710,
+     85,
+     16,
+     0.45,
+     -0.1
+    ]
+   ]
+  },
+  "asteroid": {
+   "src": "img/asteroid.jpg",
+   "eyes": []
+  },
+  "big_bird": {
+   "src": "img/big_bird.jpg",
+   "eyes": [
+    [
+     720,
+     330,
+     12,
+     0.5,
+     0.1
+    ]
+   ]
+  },
+  "crocodile": {
+   "src": "img/crocodile.jpg",
+   "eyes": [
+    [
+     775,
+     55,
+     9,
+     0.5,
+     0.0
+    ]
+   ]
+  },
+  "duckbill": {
+   "src": "img/duckbill.jpg",
+   "eyes": [
+    [
+     813,
+     53,
+     10,
+     0.5,
+     0.1
+    ]
+   ]
+  },
+  "duckbill_farm": {
+   "src": "img/duckbill_farm.jpg",
+   "eyes": [
+    [
+     180,
+     113,
+     12,
+     -0.5,
+     0.1
+    ]
+   ]
+  },
+  "duckbill_herd": {
+   "src": "img/duckbill_herd.jpg",
+   "eyes": [
+    [
+     908,
+     42,
+     6,
+     0.5,
+     0.0
+    ],
+    [
+     742,
+     37,
+     6,
+     0.5,
+     0.0
+    ],
+    [
+     583,
+     30,
+     6,
+     0.5,
+     0.0
+    ]
+   ]
+  },
+  "early_humans": {
+   "src": "img/early_humans.jpg",
+   "eyes": []
+  },
+  "mammal": {
+   "src": "img/mammal.jpg",
+   "eyes": [
+    [
+     180,
+     178,
+     18,
+     -0.2,
+     0.0
+    ],
+    [
+     37,
+     162,
+     12,
+     -0.3,
+     0.0
+    ]
+   ]
+  },
+  "mammal_burrow": {
+   "src": "img/mammal_burrow.jpg",
+   "eyes": [
+    [
+     408,
+     287,
+     16,
+     0.0,
+     -0.4
+    ],
+    [
+     547,
+     287,
+     16,
+     0.0,
+     -0.4
+    ]
+   ]
+  },
+  "primate_branch": {
+   "src": "img/primate_branch.jpg",
+   "eyes": [
+    [
+     437,
+     120,
+     18,
+     0.3,
+     0.1
+    ],
+    [
+     513,
+     120,
+     18,
+     0.3,
+     0.1
+    ]
+   ]
+  },
+  "raptor_descendant": {
+   "src": "img/raptor_descendant.jpg",
+   "eyes": [
+    [
+     112,
+     32,
+     10,
+     -0.5,
+     0.0
+    ]
+   ]
+  },
+  "sauropod": {
+   "src": "img/sauropod.jpg",
+   "eyes": [
+    [
+     917,
+     37,
+     9,
+     0.5,
+     0.1
+    ]
+   ]
+  },
+  "sauropod_dwarf": {
+   "src": "img/sauropod_dwarf.jpg",
+   "eyes": [
+    [
+     80,
+     20,
+     10,
+     -0.5,
+     0.1
+    ]
+   ]
+  },
+  "sauropod_water": {
+   "src": "img/sauropod_water.jpg",
+   "eyes": [
+    [
+     920,
+     30,
+     9,
+     0.5,
+     0.1
+    ]
+   ]
+  },
+  "trex_feathered": {
+   "src": "img/trex_feathered.jpg",
+   "eyes": [
+    [
+     127,
+     37,
+     11,
+     -0.5,
+     0.1
+    ]
+   ]
+  },
+  "trex_feathered_snow": {
+   "src": "img/trex_feathered_snow.jpg",
+   "eyes": [
+    [
+     130,
+     37,
+     11,
+     -0.3,
+     0.2
+    ]
+   ]
+  },
+  "trex_juvenile": {
+   "src": "img/trex_juvenile.jpg",
+   "eyes": [
+    [
+     817,
+     37,
+     10,
+     0.5,
+     0.0
+    ]
+   ]
+  },
+  "trex_panting": {
+   "src": "img/trex_panting.jpg",
+   "eyes": [
+    [
+     717,
+     58,
+     14,
+     0.3,
+     0.1
+    ]
+   ]
+  },
+  "triceratops": {
+   "src": "img/triceratops.jpg",
+   "eyes": [
+    [
+     745,
+     262,
+     12,
+     0.4,
+     0.2
+    ]
+   ]
+  },
+  "triceratops_mud": {
+   "src": "img/triceratops_mud.jpg",
+   "eyes": [
+    [
+     363,
+     287,
+     14,
+     -0.3,
+     0.1
+    ]
+   ]
+  },
+  "trex_side_f": {
+   "flip_of": "trex_side"
+  },
+  "trex_feathered_f": {
+   "flip_of": "trex_feathered"
+  },
+  "raptor_descendant_f": {
+   "flip_of": "raptor_descendant"
+  },
+  "rex_side": {
+   "src": "img/trex_side.jpg",
+   "eyes": [
+    [
+     107,
+     52,
+     15,
+     -0.45,
+     0.05
+    ]
+   ]
+  }
+ },
+ "bg": [
+  {
+   "t0": 0,
+   "key": "farm_dawn",
+   "style": "push",
+   "xf": 0,
+   "z0": 1.02,
+   "z1": 1.14,
+   "t1": 4.89
+  },
+  {
+   "t0": 4.89,
+   "key": "denver_fence",
+   "style": "push",
+   "xf": 0,
+   "t1": 9.89
+  },
+  {
+   "t0": 9.89,
+   "key": "fog_forest",
+   "style": "push",
+   "xf": 0,
+   "z0": 1.05,
+   "z1": 1.15,
+   "t1": 18.57
+  },
+  {
+   "t0": 18.57,
+   "key": "cretaceous_night",
+   "style": "push",
+   "xf": 0,
+   "z0": 1.0,
+   "z1": 1.1,
+   "t1": 21.03
+  },
+  {
+   "t0": 21.03,
+   "key": "cretaceous_night",
+   "style": "punch",
+   "xf": 0,
+   "t1": 28.51
+  },
+  {
+   "t0": 28.51,
+   "key": "cretaceous_night",
+   "style": "still",
+   "xf": 0,
+   "t1": 30.89,
+   "z0": 1.02,
+   "z1": 1.06
+  },
+  {
+   "t0": 30.89,
+   "key": "cretaceous_night",
+   "style": "punch",
+   "xf": 0,
+   "t1": 36.89
+  },
+  {
+   "t0": 36.89,
+   "key": "cretaceous",
+   "style": "push",
+   "xf": 0,
+   "t1": 45.85
+  },
+  {
+   "t0": 45.85,
+   "key": "cretaceous",
+   "style": "punch",
+   "xf": 0,
+   "t1": 49.29
+  },
+  {
+   "t0": 49.29,
+   "key": "cretaceous",
+   "style": "pull",
+   "xf": 0,
+   "t1": 52.45
+  },
+  {
+   "t0": 52.45,
+   "key": "lava_india",
+   "style": "push",
+   "xf": 0,
+   "t1": 62.09
+  },
+  {
+   "t0": 62.09,
+   "key": "cretaceous",
+   "style": "still",
+   "xf": 0,
+   "t1": 65.21,
+   "z0": 1.02,
+   "z1": 1.06
+  },
+  {
+   "t0": 65.21,
+   "key": "cretaceous",
+   "style": "punch",
+   "xf": 0,
+   "t1": 77.45
+  },
+  {
+   "t0": 77.45,
+   "key": "hot_swamp",
+   "style": "push",
+   "xf": 0,
+   "t1": 82.59
+  },
+  {
+   "t0": 82.59,
+   "key": "hot_swamp",
+   "style": "punch",
+   "xf": 0,
+   "t1": 87.21
+  },
+  {
+   "t0": 87.21,
+   "key": "mud_wallow",
+   "style": "push",
+   "xf": 0,
+   "t1": 91.77
+  },
+  {
+   "t0": 91.77,
+   "key": "river_jungle",
+   "style": "push",
+   "xf": 0,
+   "t1": 96.43
+  },
+  {
+   "t0": 96.43,
+   "key": "arctic_eocene",
+   "style": "push",
+   "xf": 0,
+   "t1": 103.41
+  },
+  {
+   "t0": 103.41,
+   "key": "freeze",
+   "style": "still",
+   "xf": 0,
+   "t1": 110.09,
+   "z0": 1.02,
+   "z1": 1.06
+  },
+  {
+   "t0": 110.09,
+   "key": "freeze",
+   "style": "push",
+   "xf": 0,
+   "t1": 115.11
+  },
+  {
+   "t0": 115.11,
+   "key": "freeze",
+   "style": "still",
+   "xf": 0,
+   "t1": 118.33,
+   "z0": 1.02,
+   "z1": 1.06
+  },
+  {
+   "t0": 118.33,
+   "key": "freeze",
+   "style": "punch",
+   "xf": 0,
+   "t1": 122.13
+  },
+  {
+   "t0": 122.13,
+   "key": "island_coast",
+   "style": "push",
+   "xf": 0,
+   "t1": 136.17
+  },
+  {
+   "t0": 136.17,
+   "key": "freeze",
+   "style": "still",
+   "xf": 0,
+   "t1": 140.01,
+   "z0": 1.02,
+   "z1": 1.06
+  },
+  {
+   "t0": 140.01,
+   "key": "freeze",
+   "style": "push",
+   "xf": 0,
+   "t1": 155.07
+  },
+  {
+   "t0": 155.07,
+   "key": "canopy",
+   "style": "push",
+   "xf": 0,
+   "t1": 156.92
+  },
+  {
+   "t0": 156.92,
+   "key": "canopy",
+   "style": "punch",
+   "xf": 0,
+   "t1": 163.91
+  },
+  {
+   "t0": 163.91,
+   "key": "grassland",
+   "style": "push",
+   "xf": 0,
+   "t1": 165.79
+  },
+  {
+   "t0": 165.79,
+   "key": "grassland",
+   "style": "punch",
+   "xf": 0,
+   "t1": 174.45
+  },
+  {
+   "t0": 174.45,
+   "key": "grassland",
+   "style": "still",
+   "xf": 0,
+   "t1": 179.45,
+   "z0": 1.02,
+   "z1": 1.06
+  },
+  {
+   "t0": 179.45,
+   "key": "grassland",
+   "style": "punch",
+   "xf": 0,
+   "t1": 188.73
+  },
+  {
+   "t0": 188.73,
+   "key": "grassland",
+   "style": "push",
+   "xf": 0,
+   "t1": 191.41
+  },
+  {
+   "t0": 191.41,
+   "key": "canopy",
+   "style": "punch",
+   "xf": 0,
+   "t1": 205.51
+  },
+  {
+   "t0": 205.51,
+   "key": "grass_edge",
+   "style": "push",
+   "xf": 0,
+   "t1": 210.73
+  },
+  {
+   "t0": 210.73,
+   "key": "grass_edge",
+   "style": "punch",
+   "xf": 0,
+   "t1": 213.81
+  },
+  {
+   "t0": 213.81,
+   "key": "grass_edge",
+   "style": "pull",
+   "xf": 0,
+   "t1": 216.71
+  },
+  {
+   "t0": 216.71,
+   "key": "farm_dawn",
+   "style": "push",
+   "xf": 0,
+   "t1": 219.87
+  },
+  {
+   "t0": 219.87,
+   "key": "farm_dawn",
+   "style": "punch",
+   "xf": 0,
+   "t1": 225.13
+  },
+  {
+   "t0": 225.13,
+   "key": "shuttle_window",
+   "style": "push",
+   "xf": 0,
+   "t1": 227.65
+  },
+  {
+   "t0": 227.65,
+   "key": "denver_fence",
+   "style": "push",
+   "xf": 0,
+   "t1": 230.91
+  },
+  {
+   "t0": 230.91,
+   "key": "denver_fence",
+   "style": "panl",
+   "xf": 0,
+   "t1": 234.83
+  },
+  {
+   "t0": 234.83,
+   "key": "highway_sign",
+   "style": "push",
+   "xf": 0,
+   "t1": 238.47
+  },
+  {
+   "t0": 238.47,
+   "key": "farm_dawn",
+   "style": "push",
+   "xf": 0,
+   "t1": 242.51
+  },
+  {
+   "t0": 242.51,
+   "key": "farm_dawn",
+   "style": "punch",
+   "xf": 0,
+   "t1": 246.07
+  },
+  {
+   "t0": 246.07,
+   "key": "nebraska_bus",
+   "style": "push",
+   "xf": 0,
+   "z0": 1.0,
+   "z1": 1.08,
+   "t1": 252.19
+  }
+ ],
+ "dark": [
+  [
+   0,
+   0.0
+  ],
+  [
+   9.89,
+   0.0
+  ],
+  [
+   10.14,
+   0.35
+  ],
+  [
+   14.1,
+   0.35
+  ],
+  [
+   14.3,
+   0.0
+  ],
+  [
+   251.59,
+   0.0
+  ],
+  [
+   252.19,
+   1.0
+  ]
+ ],
+ "hud": [
+  {
+   "mode": "era",
+   "name": "THIS TIMELINE",
+   "in": 30.94,
+   "out": 251.88,
+   "keys": [
+    [
+     30.94,
+     -66000000.0
+    ],
+    [
+     74.08,
+     -66000000.0
+    ],
+    [
+     75.28,
+     -56000000.0
+    ],
+    [
+     107.02,
+     -56000000.0
+    ],
+    [
+     108.22,
+     -34000000.0
+    ],
+    [
+     160.86,
+     -34000000.0
+    ],
+    [
+     162.06,
+     -20000000.0
+    ],
+    [
+     205.56,
+     -20000000.0
+    ],
+    [
+     206.76,
+     -300000
+    ],
+    [
+     224.98,
+     -300000
+    ],
+    [
+     226.18,
+     2026
+    ],
+    [
+     253.19,
+     2026
+    ]
+   ],
+   "status": [
+    [
+     30.94,
+     "ASTEROID: MISSED"
+    ],
+    [
+     75.28,
+     "GLOBAL FEVER"
+    ],
+    [
+     108.22,
+     "THE BIG FREEZE"
+    ],
+    [
+     162.06,
+     "GRASS TAKES OVER"
+    ],
+    [
+     206.76,
+     "HUMANS ARRIVE"
+    ],
+    [
+     226.18,
+     "TODAY"
+    ]
+   ]
+  }
+ ],
+ "items": [
+  {
+   "k": "icon",
+   "t0": 0.4,
+   "t1": 4.89,
+   "x": 1180,
+   "y": 520,
+   "name": "qmark",
+   "size": 170
+  },
+  {
+   "k": "label",
+   "t0": 0.2,
+   "t1": 4.89,
+   "x": 620,
+   "y": 260,
+   "text": "EVERY FARM IN AMERICA",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0,
+   "nopop": true
+  },
+  {
+   "k": "stamp",
+   "t0": 3.66,
+   "t1": 4.89,
+   "x": 620,
+   "y": 430,
+   "text": "NOT A COW",
+   "size": 80,
+   "stamp": true,
+   "srot": -6,
+   "color": [
+    235,
+    70,
+    70
+   ],
+   "sfx": "stamp"
+  },
+  {
+   "k": "label",
+   "t0": 5.04,
+   "t1": 8.65,
+   "x": 520,
+   "y": 230,
+   "text": "DENVER AIRPORT",
+   "bg": [
+    130,
+    210,
+    255
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0
+  },
+  {
+   "k": "counter",
+   "t0": 6.7,
+   "t1": 9.89,
+   "x": 1350,
+   "y": 420,
+   "from": 0,
+   "to": 6,
+   "dur": 0.7,
+   "suffix": " M FENCE",
+   "fill": [
+    255,
+    205,
+    60
+   ],
+   "size": 110
+  },
+  {
+   "k": "stamp",
+   "t0": 8.8,
+   "t1": 9.89,
+   "x": 1350,
+   "y": 640,
+   "text": "NOT FOR PEOPLE",
+   "size": 70,
+   "stamp": true,
+   "srot": 5,
+   "color": [
+    235,
+    70,
+    70
+   ],
+   "sfx": "stamp"
+  },
+  {
+   "k": "label",
+   "t0": 10.14,
+   "t1": 14.25,
+   "x": 560,
+   "y": 250,
+   "text": "T. REX: STILL ALIVE",
+   "bg": [
+    150,
+    225,
+    130
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 12.46,
+   "t1": 14.25,
+   "x": 560,
+   "y": 380,
+   "text": "...NOT HOW YOU PICTURE IT",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 44,
+   "rot": 0
+  },
+  {
+   "k": "big",
+   "t0": 14.45,
+   "t1": 18.57,
+   "x": 960,
+   "y": 470,
+   "text": "ONE NIGHT",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "size": 150,
+   "stamp": true
+  },
+  {
+   "k": "label",
+   "t0": 14.9,
+   "t1": 18.57,
+   "x": 960,
+   "y": 660,
+   "text": "66,000,000 YEARS AGO",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 60,
+   "rot": 0
+  },
+  {
+   "k": "big",
+   "t0": 21.08,
+   "t1": 24.59,
+   "x": 560,
+   "y": 300,
+   "text": "10 KM OF ROCK",
+   "fill": [
+    255,
+    150,
+    90
+   ],
+   "size": 100,
+   "stamp": true
+  },
+  {
+   "k": "label",
+   "t0": 22.94,
+   "t1": 24.59,
+   "x": 560,
+   "y": 470,
+   "text": "BIGGER THAN MOUNT EVEREST",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 48,
+   "rot": 0
+  },
+  {
+   "k": "regionmap",
+   "t0": 24.64,
+   "t1": 28.51,
+   "x": 760,
+   "y": 560,
+   "bbox": [
+    12,
+    32,
+    -105,
+    -78
+   ],
+   "place": "OUR HISTORY \u00b7 CHICXULUB",
+   "w": 820,
+   "pins": [
+    {
+     "lat": 21.3,
+     "lon": -89.5,
+     "label": "IMPACT",
+     "t": 0.4
+    }
+   ]
+  },
+  {
+   "k": "stamp",
+   "t0": 26.5,
+   "t1": 28.51,
+   "x": 1590,
+   "y": 830,
+   "text": "DINOSAURS:\nGONE",
+   "size": 54,
+   "stamp": true,
+   "srot": -6,
+   "color": [
+    235,
+    70,
+    70
+   ],
+   "sfx": "stamp"
+  },
+  {
+   "k": "label",
+   "t0": 29.06,
+   "t1": 30.89,
+   "x": 1350,
+   "y": 300,
+   "text": "IT MISSES",
+   "bg": [
+    150,
+    225,
+    130
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 70,
+   "rot": 0,
+   "icon": "check"
+  },
+  {
+   "k": "big",
+   "t0": 30.99,
+   "t1": 33.03,
+   "x": 960,
+   "y": 400,
+   "text": "SAME EARTH",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "size": 130,
+   "stamp": false
+  },
+  {
+   "k": "big",
+   "t0": 31.82,
+   "t1": 33.03,
+   "x": 960,
+   "y": 600,
+   "text": "ONE CHANGE",
+   "fill": [
+    255,
+    205,
+    60
+   ],
+   "size": 130,
+   "stamp": true
+  },
+  {
+   "k": "bubble",
+   "t0": 33.28,
+   "t1": 36.89,
+   "x": 960,
+   "y": 520,
+   "text": "MY GUESS: ______"
+  },
+  {
+   "k": "label",
+   "t0": 35.54,
+   "t1": 36.89,
+   "x": 960,
+   "y": 800,
+   "text": "WHAT'S ON THE FARM?",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 64,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 33.68,
+   "t1": 36.89,
+   "x": 960,
+   "y": 260,
+   "text": "COMMENT NOW",
+   "bg": [
+    235,
+    70,
+    70
+   ],
+   "fg": [
+    255,
+    255,
+    255
+   ],
+   "size": 48,
+   "rot": 0,
+   "nopop": true
+  },
+  {
+   "k": "label",
+   "t0": 37.04,
+   "t1": 40.21,
+   "x": 520,
+   "y": 230,
+   "text": "THE MORNING AFTER",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 37.84,
+   "t1": 40.21,
+   "x": 520,
+   "y": 360,
+   "text": "T. REX: STILL HERE",
+   "bg": [
+    150,
+    225,
+    130
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0,
+   "icon": "check"
+  },
+  {
+   "k": "prop",
+   "t0": 41.28,
+   "t1": 45.85,
+   "x": 1350,
+   "y": 640,
+   "name": "car",
+   "size": 520
+  },
+  {
+   "k": "big",
+   "t0": 44.99,
+   "t1": 45.85,
+   "x": 1350,
+   "y": 330,
+   "text": "CRUSH!",
+   "fill": [
+    235,
+    70,
+    70
+   ],
+   "size": 130,
+   "stamp": true,
+   "rot": -6
+  },
+  {
+   "k": "label",
+   "t0": 46.3,
+   "t1": 52.45,
+   "x": 520,
+   "y": 230,
+   "text": "MAMMALS",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 70,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 48.22,
+   "t1": 52.45,
+   "x": 520,
+   "y": 380,
+   "text": "RAT-SIZED",
+   "bg": [
+    255,
+    150,
+    90
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0
+  },
+  {
+   "k": "counter",
+   "t0": 49.54,
+   "t1": 52.45,
+   "x": 520,
+   "y": 580,
+   "from": 0,
+   "to": 100,
+   "dur": 0.9,
+   "suffix": "M YEARS",
+   "fill": [
+    255,
+    205,
+    60
+   ],
+   "size": 100
+  },
+  {
+   "k": "regionmap",
+   "t0": 52.5,
+   "t1": 55.63,
+   "x": 960,
+   "y": 560,
+   "bbox": [
+    5,
+    30,
+    64,
+    92
+   ],
+   "place": "DECCAN TRAPS \u00b7 INDIA",
+   "w": 820,
+   "zones": [
+    {
+     "lat": 19,
+     "lon": 76,
+     "km": 600,
+     "color": [
+      255,
+      90,
+      40
+     ]
+    }
+   ],
+   "pins": [
+    {
+     "lat": 19,
+     "lon": 76,
+     "label": "VOLCANOES",
+     "t": 0.4
+    }
+   ]
+  },
+  {
+   "k": "label",
+   "t0": 55.68,
+   "t1": 57.07,
+   "x": 960,
+   "y": 940,
+   "text": "LAVA BIGGER THAN FRANCE",
+   "bg": [
+    255,
+    150,
+    90
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 58,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 57.42,
+   "t1": 62.09,
+   "x": 960,
+   "y": 330,
+   "text": "ALREADY STRUGGLING?",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 64,
+   "rot": 0
+  },
+  {
+   "k": "icon",
+   "t0": 57.62,
+   "t1": 62.09,
+   "x": 960,
+   "y": 560,
+   "name": "qmark",
+   "size": 150
+  },
+  {
+   "k": "stamp",
+   "t0": 60.54,
+   "t1": 62.09,
+   "x": 960,
+   "y": 800,
+   "text": "WE TAKE THE HARDER CASE",
+   "size": 60,
+   "stamp": true,
+   "srot": -4,
+   "color": [
+    235,
+    70,
+    70
+   ],
+   "sfx": "stamp"
+  },
+  {
+   "k": "label",
+   "t0": 62.24,
+   "t1": 65.21,
+   "x": 1400,
+   "y": 230,
+   "text": "LOSE SOME SPECIES",
+   "bg": [
+    255,
+    150,
+    90
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 63.7,
+   "t1": 65.21,
+   "x": 1400,
+   "y": 370,
+   "text": "KEEP THE PLANET",
+   "bg": [
+    150,
+    225,
+    130
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0,
+   "icon": "check"
+  },
+  {
+   "k": "label",
+   "t0": 65.56,
+   "t1": 67.27,
+   "x": 960,
+   "y": 200,
+   "text": "CHECKS OUTSIDE",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0
+  },
+  {
+   "k": "stamp",
+   "t0": 70.7,
+   "t1": 73.83,
+   "x": 470,
+   "y": 560,
+   "text": "DINOSAURS\nSTAY BOSS",
+   "size": 82,
+   "stamp": true,
+   "srot": -6,
+   "color": [
+    40,
+    150,
+    70
+   ],
+   "sfx": "stamp"
+  },
+  {
+   "k": "table",
+   "t0": 70.65,
+   "t1": 73.83,
+   "x": 1330,
+   "y": 600,
+   "title": "TIMELINE RECORD",
+   "cols": [
+    "YEAR",
+    "EVENT",
+    "DINOSAURS"
+   ],
+   "rows": [
+    [
+     "66M BC",
+     "ASTEROID MISSES",
+     "STILL BOSS"
+    ]
+   ],
+   "empty": 4,
+   "hl": 0,
+   "reveal": 0.3,
+   "w": 820,
+   "row_h": 62
+  },
+  {
+   "k": "big",
+   "t0": 73.93,
+   "t1": 77.45,
+   "x": 960,
+   "y": 540,
+   "text": "+10 MILLION YEARS",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "size": 130,
+   "stamp": true
+  },
+  {
+   "k": "icon",
+   "t0": 74.03,
+   "t1": 77.45,
+   "x": 960,
+   "y": 230,
+   "name": "sun",
+   "size": 130
+  },
+  {
+   "k": "label",
+   "t0": 77.6,
+   "t1": 82.59,
+   "x": 960,
+   "y": 260,
+   "text": "CARBON FLOODS THE SKY",
+   "bg": [
+    255,
+    150,
+    90
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 58,
+   "rot": 0
+  },
+  {
+   "k": "counter",
+   "t0": 80.16,
+   "t1": 82.59,
+   "x": 960,
+   "y": 540,
+   "from": 0,
+   "to": 5,
+   "dur": 0.6,
+   "suffix": " \u00b0C HOTTER",
+   "fill": [
+    235,
+    70,
+    70
+   ],
+   "size": 130
+  },
+  {
+   "k": "label",
+   "t0": 82.94,
+   "t1": 87.21,
+   "x": 560,
+   "y": 230,
+   "text": "DUMPS HEAT LIKE A BIRD",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 46,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 85.32,
+   "t1": 87.21,
+   "x": 560,
+   "y": 370,
+   "text": "PANTING",
+   "bg": [
+    255,
+    150,
+    90
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 60,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 87.56,
+   "t1": 91.77,
+   "x": 520,
+   "y": 220,
+   "text": "LIKE AN ELEPHANT",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 89.88,
+   "t1": 91.77,
+   "x": 520,
+   "y": 360,
+   "text": "FINDS MUD. STAYS.",
+   "bg": [
+    255,
+    150,
+    90
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0
+  },
+  {
+   "k": "watch",
+   "t0": 93.34,
+   "t1": 96.43,
+   "x": 440,
+   "y": 330
+  },
+  {
+   "k": "counter",
+   "t0": 93.64,
+   "t1": 96.43,
+   "x": 440,
+   "y": 560,
+   "from": 0,
+   "to": 6,
+   "dur": 0.8,
+   "suffix": " HOURS",
+   "fill": [
+    255,
+    205,
+    60
+   ],
+   "size": 100
+  },
+  {
+   "k": "label",
+   "t0": 95.04,
+   "t1": 96.43,
+   "x": 440,
+   "y": 760,
+   "text": "NOBODY ASKS WHY",
+   "bg": [
+    130,
+    210,
+    255
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 46,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 96.68,
+   "t1": 99.99,
+   "x": 700,
+   "y": 230,
+   "text": "CROCODILES IN THE ARCTIC",
+   "bg": [
+    130,
+    210,
+    255
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 98.44,
+   "t1": 99.99,
+   "x": 700,
+   "y": 370,
+   "text": "THIS REALLY HAPPENED",
+   "bg": [
+    150,
+    225,
+    130
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 48,
+   "rot": 0,
+   "icon": "check"
+  },
+  {
+   "k": "stamp",
+   "t0": 100.14,
+   "t1": 103.41,
+   "x": 470,
+   "y": 560,
+   "text": "UNBOTHERED",
+   "size": 82,
+   "stamp": true,
+   "srot": -6,
+   "color": [
+    40,
+    150,
+    70
+   ],
+   "sfx": "stamp"
+  },
+  {
+   "k": "table",
+   "t0": 100.09,
+   "t1": 103.41,
+   "x": 1330,
+   "y": 600,
+   "title": "TIMELINE RECORD",
+   "cols": [
+    "YEAR",
+    "EVENT",
+    "DINOSAURS"
+   ],
+   "rows": [
+    [
+     "66M BC",
+     "ASTEROID MISSES",
+     "STILL BOSS"
+    ],
+    [
+     "56M BC",
+     "GLOBAL FEVER",
+     "UNBOTHERED"
+    ]
+   ],
+   "empty": 3,
+   "hl": 1,
+   "reveal": 0.3,
+   "w": 820,
+   "row_h": 62
+  },
+  {
+   "k": "big",
+   "t0": 103.56,
+   "t1": 106.77,
+   "x": 960,
+   "y": 520,
+   "text": "THE NEXT THREAT\nIS SLOW",
+   "fill": [
+    130,
+    210,
+    255
+   ],
+   "size": 110,
+   "stamp": true
+  },
+  {
+   "k": "big",
+   "t0": 106.87,
+   "t1": 110.09,
+   "x": 960,
+   "y": 470,
+   "text": "34 MILLION BC",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "size": 130,
+   "stamp": true
+  },
+  {
+   "k": "label",
+   "t0": 107.17,
+   "t1": 110.09,
+   "x": 960,
+   "y": 680,
+   "text": "ANTARCTICA FREEZES",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 60,
+   "rot": 0,
+   "nopop": true
+  },
+  {
+   "k": "icon",
+   "t0": 106.97,
+   "t1": 110.09,
+   "x": 960,
+   "y": 230,
+   "name": "snow",
+   "size": 130
+  },
+  {
+   "k": "label",
+   "t0": 110.14,
+   "t1": 115.11,
+   "x": 960,
+   "y": 230,
+   "text": "REAL \u00b7 BOTH TIMELINES",
+   "bg": [
+    150,
+    225,
+    130
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0,
+   "icon": "check"
+  },
+  {
+   "k": "label",
+   "t0": 112.26,
+   "t1": 115.11,
+   "x": 960,
+   "y": 400,
+   "text": "FORESTS SHRINK",
+   "bg": [
+    130,
+    210,
+    255
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 113.42,
+   "t1": 115.11,
+   "x": 960,
+   "y": 560,
+   "text": "FOOD GETS SCARCE",
+   "bg": [
+    235,
+    70,
+    70
+   ],
+   "fg": [
+    255,
+    255,
+    255
+   ],
+   "size": 54,
+   "rot": 0
+  },
+  {
+   "k": "counter",
+   "t0": 115.46,
+   "t1": 122.13,
+   "x": 500,
+   "y": 330,
+   "from": 0,
+   "to": 300,
+   "dur": 0.9,
+   "suffix": " KG/DAY",
+   "fill": [
+    255,
+    205,
+    60
+   ],
+   "size": 100
+  },
+  {
+   "k": "label",
+   "t0": 118.78,
+   "t1": 122.13,
+   "x": 500,
+   "y": 560,
+   "text": "HUGE = PROBLEM",
+   "bg": [
+    235,
+    70,
+    70
+   ],
+   "fg": [
+    255,
+    255,
+    255
+   ],
+   "size": 60,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 122.28,
+   "t1": 124.49,
+   "x": 960,
+   "y": 240,
+   "text": "THE FIX",
+   "bg": [
+    150,
+    225,
+    130
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 80,
+   "rot": 0
+  },
+  {
+   "k": "regionmap",
+   "t0": 124.54,
+   "t1": 127.97,
+   "x": 960,
+   "y": 560,
+   "bbox": [
+    38,
+    54,
+    2,
+    30
+   ],
+   "place": "ISLAND EUROPE \u00b7 LATE CRETACEOUS",
+   "w": 820,
+   "pins": [
+    {
+     "lat": 45.6,
+     "lon": 22.9,
+     "label": "HATEG ISLAND",
+     "t": 0.4
+    }
+   ]
+  },
+  {
+   "k": "label",
+   "t0": 128.02,
+   "t1": 130.43,
+   "x": 520,
+   "y": 240,
+   "text": "COW-SIZED SAUROPODS",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 50,
+   "rot": 0
+  },
+  {
+   "k": "stamp",
+   "t0": 129.28,
+   "t1": 130.43,
+   "x": 520,
+   "y": 420,
+   "text": "REAL FOSSILS",
+   "size": 70,
+   "stamp": true,
+   "srot": -5,
+   "color": [
+    40,
+    150,
+    70
+   ],
+   "sfx": "stamp"
+  },
+  {
+   "k": "label",
+   "t0": 132.38,
+   "t1": 136.17,
+   "x": 520,
+   "y": 830,
+   "text": "BABY T. REX",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 134.58,
+   "t1": 136.17,
+   "x": 1450,
+   "y": 830,
+   "text": "LONG LEGS \u00b7 FAST",
+   "bg": [
+    150,
+    225,
+    130
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 44,
+   "rot": 0,
+   "icon": "check"
+  },
+  {
+   "k": "label",
+   "t0": 136.32,
+   "t1": 140.01,
+   "x": 960,
+   "y": 330,
+   "text": "BEST GUESS",
+   "bg": [
+    255,
+    150,
+    90
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 60,
+   "rot": 0
+  },
+  {
+   "k": "big",
+   "t0": 138.24,
+   "t1": 140.01,
+   "x": 960,
+   "y": 580,
+   "text": "IT NEVER\nGROWS UP",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "size": 120,
+   "stamp": true
+  },
+  {
+   "k": "stamp",
+   "t0": 140.66,
+   "t1": 145.61,
+   "x": 520,
+   "y": 230,
+   "text": "DOESN'T DIE",
+   "size": 64,
+   "stamp": true,
+   "srot": -5,
+   "color": [
+    40,
+    150,
+    70
+   ],
+   "sfx": "stamp"
+  },
+  {
+   "k": "label",
+   "t0": 142.74,
+   "t1": 145.61,
+   "x": 520,
+   "y": 420,
+   "text": "SMALLER",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 48,
+   "rot": 0,
+   "icon": "check"
+  },
+  {
+   "k": "label",
+   "t0": 143.34,
+   "t1": 145.61,
+   "x": 520,
+   "y": 540,
+   "text": "FASTER",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 48,
+   "rot": 0,
+   "icon": "check"
+  },
+  {
+   "k": "label",
+   "t0": 144.32,
+   "t1": 145.61,
+   "x": 520,
+   "y": 660,
+   "text": "FEATHERED",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 48,
+   "rot": 0,
+   "icon": "check"
+  },
+  {
+   "k": "stamp",
+   "t0": 145.76,
+   "t1": 148.25,
+   "x": 470,
+   "y": 560,
+   "text": "THE GIANTS\nSHRINK",
+   "size": 82,
+   "stamp": true,
+   "srot": -6,
+   "color": [
+    40,
+    150,
+    70
+   ],
+   "sfx": "stamp"
+  },
+  {
+   "k": "table",
+   "t0": 145.71,
+   "t1": 148.25,
+   "x": 1330,
+   "y": 600,
+   "title": "TIMELINE RECORD",
+   "cols": [
+    "YEAR",
+    "EVENT",
+    "DINOSAURS"
+   ],
+   "rows": [
+    [
+     "66M BC",
+     "ASTEROID MISSES",
+     "STILL BOSS"
+    ],
+    [
+     "56M BC",
+     "GLOBAL FEVER",
+     "UNBOTHERED"
+    ],
+    [
+     "34M BC",
+     "BIG FREEZE",
+     "GIANTS SHRINK"
+    ]
+   ],
+   "empty": 2,
+   "hl": 2,
+   "reveal": 0.3,
+   "w": 820,
+   "row_h": 62
+  },
+  {
+   "k": "table",
+   "t0": 148.3,
+   "t1": 155.07,
+   "x": 960,
+   "y": 520,
+   "title": "TIMELINE RECORD",
+   "cols": [
+    "YEAR",
+    "EVENT",
+    "DINOSAURS"
+   ],
+   "rows": [
+    [
+     "66M BC",
+     "ASTEROID MISSES",
+     "STILL BOSS"
+    ],
+    [
+     "56M BC",
+     "GLOBAL FEVER",
+     "UNBOTHERED"
+    ],
+    [
+     "34M BC",
+     "BIG FREEZE",
+     "GIANTS SHRINK"
+    ]
+   ],
+   "empty": 2,
+   "hl": 2,
+   "reveal": 0.15,
+   "w": 820,
+   "row_h": 62
+  },
+  {
+   "k": "label",
+   "t0": 152.66,
+   "t1": 155.07,
+   "x": 960,
+   "y": 900,
+   "text": "VOLCANOES \u00b7 FEVER \u00b7 ICE",
+   "bg": [
+    150,
+    225,
+    130
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 50,
+   "rot": 0,
+   "icon": "check"
+  },
+  {
+   "k": "label",
+   "t0": 155.72,
+   "t1": 160.61,
+   "x": 560,
+   "y": 300,
+   "text": "SOMEONE IS WATCHING",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 50,
+   "rot": 0
+  },
+  {
+   "k": "big",
+   "t0": 160.71,
+   "t1": 163.91,
+   "x": 960,
+   "y": 470,
+   "text": "20 MILLION BC",
+   "fill": [
+    255,
+    255,
+    255
+   ],
+   "size": 130,
+   "stamp": true
+  },
+  {
+   "k": "label",
+   "t0": 161.01,
+   "t1": 163.91,
+   "x": 960,
+   "y": 680,
+   "text": "GRASS TAKES OVER",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 60,
+   "rot": 0,
+   "nopop": true
+  },
+  {
+   "k": "label",
+   "t0": 164.06,
+   "t1": 168.15,
+   "x": 960,
+   "y": 260,
+   "text": "GRASS = SANDPAPER",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 64,
+   "rot": 0
+  },
+  {
+   "k": "scatter",
+   "t0": 165.84,
+   "t1": 168.15,
+   "x": 960,
+   "y": 600,
+   "shape": "tooth",
+   "n": 14,
+   "w": 760,
+   "h": 260
+  },
+  {
+   "k": "label",
+   "t0": 166.14,
+   "t1": 168.15,
+   "x": 960,
+   "y": 860,
+   "text": "SILICA GRINDS TEETH DOWN",
+   "bg": [
+    255,
+    150,
+    90
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 50,
+   "rot": 0,
+   "nopop": true
+  },
+  {
+   "k": "label",
+   "t0": 168.5,
+   "t1": 174.45,
+   "x": 960,
+   "y": 400,
+   "text": "COWS & HORSES WON",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 64,
+   "rot": 0
+  },
+  {
+   "k": "stamp",
+   "t0": 173.1,
+   "t1": 174.45,
+   "x": 960,
+   "y": 640,
+   "text": "NOT HERE",
+   "size": 90,
+   "stamp": true,
+   "srot": -6,
+   "color": [
+    235,
+    70,
+    70
+   ],
+   "sfx": "stamp"
+  },
+  {
+   "k": "counter",
+   "t0": 176.3,
+   "t1": 181.07,
+   "x": 500,
+   "y": 300,
+   "from": 0,
+   "to": 300,
+   "dur": 0.9,
+   "suffix": "+ TEETH",
+   "fill": [
+    255,
+    205,
+    60
+   ],
+   "size": 110
+  },
+  {
+   "k": "label",
+   "t0": 179.5,
+   "t1": 181.07,
+   "x": 500,
+   "y": 500,
+   "text": "REPLACED FOR LIFE",
+   "bg": [
+    150,
+    225,
+    130
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0,
+   "icon": "check"
+  },
+  {
+   "k": "icon",
+   "t0": 181.32,
+   "t1": 186.61,
+   "x": 960,
+   "y": 470,
+   "name": "sparkle",
+   "size": 150
+  },
+  {
+   "k": "label",
+   "t0": 184.38,
+   "t1": 186.61,
+   "x": 960,
+   "y": 700,
+   "text": "GRASS IN DINOSAUR DUNG",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 60,
+   "rot": 0
+  },
+  {
+   "k": "stamp",
+   "t0": 186.76,
+   "t1": 188.73,
+   "x": 470,
+   "y": 560,
+   "text": "NO COWS.\nNO HORSES.",
+   "size": 82,
+   "stamp": true,
+   "srot": -6,
+   "color": [
+    235,
+    70,
+    70
+   ],
+   "sfx": "stamp"
+  },
+  {
+   "k": "table",
+   "t0": 186.71,
+   "t1": 188.73,
+   "x": 1330,
+   "y": 600,
+   "title": "TIMELINE RECORD",
+   "cols": [
+    "YEAR",
+    "EVENT",
+    "DINOSAURS"
+   ],
+   "rows": [
+    [
+     "66M BC",
+     "ASTEROID MISSES",
+     "STILL BOSS"
+    ],
+    [
+     "56M BC",
+     "GLOBAL FEVER",
+     "UNBOTHERED"
+    ],
+    [
+     "34M BC",
+     "BIG FREEZE",
+     "GIANTS SHRINK"
+    ],
+    [
+     "20M BC",
+     "GRASS TAKES OVER",
+     "DUCK-BILLS WIN"
+    ]
+   ],
+   "empty": 1,
+   "hl": 3,
+   "reveal": 0.3,
+   "w": 820,
+   "row_h": 62
+  },
+  {
+   "k": "icon",
+   "t0": 189.18,
+   "t1": 191.41,
+   "x": 560,
+   "y": 360,
+   "name": "qmark",
+   "size": 150
+  },
+  {
+   "k": "label",
+   "t0": 191.96,
+   "t1": 194.35,
+   "x": 560,
+   "y": 300,
+   "text": "...COMING DOWN",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 197.6,
+   "t1": 205.51,
+   "x": 960,
+   "y": 330,
+   "text": "BIG APES WOULD EVOLVE?",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 60,
+   "rot": 0
+  },
+  {
+   "k": "icon",
+   "t0": 198.0,
+   "t1": 200.79,
+   "x": 960,
+   "y": 560,
+   "name": "qmark",
+   "size": 140
+  },
+  {
+   "k": "stamp",
+   "t0": 201.04,
+   "t1": 205.51,
+   "x": 960,
+   "y": 560,
+   "text": "WE SAY YES",
+   "size": 90,
+   "stamp": true,
+   "srot": -5,
+   "color": [
+    40,
+    150,
+    70
+   ],
+   "sfx": "stamp"
+  },
+  {
+   "k": "label",
+   "t0": 203.28,
+   "t1": 205.51,
+   "x": 960,
+   "y": 800,
+   "text": "OTHERWISE: VERY QUIET VIDEO",
+   "bg": [
+    130,
+    210,
+    255
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 48,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 206.36,
+   "t1": 210.73,
+   "x": 1300,
+   "y": 380,
+   "text": "FEATHERED PREDATORS",
+   "bg": [
+    235,
+    70,
+    70
+   ],
+   "fg": [
+    255,
+    255,
+    255
+   ],
+   "size": 46,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 209.26,
+   "t1": 210.73,
+   "x": 1300,
+   "y": 500,
+   "text": "SIZE OF A PERSON",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 46,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 210.78,
+   "t1": 213.81,
+   "x": 960,
+   "y": 200,
+   "text": "STAY NEAR THE TREES",
+   "bg": [
+    150,
+    225,
+    130
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 52,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 214.06,
+   "t1": 216.71,
+   "x": 960,
+   "y": 200,
+   "text": "FIRE WORKS ON FEATHERS",
+   "bg": [
+    255,
+    150,
+    90
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 52,
+   "rot": 0
+  },
+  {
+   "k": "stamp",
+   "t0": 217.16,
+   "t1": 225.13,
+   "x": 960,
+   "y": 380,
+   "text": "NO WILD COW",
+   "size": 90,
+   "stamp": true,
+   "srot": -5,
+   "color": [
+    235,
+    70,
+    70
+   ],
+   "sfx": "stamp"
+  },
+  {
+   "k": "label",
+   "t0": 219.92,
+   "t1": 225.13,
+   "x": 960,
+   "y": 620,
+   "text": "SO THEY FIND SOMETHING ELSE",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0
+  },
+  {
+   "k": "icon",
+   "t0": 220.42,
+   "t1": 225.13,
+   "x": 960,
+   "y": 820,
+   "name": "qmark",
+   "size": 120
+  },
+  {
+   "k": "label",
+   "t0": 225.28,
+   "t1": 227.65,
+   "x": 960,
+   "y": 180,
+   "text": "DENVER AIRPORT \u00b7 2026",
+   "bg": [
+    130,
+    210,
+    255
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0
+  },
+  {
+   "k": "counter",
+   "t0": 228.0,
+   "t1": 230.91,
+   "x": 520,
+   "y": 300,
+   "from": 0,
+   "to": 6,
+   "dur": 0.5,
+   "suffix": " M FENCE",
+   "fill": [
+    255,
+    205,
+    60
+   ],
+   "size": 100
+  },
+  {
+   "k": "label",
+   "t0": 229.5,
+   "t1": 230.91,
+   "x": 520,
+   "y": 500,
+   "text": "THIS IS WHO IT'S FOR",
+   "bg": [
+    235,
+    70,
+    70
+   ],
+   "fg": [
+    255,
+    255,
+    255
+   ],
+   "size": 50,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 231.16,
+   "t1": 234.83,
+   "x": 1350,
+   "y": 700,
+   "text": "BIRD STRIKE RISK",
+   "bg": [
+    255,
+    150,
+    90
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 54,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 233.54,
+   "t1": 234.83,
+   "x": 1350,
+   "y": 840,
+   "text": "SOME ARE BIGGER",
+   "bg": [
+    235,
+    70,
+    70
+   ],
+   "fg": [
+    255,
+    255,
+    255
+   ],
+   "size": 48,
+   "rot": 0
+  },
+  {
+   "k": "label",
+   "t0": 236.86,
+   "t1": 238.47,
+   "x": 560,
+   "y": 250,
+   "text": "NOT A DEER",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 60,
+   "rot": 0
+  },
+  {
+   "k": "ring",
+   "t0": 236.96,
+   "t1": 238.47,
+   "x": 1524,
+   "y": 335,
+   "w": 330,
+   "h": 330,
+   "draw": 0.5
+  },
+  {
+   "k": "label",
+   "t0": 238.62,
+   "t1": 241.23,
+   "x": 560,
+   "y": 230,
+   "text": "THE ANIMAL ON THE FARM",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 50,
+   "rot": 0
+  },
+  {
+   "k": "big",
+   "t0": 241.28,
+   "t1": 246.07,
+   "x": 560,
+   "y": 330,
+   "text": "IT'S A\nDUCK-BILL",
+   "fill": [
+    150,
+    225,
+    130
+   ],
+   "size": 110,
+   "stamp": true
+  },
+  {
+   "k": "label",
+   "t0": 242.86,
+   "t1": 246.07,
+   "x": 400,
+   "y": 620,
+   "text": "MEAT",
+   "bg": [
+    255,
+    150,
+    90
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 50,
+   "rot": 0,
+   "icon": "check"
+  },
+  {
+   "k": "label",
+   "t0": 243.52,
+   "t1": 246.07,
+   "x": 400,
+   "y": 740,
+   "text": "EGGS",
+   "bg": [
+    255,
+    150,
+    90
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 50,
+   "rot": 0,
+   "icon": "check"
+  },
+  {
+   "k": "label",
+   "t0": 244.7,
+   "t1": 246.07,
+   "x": 470,
+   "y": 860,
+   "text": "LAWN MOWING",
+   "bg": [
+    255,
+    150,
+    90
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 50,
+   "rot": 0,
+   "icon": "check"
+  },
+  {
+   "k": "label",
+   "t0": 246.22,
+   "t1": 249.14,
+   "x": 960,
+   "y": 160,
+   "text": "NEBRASKA \u00b7 6 A.M.",
+   "bg": [
+    255,
+    205,
+    60
+   ],
+   "fg": [
+    22,
+    22,
+    28
+   ],
+   "size": 50,
+   "rot": 0
+  }
+ ],
+ "pages": [
+  {
+   "t0": 14.25,
+   "t1": 18.57,
+   "mode": "space",
+   "fade": 0.2
+  },
+  {
+   "t0": 24.59,
+   "t1": 28.51,
+   "mode": "blur",
+   "fade": 0.2,
+   "amount": 18,
+   "dim": 0.3
+  },
+  {
+   "t0": 33.03,
+   "t1": 36.89,
+   "mode": "cream",
+   "fade": 0.2
+  },
+  {
+   "t0": 40.21,
+   "t1": 41.23,
+   "mode": "blueprint",
+   "fade": 0.2,
+   "kind": "scale",
+   "cut": "rex_side",
+   "width": 1300,
+   "y": 520,
+   "label": "12 METERS",
+   "title": "T. REX"
+  },
+  {
+   "t0": 41.23,
+   "t1": 45.85,
+   "mode": "cream",
+   "fade": 0.2,
+   "title": "BITE"
+  },
+  {
+   "t0": 52.45,
+   "t1": 57.07,
+   "mode": "blur",
+   "fade": 0.2,
+   "amount": 18,
+   "dim": 0.3
+  },
+  {
+   "t0": 57.07,
+   "t1": 62.09,
+   "mode": "cream",
+   "fade": 0.2
+  },
+  {
+   "t0": 70.55,
+   "t1": 73.83,
+   "mode": "wood",
+   "fade": 0.2
+  },
+  {
+   "t0": 73.83,
+   "t1": 77.45,
+   "mode": "sunburst",
+   "fade": 0.2
+  },
+  {
+   "t0": 99.99,
+   "t1": 103.41,
+   "mode": "wood",
+   "fade": 0.2
+  },
+  {
+   "t0": 103.41,
+   "t1": 106.77,
+   "mode": "blur",
+   "fade": 0.2,
+   "amount": 20,
+   "dim": 0.45
+  },
+  {
+   "t0": 106.77,
+   "t1": 110.09,
+   "mode": "sunburst",
+   "fade": 0.2
+  },
+  {
+   "t0": 124.49,
+   "t1": 127.97,
+   "mode": "blur",
+   "fade": 0.2,
+   "amount": 18,
+   "dim": 0.3
+  },
+  {
+   "t0": 130.43,
+   "t1": 136.17,
+   "mode": "cream",
+   "fade": 0.2,
+   "title": "T. REX HAS A FIX"
+  },
+  {
+   "t0": 136.17,
+   "t1": 140.01,
+   "mode": "blur",
+   "fade": 0.2,
+   "amount": 20,
+   "dim": 0.4
+  },
+  {
+   "t0": 145.61,
+   "t1": 148.25,
+   "mode": "wood",
+   "fade": 0.2
+  },
+  {
+   "t0": 148.25,
+   "t1": 155.07,
+   "mode": "cream",
+   "fade": 0.2,
+   "title": "SO FAR"
+  },
+  {
+   "t0": 160.61,
+   "t1": 163.91,
+   "mode": "sunburst",
+   "fade": 0.2
+  },
+  {
+   "t0": 168.15,
+   "t1": 174.45,
+   "mode": "cream",
+   "fade": 0.2,
+   "title": "OUR HISTORY"
+  },
+  {
+   "t0": 181.07,
+   "t1": 186.61,
+   "mode": "cream",
+   "fade": 0.2,
+   "title": "FOSSIL DUNG"
+  },
+  {
+   "t0": 186.61,
+   "t1": 188.73,
+   "mode": "wood",
+   "fade": 0.2
+  },
+  {
+   "t0": 194.35,
+   "t1": 200.79,
+   "mode": "cream",
+   "fade": 0.2,
+   "title": "THE HONEST PART"
+  },
+  {
+   "t0": 200.79,
+   "t1": 205.51,
+   "mode": "blueprint",
+   "fade": 0.2
+  }
+ ],
+ "tracks": [
+  {
+   "c": "trex_feathered_f",
+   "t0": 9.89,
+   "t1": 14.25,
+   "keys": [
+    [
+     9.89,
+     1150,
+     716,
+     700
+    ],
+    [
+     14.3,
+     1050,
+     700,
+     760
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "wob": [
+    5,
+    1.4,
+    1.2
+   ]
+  },
+  {
+   "c": "asteroid",
+   "t0": 18.57,
+   "t1": 24.59,
+   "keys": [
+    [
+     18.57,
+     1750,
+     160,
+     120
+    ],
+    [
+     24.64,
+     1150,
+     330,
+     330
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2
+  },
+  {
+   "c": "asteroid",
+   "t0": 28.51,
+   "t1": 30.89,
+   "keys": [
+    [
+     28.51,
+     900,
+     420,
+     360
+    ],
+    [
+     30.94,
+     2300,
+     -250,
+     120
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2
+  },
+  {
+   "c": "triceratops",
+   "t0": 28.51,
+   "t1": 30.89,
+   "keys": [
+    [
+     28.51,
+     700,
+     867,
+     600
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "emote": [
+    [
+     28.56,
+     30.94,
+     "wide"
+    ]
+   ]
+  },
+  {
+   "c": "trex_side",
+   "t0": 36.89,
+   "t1": 40.21,
+   "keys": [
+    [
+     36.89,
+     1500,
+     735,
+     950
+    ],
+    [
+     40.26,
+     1150,
+     735,
+     950
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "wob": [
+    5,
+    1.4,
+    1.2
+   ]
+  },
+  {
+   "c": "trex_side_f",
+   "t0": 41.23,
+   "t1": 45.85,
+   "keys": [
+    [
+     41.23,
+     520,
+     600,
+     820
+    ],
+    [
+     44.84,
+     600,
+     600,
+     860
+    ],
+    [
+     45.09,
+     760,
+     610,
+     880
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2
+  },
+  {
+   "c": "mammal",
+   "t0": 45.85,
+   "t1": 52.45,
+   "keys": [
+    [
+     45.85,
+     1250,
+     720,
+     700
+    ],
+    [
+     52.5,
+     1220,
+     706,
+     740
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "emote": [
+    [
+     48.22,
+     52.5,
+     "wide"
+    ]
+   ]
+  },
+  {
+   "c": "triceratops",
+   "t0": 62.09,
+   "t1": 65.21,
+   "keys": [
+    [
+     62.09,
+     700,
+     765,
+     820
+    ],
+    [
+     65.26,
+     820,
+     765,
+     820
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "wob": [
+    5,
+    1.4,
+    1.2
+   ]
+  },
+  {
+   "c": "mammal_burrow",
+   "t0": 65.21,
+   "t1": 70.55,
+   "keys": [
+    [
+     65.21,
+     960,
+     1180,
+     600
+    ],
+    [
+     65.66,
+     960,
+     780,
+     600
+    ],
+    [
+     69.04,
+     960,
+     780,
+     600
+    ],
+    [
+     69.54,
+     960,
+     1250,
+     600
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "emote": [
+    [
+     67.32,
+     69.04,
+     "wide"
+    ]
+   ]
+  },
+  {
+   "c": "triceratops",
+   "t0": 67.27,
+   "t1": 70.55,
+   "keys": [
+    [
+     67.27,
+     1560,
+     400,
+     1200
+    ]
+   ],
+   "fade_in": 0.1,
+   "fade_out": 0.2
+  },
+  {
+   "c": "trex_panting",
+   "t0": 82.59,
+   "t1": 87.21,
+   "keys": [
+    [
+     82.59,
+     1250,
+     645,
+     760
+    ],
+    [
+     87.26,
+     1230,
+     626,
+     800
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "emote": [
+    [
+     82.64,
+     87.26,
+     "closed"
+    ]
+   ]
+  },
+  {
+   "c": "triceratops_mud",
+   "t0": 87.21,
+   "t1": 91.77,
+   "keys": [
+    [
+     87.21,
+     1150,
+     720,
+     980
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2
+  },
+  {
+   "c": "sauropod_water",
+   "t0": 91.77,
+   "t1": 96.43,
+   "keys": [
+    [
+     91.77,
+     1200,
+     600,
+     820
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2
+  },
+  {
+   "c": "crocodile",
+   "t0": 96.43,
+   "t1": 99.99,
+   "keys": [
+    [
+     96.43,
+     1350,
+     880,
+     900
+    ],
+    [
+     100.04,
+     1250,
+     880,
+     900
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2
+  },
+  {
+   "c": "triceratops",
+   "t0": 110.09,
+   "t1": 115.11,
+   "keys": [
+    [
+     110.09,
+     1500,
+     779,
+     760
+    ],
+    [
+     115.16,
+     1250,
+     779,
+     760
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "wob": [
+    5,
+    1.4,
+    1.2
+   ],
+   "emote": [
+    [
+     112.26,
+     115.16,
+     "sus"
+    ]
+   ]
+  },
+  {
+   "c": "sauropod",
+   "t0": 115.11,
+   "t1": 122.13,
+   "keys": [
+    [
+     115.11,
+     1250,
+     637,
+     900
+    ],
+    [
+     122.18,
+     1200,
+     637,
+     900
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "wob": [
+    5,
+    1.4,
+    1.2
+   ]
+  },
+  {
+   "c": "sauropod_dwarf",
+   "t0": 127.97,
+   "t1": 130.43,
+   "keys": [
+    [
+     127.97,
+     1200,
+     804,
+     700
+    ],
+    [
+     130.48,
+     1100,
+     804,
+     700
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "wob": [
+    5,
+    1.4,
+    1.2
+   ]
+  },
+  {
+   "c": "trex_juvenile",
+   "t0": 130.68,
+   "t1": 136.17,
+   "keys": [
+    [
+     130.68,
+     250,
+     620,
+     760
+    ],
+    [
+     136.22,
+     1250,
+     620,
+     760
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "wob": [
+    9,
+    2.6,
+    2.0
+   ],
+   "streaks": true
+  },
+  {
+   "c": "trex_feathered_snow",
+   "t0": 140.01,
+   "t1": 145.61,
+   "keys": [
+    [
+     140.01,
+     1400,
+     726,
+     820
+    ],
+    [
+     145.66,
+     1150,
+     726,
+     820
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "wob": [
+    5,
+    1.4,
+    1.2
+   ]
+  },
+  {
+   "c": "primate_branch",
+   "t0": 155.07,
+   "t1": 160.61,
+   "keys": [
+    [
+     155.07,
+     1300,
+     560,
+     520
+    ],
+    [
+     160.66,
+     1300,
+     600,
+     560
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "emote": [
+    [
+     156.12,
+     160.66,
+     "sus"
+    ]
+   ]
+  },
+  {
+   "c": "duckbill",
+   "t0": 174.45,
+   "t1": 181.07,
+   "keys": [
+    [
+     174.45,
+     1500,
+     752,
+     900
+    ],
+    [
+     181.12,
+     1150,
+     752,
+     900
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "wob": [
+    5,
+    1.4,
+    1.2
+   ]
+  },
+  {
+   "c": "duckbill_herd",
+   "t0": 188.73,
+   "t1": 191.41,
+   "keys": [
+    [
+     188.73,
+     1500,
+     839,
+     1100
+    ],
+    [
+     191.46,
+     1100,
+     839,
+     1100
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "wob": [
+    5,
+    1.4,
+    1.2
+   ]
+  },
+  {
+   "c": "primate_branch",
+   "t0": 191.41,
+   "t1": 194.35,
+   "keys": [
+    [
+     191.41,
+     1300,
+     480,
+     560
+    ],
+    [
+     194.4,
+     1300,
+     680,
+     560
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2
+  },
+  {
+   "c": "early_humans",
+   "t0": 205.51,
+   "t1": 216.71,
+   "keys": [
+    [
+     205.51,
+     420,
+     689,
+     640
+    ],
+    [
+     213.86,
+     560,
+     689,
+     640
+    ],
+    [
+     216.76,
+     760,
+     689,
+     640
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "wob": [
+    5,
+    1.4,
+    1.2
+   ]
+  },
+  {
+   "c": "raptor_descendant",
+   "t0": 206.16,
+   "t1": 214.36,
+   "keys": [
+    [
+     206.16,
+     1450,
+     646,
+     600
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "emote": [
+    [
+     206.16,
+     213.86,
+     "sus"
+    ]
+   ]
+  },
+  {
+   "c": "raptor_descendant_f",
+   "t0": 214.36,
+   "t1": 216.71,
+   "keys": [
+    [
+     214.36,
+     1450,
+     646,
+     600
+    ],
+    [
+     216.76,
+     2300,
+     646,
+     600
+    ]
+   ],
+   "fade_in": 0.05,
+   "fade_out": 0.2,
+   "wob": [
+    9,
+    2.6,
+    2.0
+   ]
+  },
+  {
+   "c": "raptor_descendant_f",
+   "t0": 227.65,
+   "t1": 230.91,
+   "keys": [
+    [
+     227.65,
+     1700,
+     609,
+     520
+    ],
+    [
+     230.96,
+     1250,
+     609,
+     520
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "wob": [
+    5,
+    1.4,
+    1.2
+   ]
+  },
+  {
+   "c": "big_bird",
+   "t0": 230.91,
+   "t1": 234.83,
+   "keys": [
+    [
+     230.91,
+     1700,
+     240,
+     380
+    ],
+    [
+     234.88,
+     500,
+     330,
+     700
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2
+  },
+  {
+   "c": "duckbill",
+   "t0": 235.18,
+   "t1": 238.47,
+   "keys": [
+    [
+     235.18,
+     1524,
+     335,
+     160
+    ]
+   ],
+   "fade_in": 0.3,
+   "fade_out": 0.2
+  },
+  {
+   "c": "duckbill_farm",
+   "t0": 238.47,
+   "t1": 246.07,
+   "keys": [
+    [
+     238.47,
+     2300,
+     749,
+     900
+    ],
+    [
+     241.28,
+     1250,
+     749,
+     900
+    ],
+    [
+     246.12,
+     1200,
+     749,
+     900
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "wob": [
+    5,
+    1.4,
+    1.2
+   ]
+  },
+  {
+   "c": "duckbill_herd",
+   "t0": 247.62,
+   "t1": 252.19,
+   "keys": [
+    [
+     247.62,
+     300,
+     780,
+     520
+    ],
+    [
+     252.19,
+     760,
+     780,
+     520
+    ]
+   ],
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "wob": [
+    5,
+    1.4,
+    1.2
+   ]
+  }
+ ],
+ "shakes": [
+  [
+   29.16,
+   10,
+   0.4
+  ],
+  [
+   44.94,
+   18,
+   0.4
+  ],
+  [
+   234.04,
+   8,
+   0.3
+  ]
+ ],
+ "sfx": [
+  {
+   "kind": "file",
+   "file": "ominous",
+   "t": 9.94,
+   "gain": 0.6,
+   "dur": 2.5
+  },
+  {
+   "kind": "file",
+   "file": "suspense",
+   "t": 18.62,
+   "gain": 0.6,
+   "dur": 2.5
+  },
+  {
+   "kind": "file",
+   "file": "reveal",
+   "t": 29.06,
+   "gain": 0.6
+  },
+  {
+   "kind": "file",
+   "file": "punch",
+   "t": 44.94,
+   "gain": 1.0
+  },
+  {
+   "kind": "file",
+   "file": "impact",
+   "t": 44.99,
+   "gain": 0.6
+  },
+  {
+   "kind": "file",
+   "file": "boing",
+   "t": 69.14,
+   "gain": 0.8
+  },
+  {
+   "kind": "file",
+   "file": "ding_service",
+   "t": 73.88,
+   "gain": 0.8
+  },
+  {
+   "kind": "file",
+   "file": "ominous",
+   "t": 103.46,
+   "gain": 0.6,
+   "dur": 2.5
+  },
+  {
+   "kind": "file",
+   "file": "ding_service",
+   "t": 106.82,
+   "gain": 0.8
+  },
+  {
+   "kind": "file",
+   "file": "suspense",
+   "t": 155.72,
+   "gain": 0.5,
+   "dur": 2.0
+  },
+  {
+   "kind": "file",
+   "file": "ding_service",
+   "t": 160.66,
+   "gain": 0.8
+  },
+  {
+   "kind": "file",
+   "file": "boing",
+   "t": 214.36,
+   "gain": 0.6
+  },
+  {
+   "kind": "file",
+   "file": "reveal",
+   "t": 241.28,
+   "gain": 0.7
+  }
+ ],
+ "music": {
+  "dir": "../music",
+  "level_db": -12,
+  "duck_db": -7,
+  "xfade": 1.5,
+  "release": 0.45,
+  "sections": [
+   {
+    "t0": 0,
+    "t1": 36.94,
+    "file": "siberia_echoes",
+    "start": 0
+   },
+   {
+    "t0": 36.94,
+    "t1": 106.82,
+    "file": "amazon_forest_walk",
+    "start": 4
+   },
+   {
+    "t0": 106.82,
+    "t1": 160.66,
+    "file": "atlantic_fallen",
+    "start": 2
+   },
+   {
+    "t0": 160.66,
+    "t1": 225.18,
+    "file": "glades_secret_garden",
+    "start": 2
+   },
+   {
+    "t0": 225.18,
+    "t1": 252.19,
+    "file": "finale_dreaming_big",
+    "start": 40,
+    "fade_out": 4.0
+   }
+  ],
+  "keys": [
+   [
+    0,
+    2
+   ],
+   [
+    14.1,
+    2
+   ],
+   [
+    14.3,
+    -4
+   ],
+   [
+    18.62,
+    2
+   ],
+   [
+    28.56,
+    4
+   ],
+   [
+    33.08,
+    0
+   ],
+   [
+    36.94,
+    1
+   ],
+   [
+    44.94,
+    4
+   ],
+   [
+    45.9,
+    0
+   ],
+   [
+    70.6,
+    2
+   ],
+   [
+    73.88,
+    3
+   ],
+   [
+    77.5,
+    0
+   ],
+   [
+    100.04,
+    2
+   ],
+   [
+    103.46,
+    -4
+   ],
+   [
+    106.82,
+    3
+   ],
+   [
+    110.14,
+    0
+   ],
+   [
+    140.06,
+    3
+   ],
+   [
+    145.66,
+    2
+   ],
+   [
+    148.3,
+    0
+   ],
+   [
+    155.12,
+    -3
+   ],
+   [
+    160.66,
+    3
+   ],
+   [
+    163.96,
+    0
+   ],
+   [
+    186.66,
+    2
+   ],
+   [
+    188.78,
+    0
+   ],
+   [
+    194.4,
+    -2
+   ],
+   [
+    205.56,
+    1
+   ],
+   [
+    213.86,
+    3
+   ],
+   [
+    216.76,
+    0
+   ],
+   [
+    225.18,
+    1
+   ],
+   [
+    241.28,
+    4
+   ],
+   [
+    246.12,
+    0
+   ],
+   [
+    250.68,
+    -2
+   ],
+   [
+    252.19,
+    -6
+   ]
+  ]
+ }
+}
