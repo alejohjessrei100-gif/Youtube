@@ -1,0 +1,457 @@
+{
+ "title": "Why Man United Cannot Win A Game 😬",
+ "world": "A modern football stadium in the rain at night: wet green pitch with plain white lines, tall floodlights, rows of red seats, red scarves, no text, logos, sponsors, badges, crests or lettering anywhere. Players wear plain red or plain coloured kit with no emblems. The people are invented characters, not real people. Faces are expressive and exaggerated. Calm, family-friendly sports mood.",
+ "look": "Clean, vivid colours, wet reflections, strong floodlight glow, sharp outlines against simple backgrounds; theatrical body language; photoreal cinematic sports drama.",
+ "characters": {
+  "C1": {
+   "name": "Red striker",
+   "kit": "a 26-year-old footballer, athletic build, light brown skin, short black curly hair, short beard, expressive eyebrows; a plain bright red football shirt with no badge, logo or lettering, plain white shorts, red socks and black boots. Signature colours: bright red and white."
+  },
+  "C2": {
+   "name": "Manager",
+   "kit": "a 55-year-old football manager, stocky, tanned face, shaved head, grey stubble; a plain dark navy padded touchline jacket with no badge or logo, dark trousers and a red scarf. Signature colours: navy and a red scarf."
+  },
+  "C3": {
+   "name": "Goalkeeper",
+   "kit": "a 28-year-old goalkeeper, tall and broad, pale skin, blond short hair, tired eyes; a plain bright green long-sleeved goalkeeper shirt with no badge or logo, black shorts and big white gloves. Signature colours: bright green and white gloves."
+  }
+ },
+ "scene_lines": {
+  "S01": "Eleven league games.",
+  "S02": "Zero wins.",
+  "S03": "Manchester United are 19th in the Premier League.",
+  "S04": "That is not a bad run.",
+  "S05": "That is relegation form.",
+  "S06": "Look at the last few weeks.",
+  "S07": "Four goals conceded at Liverpool.",
+  "S08": "Four more at home to Brentford.",
+  "S09": "They even threw away a",
+  "S10": "4-4 draw with",
+  "S11": "Aston Villa, a game that should have been won.",
+  "S12": "Why? Start at the back.",
+  "S13": "Every time the ball is lost, there is a huge gap behind the midfield,",
+  "S14": "and the defenders are left running back.",
+  "S15": "Then look at the front. Chances come. Nobody finishes them.",
+  "S17": "Then the manager.",
+  "S18": "Pochettino said it himself: \"We arrived and we lose three games in two weeks.\"",
+  "S20": "That is not a plan. That is an excuse.",
+  "S21": "Other clubs spend a week fixing a problem.",
+  "S22": "United keep promising to fix it,",
+  "S23": "season after season.",
+  "S24": "One win in the league this season.",
+  "S25": "Five draws.",
+  "S26": "Seven defeats.",
+  "S27": "Big club.",
+  "S28": "Big name.",
+  "S29": "Big shirt.",
+  "S30": "And no idea how to win a football match.",
+  "S32": "So what is the real problem? The players,",
+  "S33": "the manager, or",
+  "S34": "the owners?",
+  "S35": "Comment your answer."
+ },
+ "round1": [
+  {
+   "id": "C1_REF",
+   "kind": "ref",
+   "character": "C1"
+  },
+  {
+   "id": "C2_REF",
+   "kind": "ref",
+   "character": "C2"
+  },
+  {
+   "id": "C3_REF",
+   "kind": "ref",
+   "character": "C3"
+  }
+ ],
+ "round2": [
+  {
+   "id": "S01_FULL",
+   "kind": "full",
+   "desc": "C1_REF kneels on the wet pitch of an empty floodlit stadium, hands on his thighs, head bowed, rain falling; rows of empty red seats behind him, nobody else.",
+   "attach": [
+    "C1_REF"
+   ],
+   "camera": "slight low angle, from the knees up, 50 mm lens look",
+   "light": "floodlit night light, wet pitch reflections",
+   "used_in": [
+    "S01"
+   ]
+  },
+  {
+   "id": "S02_INS",
+   "kind": "insert",
+   "desc": "a single muddy football lying alone on the white centre-circle line of a wet pitch, raindrops bouncing around it",
+   "camera": "close-up, slightly high angle, macro lens look",
+   "light": "floodlit night light, wet pitch reflections",
+   "used_in": [
+    "S02"
+   ]
+  },
+  {
+   "id": "S03_FULL",
+   "kind": "full",
+   "desc": "Wide shot of a huge football stadium at dusk, thousands of empty red seats, a few scattered fans in red scarves, dark clouds above, floodlights glowing, wet empty pitch; no players.",
+   "attach": [],
+   "camera": "eye level, very wide, deep focus",
+   "light": "blue dusk light with warm floodlights",
+   "used_in": [
+    "S03"
+   ]
+  },
+  {
+   "id": "S04_FULL",
+   "kind": "full",
+   "desc": "C1_REF stands facing the camera with his hands on his hips, jaw tight, tired and frustrated, rain on his face; floodlit stadium blurred behind him, nobody else.",
+   "attach": [
+    "C1_REF"
+   ],
+   "camera": "eye level, from the waist up, 50 mm lens look",
+   "light": "floodlit night light, wet pitch reflections",
+   "used_in": [
+    "S04"
+   ]
+  },
+  {
+   "id": "S05_INS",
+   "kind": "insert",
+   "desc": "a row of empty red stadium seats, one seat folded up, a single red scarf left on the seat beside it, shallow depth of field",
+   "camera": "close-up, low angle, 85 mm lens look",
+   "light": "cold floodlit night light",
+   "used_in": [
+    "S05"
+   ]
+  },
+  {
+   "id": "S06_FULL",
+   "kind": "full",
+   "desc": "Wide view of a rain-soaked pitch at night under floodlights, puddles shining on the grass, mist, empty stands all around, no people.",
+   "attach": [],
+   "camera": "eye level, wide, deep focus",
+   "light": "floodlit night light, wet pitch reflections",
+   "used_in": [
+    "S06"
+   ]
+  },
+  {
+   "id": "S07_FULL",
+   "kind": "full",
+   "desc": "C3_REF sits on the grass inside his goal, glancing back over his shoulder at a football resting in the net behind him, shoulders slumped; rainy stadium behind, nobody else.",
+   "attach": [
+    "C3_REF"
+   ],
+   "camera": "eye level, from the knees up, 35 mm lens look",
+   "light": "floodlit night light, wet pitch reflections",
+   "used_in": [
+    "S07"
+   ]
+  },
+  {
+   "id": "S08_INS",
+   "kind": "insert",
+   "desc": "the back of a football goal net with a muddy ball caught in the netting, raindrops on the white strings",
+   "camera": "close-up, slightly low angle, macro lens look",
+   "light": "floodlit night light, wet pitch reflections",
+   "used_in": [
+    "S08"
+   ]
+  },
+  {
+   "id": "S09_FULL",
+   "kind": "full",
+   "desc": "Seen from behind, a group of ten red-shirted players walking slowly across the wet pitch with their heads down, towards the tunnel, floodlights shining ahead.",
+   "attach": [],
+   "camera": "low angle from behind, wide",
+   "light": "floodlit night light",
+   "used_in": [
+    "S09"
+   ]
+  },
+  {
+   "id": "S10_FULL",
+   "kind": "full",
+   "desc": "A crowd of fans in red scarves and hats sitting in the stands, some with their hands over their faces, others staring blankly at the pitch, rain in the floodlights.",
+   "attach": [],
+   "camera": "eye level, medium-wide, 35 mm lens look",
+   "light": "floodlit night light",
+   "used_in": [
+    "S10"
+   ]
+  },
+  {
+   "id": "S11_FULL",
+   "kind": "full",
+   "desc": "C1_REF stands in the rain with both hands on top of his head, looking up at the night sky, disbelief on his face; blurred floodlights behind him, nobody else.",
+   "attach": [
+    "C1_REF"
+   ],
+   "camera": "slight low angle, from the waist up, 50 mm lens look",
+   "light": "floodlit night light, wet pitch reflections",
+   "used_in": [
+    "S11"
+   ]
+  },
+  {
+   "id": "S12_FULL",
+   "kind": "full",
+   "desc": "Four red-shirted defenders stand in a line looking at each other and shrugging, confused, big open green space behind them and a goal far back; floodlit pitch, nobody else.",
+   "attach": [],
+   "camera": "eye level, wide, deep focus",
+   "light": "floodlit night light, wet pitch reflections",
+   "used_in": [
+    "S12"
+   ]
+  },
+  {
+   "id": "S13_FULL",
+   "kind": "full",
+   "desc": "High aerial view of a football pitch at night: a cluster of red-shirted players at the top of the frame, a cluster of defenders at the bottom, and a huge empty stretch of grass between them; floodlit, rain.",
+   "attach": [],
+   "camera": "high angle, overhead, wide lens look",
+   "light": "floodlit night light, wet pitch reflections",
+   "used_in": [
+    "S13"
+   ]
+  },
+  {
+   "id": "S14_FULL",
+   "kind": "full",
+   "desc": "Four red-shirted defenders sprinting back towards their own goal in a line, arms pumping, mouths open, grass flying up; floodlit pitch behind them.",
+   "attach": [],
+   "camera": "low angle from the front, wide",
+   "light": "floodlit night light, wet pitch reflections",
+   "used_in": [
+    "S14"
+   ]
+  },
+  {
+   "id": "S15A_FULL",
+   "kind": "full",
+   "desc": "C1_REF dribbles a football in the penalty area, about to strike the ball, leg swinging back, eyes locked on the ball; goal and net ahead of him, rainy floodlit stadium, nobody else.",
+   "attach": [
+    "C1_REF"
+   ],
+   "camera": "eye level, full body, 35 mm lens look",
+   "light": "floodlit night light, wet pitch reflections",
+   "used_in": [
+    "S15"
+   ]
+  },
+  {
+   "id": "S15B_FULL",
+   "kind": "full",
+   "edit_of": "S15A_FULL",
+   "change": "the ball has sailed high over the goal into the dark sky, he has both hands on his head and his mouth is open in despair; same place, framing and light",
+   "used_in": [
+    "S15"
+   ]
+  },
+  {
+   "id": "S17_FULL",
+   "kind": "full",
+   "desc": "C2_REF stands alone on the touchline with his arms folded, watching the pitch with a stern face, rain dripping from his jacket; a dugout and empty red seats behind him, nobody else.",
+   "attach": [
+    "C2_REF"
+   ],
+   "camera": "eye level, from the knees up, 50 mm lens look",
+   "light": "floodlit night light, cold rain",
+   "used_in": [
+    "S17"
+   ]
+  },
+  {
+   "id": "S18A_FULL",
+   "kind": "full",
+   "desc": "C2_REF sits at a press-conference table with two plain black microphones in front of him, hands clasped, speaking calmly with a tired expression; plain dark backdrop, nobody else.",
+   "attach": [
+    "C2_REF"
+   ],
+   "camera": "eye level, from the waist up, 50 mm lens look",
+   "light": "soft indoor light",
+   "used_in": [
+    "S18"
+   ]
+  },
+  {
+   "id": "S18B_FULL",
+   "kind": "full",
+   "edit_of": "S18A_FULL",
+   "change": "he now rubs his forehead with one hand and shrugs, eyes closed in exhaustion; same place, framing and light",
+   "used_in": [
+    "S18"
+   ]
+  },
+  {
+   "id": "S20_INS",
+   "kind": "insert",
+   "desc": "a tactics whiteboard covered in tangled arrows and crossed-out circles with a big smudged rubbed-out patch in the middle, a marker pen on the ledge, no text",
+   "camera": "close-up, slightly high angle, 50 mm lens look",
+   "light": "cold indoor light",
+   "used_in": [
+    "S20"
+   ]
+  },
+  {
+   "id": "S21_FULL",
+   "kind": "full",
+   "desc": "A sunny training ground: a coach in a blue tracksuit calmly drawing a plan on a small whiteboard while players in sky-blue training tops listen and nod, green grass, blue sky.",
+   "attach": [],
+   "camera": "eye level, medium-wide, 35 mm lens look",
+   "light": "bright sunny daylight",
+   "used_in": [
+    "S21"
+   ]
+  },
+  {
+   "id": "S22_FULL",
+   "kind": "full",
+   "desc": "C2_REF raises one finger in the air as if making a promise, a hopeful forced smile, rain behind him; dark stadium exterior, nobody else.",
+   "attach": [
+    "C2_REF"
+   ],
+   "camera": "eye level, from the waist up, 50 mm lens look",
+   "light": "cold blue dusk light",
+   "used_in": [
+    "S22"
+   ]
+  },
+  {
+   "id": "S23_INS",
+   "kind": "insert",
+   "desc": "a dusty glass trophy cabinet with shelves of old silver cups and one empty gap in the centre of the middle shelf",
+   "camera": "close-up, eye level, 50 mm lens look",
+   "light": "dim warm light",
+   "used_in": [
+    "S23"
+   ]
+  },
+  {
+   "id": "S24_INS",
+   "kind": "insert",
+   "desc": "a close-up of a hand in a red sleeve holding up one single finger, fingers of the other hand folded, blurred red seats behind",
+   "camera": "close-up, eye level, 85 mm lens look",
+   "light": "cold floodlit light",
+   "used_in": [
+    "S24"
+   ]
+  },
+  {
+   "id": "S25_INS",
+   "kind": "insert",
+   "desc": "a close-up of an open hand in a red sleeve showing five fingers spread wide, blurred wet pitch behind",
+   "camera": "close-up, eye level, 85 mm lens look",
+   "light": "cold floodlit light",
+   "used_in": [
+    "S25"
+   ]
+  },
+  {
+   "id": "S26_FULL",
+   "kind": "full",
+   "desc": "C1_REF sits on a bench in the dugout with a white towel over his head and shoulders, staring at the floor, drained and sad; wet touchline behind, nobody else.",
+   "attach": [
+    "C1_REF"
+   ],
+   "camera": "eye level, from the waist up, 50 mm lens look",
+   "light": "cold floodlit light",
+   "used_in": [
+    "S26"
+   ]
+  },
+  {
+   "id": "S27_FULL",
+   "kind": "full",
+   "desc": "Exterior of a giant red-brick football stadium at dusk, glowing windows and floodlights, a line of tiny fans in red scarves walking towards it, dramatic clouds, no text or signs.",
+   "attach": [],
+   "camera": "low angle, very wide",
+   "light": "golden dusk light",
+   "used_in": [
+    "S27"
+   ]
+  },
+  {
+   "id": "S28_INS",
+   "kind": "insert",
+   "desc": "a red wool football scarf hanging on a metal stadium railing, stripes swaying, blurred empty stands behind",
+   "camera": "close-up, eye level, 85 mm lens look",
+   "light": "golden dusk light",
+   "used_in": [
+    "S28"
+   ]
+  },
+  {
+   "id": "S29_INS",
+   "kind": "insert",
+   "desc": "a plain red football shirt with no badge hanging on a hook in an empty dressing room, a pair of boots beneath it on a bench",
+   "camera": "close-up, slightly low angle, 50 mm lens look",
+   "light": "soft warm indoor light",
+   "used_in": [
+    "S29"
+   ]
+  },
+  {
+   "id": "S30_FULL",
+   "kind": "full",
+   "desc": "C1_REF scratches his head with one hand and stares down at a football on the grass, genuinely puzzled, eyebrows raised; floodlit stadium behind him, nobody else.",
+   "attach": [
+    "C1_REF"
+   ],
+   "camera": "eye level, full body, 35 mm lens look",
+   "light": "floodlit night light, wet pitch reflections",
+   "used_in": [
+    "S30"
+   ]
+  },
+  {
+   "id": "S32_FULL",
+   "kind": "full",
+   "desc": "Seen from behind, a group of red-shirted players standing together in a dark stadium tunnel, looking out towards a bright floodlit pitch, rain falling.",
+   "attach": [],
+   "camera": "low angle from behind, medium-wide",
+   "light": "dark tunnel with bright floodlights ahead",
+   "used_in": [
+    "S32"
+   ]
+  },
+  {
+   "id": "S33_FULL",
+   "kind": "full",
+   "desc": "C2_REF stands on the touchline with his hands on his hips looking down at the grass, shoulders heavy; rain and empty red seats behind him, nobody else.",
+   "attach": [
+    "C2_REF"
+   ],
+   "camera": "eye level, from the knees up, 50 mm lens look",
+   "light": "cold floodlit night light",
+   "used_in": [
+    "S33"
+   ]
+  },
+  {
+   "id": "S34_FULL",
+   "kind": "full",
+   "desc": "a man in his sixties in an expensive grey suit stands in a glass executive box with arms crossed, looking down at the pitch with a cold, calm expression; empty leather seats and a window with floodlights behind him, nobody else.",
+   "attach": [],
+   "camera": "eye level, from the waist up, 50 mm lens look",
+   "light": "warm indoor light with cool window glow",
+   "used_in": [
+    "S34"
+   ]
+  },
+  {
+   "id": "S35_FULL",
+   "kind": "full",
+   "desc": "C1_REF points straight at the camera with one finger, eyebrows raised, a challenging look; floodlit stadium blurred behind him, nobody else.",
+   "attach": [
+    "C1_REF"
+   ],
+   "camera": "eye level, from the waist up, 35 mm lens look",
+   "light": "floodlit night light, wet pitch reflections",
+   "used_in": [
+    "S35"
+   ]
+  }
+ ]
+}
