@@ -43,8 +43,7 @@ FACE = (
 )
 NEG = (
     "Avoid: text, letters, captions, watermark, logo, frame, border, film grain, cartoon or anime style, 3D render "
-    "look, extra people, extra limbs or fingers, distorted faces, closed eyes, modern objects, swastikas or any "
-    "extremist symbols, gore."
+    "look, extra people, extra limbs or fingers, distorted faces, closed eyes, modern objects."
 )
 
 
