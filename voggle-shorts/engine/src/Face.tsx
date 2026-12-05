@@ -1,4 +1,4 @@
-// Cartoon eye (E1-E7) and mouth (M0-M11) sticker library, MASTER_BLUEPRINT §4 / reports/02.
+// Cartoon eye (E1-E7) and mouth (M0-M11) sticker library, blueprint.md §4.
 // Flat fills only: white #FFF, black #000, tongue #EA5B4C. Drawn in unit boxes, then placed on
 // the face geometry measured by scripts/faces.py (image pixel space of the layer).
 import React from 'react';

@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, Img, staticFile, useCurrentFrame, useVideoConfig, spring, Easing} from 'remotion';
+import {AbsoluteFill, Freeze, Img, OffthreadVideo, staticFile, useCurrentFrame, useVideoConfig, spring, Easing} from 'remotion';
 import {Ease, Key, Layer, Loop, Shot as ShotT, Timeline} from './types';
 import {grade} from './grades';
 import {FaceOverlay, activeExpr} from './Face';
@@ -134,7 +134,7 @@ const LayerView: React.FC<{L: Layer; shot: ShotT; t: number; tl: Timeline; cam: 
     asset = L.flipbook.assets[n % L.flipbook.assets.length];
   }
   const geo = tl.faces[asset];
-  const full = L.kind === 'bg' || L.kind === 'full' || L.kind === 'insert';
+  const full = L.kind === 'bg' || L.kind === 'full' || L.kind === 'insert' || L.kind === 'clip';
   const depth = L.depth ?? (L.kind === 'bg' ? 0 : 1);
   const k = DEPTH_K(depth);
   const camS = 1 + (cam.s - 1) * k;
@@ -300,11 +300,12 @@ const LayerView: React.FC<{L: Layer; shot: ShotT; t: number; tl: Timeline; cam: 
     const base = L.base ?? [0.5, 0.95];
     // continuous 'alive' motion of the subject: slow sway about the feet + breathing scale.
     // Pivot = base (feet), so the character never floats; scaled by energy and L.sway (0 turns it off).
+    // Default amplitude is deliberately small (0.9 deg rock, 0.8 % breathing): stills hold cleanly between pulses and swaps; raise L.sway for a lively subject.
     const swE = E * (L.sway ?? 1);
     const ph = (sd % 628) / 100, ts = t - shot.start;
-    const swayR = swE * 2.0 * Math.sin((2 * Math.PI * ts) / 1.5 + ph);
-    const swayS = 1 + swE * 0.02 * Math.sin((2 * Math.PI * ts) / 1.2 + ph * 1.3);
-    const swayX = swE * 0.006 * W * Math.sin((2 * Math.PI * ts) / 3.1 + ph * 0.7);
+    const swayR = swE * 0.9 * Math.sin((2 * Math.PI * ts) / 1.5 + ph);
+    const swayS = 1 + swE * 0.008 * Math.sin((2 * Math.PI * ts) / 1.2 + ph * 1.3);
+    const swayX = swE * 0.002 * W * Math.sin((2 * Math.PI * ts) / 3.1 + ph * 0.7);
     // pose swap that keeps the first image's background: the new pose's cut-out is moved and scaled so its
     // face lands where the original face was (same place, new pose)
     const keep = !!activeSwap?.keepBg;
@@ -355,8 +356,17 @@ const LayerView: React.FC<{L: Layer; shot: ShotT; t: number; tl: Timeline; cam: 
       <AbsoluteFill style={{transform: `translate(${camX}px, ${camY}px) scale(${camS})`, transformOrigin: origin, opacity: (L.opacity ?? 1) * aop}}>
         <AbsoluteFill style={{filter: filters || undefined, transform: `translate(${ax}px, ${ay}px) rotate(${arot}deg) scale(${asc})`,
           transformOrigin: `${pv[0] * 100}% ${pv[1] * 100}%`}}>
-          <Img src={img} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
-          {faceLayer(geo?.w ?? W, geo?.h ?? H)}
+          {L.kind === 'clip' ? (() => {
+            // a short animated clip (physical verbs: walking, falling, galloping ...): plays from the shot start, holds its last frame
+            const c = L.clip ?? {};
+            const vid = (
+              <OffthreadVideo src={staticFile(`p/${tl.slug}/${asset}.mp4`)} muted playbackRate={c.rate ?? 1}
+                startFrom={Math.round((c.from ?? 0) * fps)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+            );
+            const done = c.dur !== undefined && t - shot.start >= c.dur / (c.rate ?? 1);
+            return done ? <Freeze frame={Math.max(0, Math.round((c.dur ?? 0) / (c.rate ?? 1) * fps) - 1)}>{vid}</Freeze> : vid;
+          })() : <Img src={img} style={{width: '100%', height: '100%', objectFit: 'cover'}} />}
+          {L.kind !== 'clip' && faceLayer(geo?.w ?? W, geo?.h ?? H)}
         </AbsoluteFill>
       </AbsoluteFill>
     );

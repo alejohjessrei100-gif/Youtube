@@ -7,7 +7,7 @@ Built from a full analysis of two reference Shorts from the same channel. Both w
 | pirates | Julius Caesar ransomed by pirates | 157.4 s | ~85 | 537 |
 | spy | Juan Pujol (Garbo), the WWII double agent who invented his agents | 163.2 s | ~88 | 551 |
 
-The specialist reports behind each section, with timestamped evidence and Observed / Inferred / Assumption labels, are in `reports/`. Where reports disagreed, the resolution is stated below and marked **Resolved**.
+Everything the pipeline needs is in `reference/` (this file, `shot-menu.md`, `beats-format.md`, `prompt-system.md`); the shot templates and the exact grade and sticker specs are inlined there and in the engine code (`engine/src/grades.ts`, `engine/src/Face.tsx`). Where the source analysis disagreed with itself, the resolution is stated below and marked **Resolved**.
 
 ---
 
@@ -51,7 +51,7 @@ A topic must pass at least 7 of these 9; items 1–3 are mandatory.
 6. An early promise or threat pays off late.
 7. The ending fits in one ironic line.
 8. It has a "wait, that's real?" trigger (a famous name in a surprising role, or a nobody inside a famous event).
-9. It has a visually distinctive era and stays PG-13 when told deadpan.
+9. It has a visually distinctive era or setting and stays PG-13 when told deadpan. Modern stories (up to the 2010s) work too: science, space, medicine, sport, nature and animal stories (a toad, a bear, a chicken) get cartoon eyes the same way (hand-placed with `extraFaces`).
 
 ### 2.2 Script numbers
 - 520–560 words, 28–33 sentences, 150–165 s at 200–210 wpm. The hook runs at 220–235 wpm and the last line at about 180.
@@ -60,7 +60,7 @@ A topic must pass at least 7 of these 9; items 1–3 are mandatory.
 - A pivot word (But / So / Instead / Which meant / Then / Until) every 8–10 s, 16–19 per video. 40–50 % of sentences open with And/So/But/Which/Then.
 - At least 9 concrete specifics, about one every 15 s. Numbers are spelled out, except years.
 - Use "..." 3–13 times, only right before a reveal.
-- Voice: third person, past tense, deadpan British (British spelling), contractions, plain words (about 4.3 letters each), at least 4 idioms. No "!", no "?", no hype adjectives, no "you".
+- Voice: third person, deadpan British (British spelling), contractions, plain words (about 4.3 letters each), at least 4 idioms. No hype adjectives. **Loosened:** the reference channel's newer scripts are casual and punchy: they may use a mild swear when it's funny, an occasional "you'd think…" aside to the viewer, and quoted dialogue even in long videos ("Where did that come from?"). Keep "!" and "?" rare. Use whichever register fits the story; the old strict no-"you" rule was over-fitted to two reference videos.
 - Irony quota: an inverted emotion, dramatic irony, situational irony, and understatement of something brutal.
 
 ### 2.3 Beat template (~160 s, ~545 words)
@@ -75,7 +75,7 @@ A topic must pass at least 7 of these 9; items 1–3 are mandatory.
 | 6 | Complication | 100–122 s | 65–75 | A third party or authority blocks or misreads him. |
 | 7 | Climax | 122–145 s | 90–105 | He beats the obstacle; a big-number execution. |
 | 8 | Twist payoff | 145–155 s (~94 %) | 20–60 | "…one small mercy..." then a darker or ironic twist that pays off the beat-3 plant. |
-| 9 | Kicker | last 3–7 s | 9–25 | One sentence starting with "And": a name reveal or callback, said as understatement. Full stop. **No CTA, no outro.** |
+| 9 | Kicker | last 3–7 s | 9–25 | One sentence: a name reveal, a callback, or a dry ironic punchline ("…and seven years later NASA sent him to walk on the moon."), said as understatement. It may start with "And" but doesn't have to. Full stop. **No CTA, no outro.** |
 
 **Name strategy:** a famous hero is withheld until the kicker, using 3–5 rotating epithets. An obscure hero is named at 15–20 s.
 
@@ -133,7 +133,7 @@ A topic must pass at least 7 of these 9; items 1–3 are mandatory.
 ### 3.6 Image prompt style block (append to every prompt)
 > Photorealistic cinematic film still, vertical 9:16 composition, high-budget historical drama look. Real-looking actors with natural proportions, clean smooth skin, pristine period-accurate costumes and props with rich fabric, leather, brass and wood textures. Subject centred and sharp, face fully visible and clearly lit, three-quarter or frontal view. Shallow depth of field, 50–85 mm lens at f/2.8, softly blurred detailed background. Soft large key light from front-side, gentle fill, warm golden rim light on hair and shoulders, subtle atmospheric haze. Low-key cinematic contrast with highlights held below clipping, soft oval vignette. No film grain. Colour grade: {GRADE}.
 
-The `{GRADE}` options are WARM, COOL, NIGHT, MONO, ANGER and VILLAIN; the exact wording for each is in `reports/01`.
+The `{GRADE}` options are WARM, COOL, NIGHT, MONO, ANGER and VILLAIN; the exact settings for each are in `engine/src/grades.ts`; the prompt wording is in `prompt-system.md`.
 
 **Negative prompt:**
 - cartoon, anime, illustration, 3D render
@@ -160,7 +160,7 @@ The `{GRADE}` options are WARM, COOL, NIGHT, MONO, ANGER and VILLAIN; the exact 
 - Slightly irregular black outline at 6 % of eye width.
 
 ### 4.3 Library
-Full SVG geometry is in `reports/02`.
+The full sticker geometry is in `engine/src/Face.tsx`.
 - **Eyes:**
   - E1 round open
   - E2 pin-prick terror
@@ -234,7 +234,7 @@ Full SVG geometry is in `reports/02`.
 - **Ending:** an ironic wide payoff (ELS, 2.5–3 s), then a **smug close-up of the hero looking toward the lens** under the kicker.
 
 ### 5.6 Shot menu
-There are 19 templates, T1–T19, in `reports/03`: hook tableau, establishing place, action, hero low-angle, reaction MCU, punch-in, crowd reaction, over-the-shoulder pair, object insert, number build-up, scale shot, map route, imagined scene, flashback echo, time tableau, grade-flip turn, back-view walk-off, ironic wide payoff and outro smug MCU. **The storyboard step picks from this menu.**
+There are 19 templates, T1–T19, listed in `shot-menu.md`: hook tableau, establishing place, action, hero low-angle, reaction MCU, punch-in, crowd reaction, over-the-shoulder pair, object insert, number build-up, scale shot, map route, imagined scene, flashback echo, time tableau, grade-flip turn, back-view walk-off, ironic wide payoff and outro smug MCU. **The storyboard step picks from this menu.**
 
 ---
 
@@ -284,8 +284,8 @@ There are 19 templates, T1–T19, in `reports/03`: hook tableau, establishing pl
 | Master | **−17.5 LUFS** integrated (±0.5), loudness range ≤ 2.5 LU, true peak −0.5 dBTP |
 | Voice | one consistent channel narrator: low, expressive storyteller (median f0 about 165–180 Hz, span of 18–22 semitones), **200–210 wpm**. Dry, compressed 4:1, de-essed, breaths removed, level within ±1 dB for the whole video |
 | Pauses | **Resolved:** gaps between words measure about 0.1 s and **never exceed 0.3 s**, even at sentence ends (frame-accurate caption data outweighs the RMS estimate). Punctuation shows only as a slightly stretched last word |
-| Music bed | always on, **14–18 dB under the voice** (about −32 dBFS). Dark, minimal, low-register underscore with no beat (or under 80 BPM) and no melody in the voice band. One cue per story, its texture changed 2–3 times (thinner in the quirky middle, low booms at the climax) |
-| Ducking | static, or 3 dB at most |
+| Music bed | always on (**implemented**: `04_beats/sfx.json` → `music`, files in `02_voice/music/`, see beats-format.md "Sound"), **14–18 dB under the voice** (about −32 dBFS). Dark, minimal, low-register underscore with no beat (or under 80 BPM) and no melody in the voice band. One cue per story, its texture changed 2–3 times (thinner in the quirky middle, low booms at the climax) |
+| Ducking | static, or 3 dB at most (the engine ducks the bed by `duck` dB, default −3, while the narrator speaks) |
 | SFX | **1–3 per minute**, literal and diegetic only (phone ring, body fall, crash, climax booms), placed on the action, not the cut, and 5–12 dB under the voice. **No whooshes on cuts, no risers, no comedic stings** |
 | Start and end | the first word starts at 0–0.1 s; hard stop 0.2–0.4 s after the last word; no fades, no intro or outro music |
 
@@ -321,7 +321,7 @@ What never changes:
 ## 9. Style checklist (use it while planning; after a render, run `quick_check.py`)
 
 1. Duration 150–165 s; 520–560 words; wpm 200–210.
-2. The hook states the paradox by 15 s; the midpoint turn is at 50–55 %; the kicker starts with "And"; no CTA.
+2. The hook states the paradox by 15 s; the midpoint turn is at 50–55 %; the kicker is an understated reveal, callback or ironic punchline; no CTA.
 3. Mean shot length 1.8–2.0 s; the first 10 s has 8 or more shots; 100 % of sentence starts are cuts; every cut is on a word onset.
 4. A visual change every 1.3 s or less on average; no shot over 4.7 s.
 5. At least 75 % of shots carry a face overlay; no mouth over hands or cups; 2 swaps per shot at most; no lip-sync.

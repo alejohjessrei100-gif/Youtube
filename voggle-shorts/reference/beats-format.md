@@ -157,8 +157,39 @@ The reference is **keyframed, layered stills**, not video. Every shot must move 
 ```
 
 ### Continuous subject motion
-- Every split subject now sways about its feet and "breathes" all through the shot (`Shot.tsx`: about 2° at 1.5 s, scale ±2 % at 1.2 s), scaled by shot `energy` and by the layer's `sway` setting (0 turns it off, 2 doubles it). The feet stay fixed, so nothing floats.
-- Smaller motion than this reads as a still image.
+- Every split subject has a small, steady sway about its feet and "breathes" through the shot (`Shot.tsx`: about 0.9° at 1.5 s, scale ±0.8 % at 1.2 s), scaled by shot `energy` and by the layer's `sway` setting (0 turns it off, 2 doubles it). The feet stay fixed, so nothing floats. The default is deliberately gentle: stills should hold cleanly between the eased `camera.pulses` and pose swaps, which do the real work.
+- Raise `"sway": 1.5–2` only for a lively subject (dancing, trembling).
 - Set `"sway": 0` on any split layer where the sway tears an edge or reveals the filled-in background badly.
 - Cartoon eye size is **0.26 × face size**. WARM grade: saturate 1.45, contrast 0.9, brightness 0.8, tint 0.08. COOL: saturate 0.95, brightness 0.82. Default vignette **0.75**. Cartoon eye whites stay bright white under every grade.
 - **Faces on named groups:** when a shot shows a small named group (generals, hunters, the men with sticks) with 2–4 clearly visible faces of at least 4 % of the image width, list those face indices in `mainFaces` and give the group one shared expression. Leave crowds, side views and faces in the caption band without stickers. Plan stories so a face is on screen in at least 60 % of shots.
+
+
+## Animated clips (`kind: "clip"`)
+For a physical verb a still can't sell (walking, falling, galloping, throwing, flapping), use a 1–3 s video clip on up to 15–20 % of shots:
+```json
+{"asset": "K_WALK", "kind": "clip", "clip": {"dur": 2.0, "from": 0, "rate": 1}}
+```
+- The file is `06_images/K_WALK.mp4`. The user makes it from one of the project's stills with any image-to-video tool; it should be 9:16 and the same look as the stills. `build_timeline.py` reports a missing file as an ERROR.
+- It plays from the start of the shot, muted, and holds its last frame after `dur` seconds (`from` = seconds into the file, `rate` = speed). It behaves like a full plate for camera moves, grades and the vignette.
+- Clips get no cartoon faces (the faces would not track the moving head). Use a clip for body action: wide or medium shots, backs, hands, animals running; cut to a still with stickers for the reaction.
+
+## Hand-placed faces (`extraFaces`) — animals, puppets, statues, side views
+MediaPipe finds human faces only. Anything else (a toad, a bear, a chicken, a statue, a cartoon, a profile) gets its eyes and mouth placed by hand, as fractions of the image:
+```json
+"extraFaces": {
+  "S12_FULL": [{"eyes": [[0.41, 0.30], [0.55, 0.29]], "mouth": [0.48, 0.38], "size": 0.20, "eyeW": 0.07, "skin": "#6a7a4a"}]
+}
+```
+- `eyes` = the two eye centres, `mouth` = the mouth centre, `size` = face width / image width (sets the default eye and mouth size), optional `eyeW` (eye size / image width; animals look best with big eyes, about 0.3 × `size`), `mouthW`, `roll` (degrees), `yaw` (−1..1, 0 = frontal), `skin` (halo colour on dark skin).
+- Find the coordinates by opening the image and reading off the eyes and mouth (or the debug image in `07_layers/_debug/`). The faces are added after `mainFaces` selection, so they always show; face indices count left to right over all kept faces, so give them expressions with `faces` as usual.
+- `07_layers/faces_manual.json` does the same at detection time (pixel coordinates, appended to `faces.json` every time `faces.py` runs): use it for faces you want in every project build, and with `{"patchNear": [x, y], "yaw": 0.8}` to correct one detected face.
+
+## Sound (`04_beats/sfx.json`)
+```json
+{"music": [{"file": "underscore.mp3", "t": 0, "db": -16, "fade_in": 1.5, "fade_out": 3, "duck": -3,
+            "keys": [{"w": 40, "db": -20}, {"w": 200, "db": -14}]}],
+ "cues":  [{"id": "door", "file": "door_creak.mp3", "w": 3, "dt": -0.2, "dur": 2.0, "db": -16}]}
+```
+- **Music bed** (`music`): file in `02_voice/music/`. `db` is relative to the normalised track (−16 LUFS), so −16 puts it 14–18 dB under the voice. `t`/`w` and `to`/`to_w` set where it starts and ends (default: the whole video), `loop` repeats a short track, `fade_in` / `fade_out` in seconds, `duck` = extra dB while the narrator speaks (default −3, ramped 0.25 s), `keys` = level changes in dB on words (a thinner bed in the quirky middle, louder at the climax). Several music entries can follow each other for a change of texture.
+- **SFX cues** (`cues`): file in `02_voice/sfx/`, anchored on a word with `w` (or `t` seconds) plus `dt` seconds, `dur` = how long to play it, `db` relative to −12 LUFS (default −8; use −10 to −20 so it sits under the voice). Literal and diegetic, placed where the thing happens on screen, never on cuts or transitions.
+- Keep sounds in `02_voice/sfx/` and `02_voice/music/` (sub-folders); `align.py` takes the audio file in the `02_voice/` root as the narration.

@@ -64,6 +64,39 @@ def main():
             keep = fl if (len(fl) <= 2 or B.get("everyoneFaces")) else []
         keep = [g for g in keep if g["faceW"] >= B.get("minFaceW", 0.04) * v.get("w", 1080)]
         faces[a] = dict(v, faces=keep)
+    # Hand-placed faces for animals, puppets, statues, side views or anything MediaPipe cannot find:
+    # beats.json "extraFaces": {asset: [{"eyes": [[x, y], [x, y]], "mouth": [x, y], "size": 0.14,
+    #   "eyeW": 0.04, "roll": 0, "yaw": 0, "skin": "#9a8a70"}]}   all x/y/size/eyeW as FRACTIONS of the image width/height.
+    # They are added after the face selection above, so they always show; indices follow the left-to-right order of
+    # all kept faces (look at 07_layers/_debug or the storyboard to count). Hide one with {"face": n, "hidden": true}.
+    for a, specs in B.get("extraFaces", {}).items():
+        for ak in (a, a + "__fg"):
+            if ak not in faces and ak == a:
+                from PIL import Image
+                ip = d(proj, "layers") / f"{a}.png"
+                if not ip.exists():
+                    errs.append(f"extraFaces: {a}.png not found in 07_layers/")
+                    continue
+                with Image.open(ip) as im0:
+                    faces[a] = {"w": im0.width, "h": im0.height, "faces": []}
+            if ak not in faces:
+                continue
+            fw_img, fh_img = faces[ak]["w"], faces[ak]["h"]
+            new_faces = []
+            for sp in specs:
+                (lx, ly), (rx, ry) = sp["eyes"]
+                mx, my = sp["mouth"]
+                lx, rx, mx = lx * fw_img, rx * fw_img, mx * fw_img
+                ly, ry, my = ly * fh_img, ry * fh_img, my * fh_img
+                size = float(sp.get("size", 0.12)) * fw_img
+                eye_w = float(sp["eyeW"]) * fw_img if "eyeW" in sp else size * 0.26
+                new_faces.append({"eyeL": [round(lx, 1), round(ly, 1)], "eyeR": [round(rx, 1), round(ry, 1)], "eyeW": round(eye_w, 1),
+                                  "mouth": [round(mx, 1), round(my, 1)], "mouthW": round(float(sp.get("mouthW", 0.25 * size / fw_img)) * fw_img if "mouthW" in sp else size * 0.25, 1),
+                                  "faceW": round(size, 1), "faceH": round(size * 1.2, 1),
+                                  "center": [round((lx + rx) / 2, 1), round((min(ly, ry) + my) / 2, 1)],
+                                  "roll": float(sp.get("roll", 0)), "yaw": float(sp.get("yaw", 0)),
+                                  "browY": round(min(ly, ry) - size * 0.15, 1), "moustache": False, "skin": sp.get("skin", "#9a8060")})
+            faces[ak] = dict(faces[ak], faces=sorted(faces[ak]["faces"] + new_faces, key=lambda g: g["center"][0]))
     boxes = {}
 
     shots = B["shots"]
@@ -118,6 +151,10 @@ def main():
                 L2["flipbook"] = {"assets": fb["assets"], "every": fb.get("every", 2),
                                   "t0": at(fb.get("from")), "t1": at(fb.get("to"), en) if fb.get("to") is not None else en}
             assets = [L["asset"]] + [sw["asset"] for sw in L.get("swaps", [])]
+            if L["kind"] == "clip":   # animated clip: 06_images/<asset>.mp4 (1-3 s, made from a still with any image-to-video tool)
+                for a in assets:
+                    if not (d(proj, "images") / f"{a}.mp4").exists():
+                        errs.append(f"{s['id']}: clip {a}.mp4 missing in 06_images/")
             # split plates (split_layers.py made <ID>__fg / <ID>__bg): engine moves subject and background apart
             ldir_ = d(proj, "layers")
             L2["split"] = False
@@ -231,9 +268,29 @@ def main():
             t0 = (T(c["w"]) if "w" in c else float(c.get("t", 0))) + float(c.get("dt", 0))
             sfx.append({"src": "sfx_" + Path(c["file"]).stem + ".wav", "t": round(max(0.0, t0), 3),
                         "dur": float(c.get("dur", 1.0)), "vol": round(10 ** (float(c.get("db", -8)) / 20), 4)})
+    # music beds (04_beats/sfx.json "music": [...]): dark low underscore under the whole video, files in 02_voice/music/
+    # {"file", "t" or "w", "to" (s) or "to_w", "db" (default -16 = 14-18 dB under the voice), "fade_in", "fade_out",
+    #  "duck" (extra dB while the narrator speaks, default -3), "loop", "keys": [{"w"|"t", "db"}] texture/level changes}
+    music = []
+    if sfx_path.exists():
+        for m in load_json(sfx_path).get("music", []):
+            t0 = T(m["w"]) if "w" in m else float(m.get("t", 0))
+            t1 = T(m["to_w"]) if "to_w" in m else float(m.get("to", end_all))
+            music.append({"src": "music_" + Path(m["file"]).stem + ".wav", "t": round(t0, 3), "dur": round(max(0.5, t1 - t0), 3),
+                          "vol": round(10 ** (float(m.get("db", -16)) / 20), 4), "loop": bool(m.get("loop", True)),
+                          "fadeIn": float(m.get("fade_in", 1.5)), "fadeOut": float(m.get("fade_out", 3.0)),
+                          "duck": float(m.get("duck", -3)),
+                          "keys": sorted([{"t": round((T(k["w"]) if "w" in k else float(k.get("t", 0))), 3), "db": float(k["db"])} for k in m.get("keys", [])], key=lambda k: k["t"])})
+    speech = []
+    for x in W:
+        a, b = float(x["start"]), float(x["end"])
+        if speech and a - speech[-1][1] < 0.35:
+            speech[-1][1] = max(speech[-1][1], b)
+        else:
+            speech.append([round(a, 3), round(b, 3)])
     slug = proj.name
     timeline = {"slug": slug, "fps": FPS, "width": 1080, "height": 1920, "duration": end_all,
-                "audio": "vo.wav", "sfx": sfx, "shots": out_shots, "captions": caps,
+                "audio": "vo.wav", "music": music, "speech": speech, "sfx": sfx, "shots": out_shots, "captions": caps,
                 "faces": {a: v for a, v in faces.items()}, "boxes": boxes}
     save_json(d(proj, "beats") / "timeline.json", timeline)
 

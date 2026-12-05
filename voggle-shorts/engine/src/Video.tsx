@@ -37,6 +37,29 @@ const Captions: React.FC<{tl: Timeline}> = ({tl}) => {
   );
 };
 
+// Music bed gain at time t (s): base gain x gain-key automation (dB, linear between keys) x fades x ducking under speech.
+const musicGain = (m: NonNullable<Timeline['music']>[number], speech: [number, number][], t: number) => {
+  let g = m.vol;
+  if (m.keys && m.keys.length) {
+    const ks = m.keys;
+    let db = ks[0].db;
+    if (t >= ks[ks.length - 1].t) db = ks[ks.length - 1].db;
+    else for (let i = 0; i < ks.length - 1; i++) if (t >= ks[i].t && t < ks[i + 1].t) db = ks[i].db + (ks[i + 1].db - ks[i].db) * ((t - ks[i].t) / (ks[i + 1].t - ks[i].t));
+    g *= Math.pow(10, db / 20);
+  }
+  const rel = t - m.t;
+  if (m.fadeIn) g *= Math.min(1, Math.max(0, rel / m.fadeIn));
+  if (m.fadeOut) g *= Math.min(1, Math.max(0, (m.dur - rel) / m.fadeOut));
+  if (m.duck) {
+    // inside speech: full duck; ramps over 0.25 s before / after each spoken phrase
+    let dist = 1e9;
+    for (const [a, b] of speech) dist = Math.min(dist, t < a ? a - t : t > b ? t - b : 0);
+    const inside = Math.min(1, Math.max(0, 1 - dist / 0.25));
+    g *= 1 + (Math.pow(10, m.duck / 20) - 1) * inside;
+  }
+  return g;
+};
+
 export const Video: React.FC<{tl: Timeline}> = ({tl}) => {
   const {fps} = useVideoConfig();
   return (
@@ -52,6 +75,16 @@ export const Video: React.FC<{tl: Timeline}> = ({tl}) => {
       })}
       <Captions tl={tl} />
       <Audio src={staticFile(`p/${tl.slug}/${tl.audio}`)} />
+      {(tl.music ?? []).map((m, i) => {
+        const from = Math.round(m.t * fps);
+        const n = Math.max(2, Math.round(m.dur * fps));
+        return (
+          <Sequence key={`mus${i}`} from={from} durationInFrames={n} layout="none">
+            <Audio src={staticFile(`p/${tl.slug}/${m.src}`)} loop={!!m.loop}
+              volume={(f) => musicGain(m, tl.speech ?? [], (from + f) / fps)} />
+          </Sequence>
+        );
+      })}
       {(tl.sfx ?? []).map((x, i) => {
         // SFX: sparse, literal, 5-12 dB under the voice, cut hard at its end with a 15 ms anti-click ramp
         const from = Math.round(x.t * fps);

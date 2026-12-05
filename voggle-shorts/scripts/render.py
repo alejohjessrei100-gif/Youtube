@@ -37,6 +37,19 @@ def main():
                 if not dst.exists() or dst.stat().st_mtime < f.stat().st_mtime:
                     run([ffmpeg_exe(), "-v", "error", "-y", "-i", str(f), "-af", "acompressor=threshold=-30dB:ratio=4:attack=2:release=120:makeup=6,alimiter=limit=0.89,loudnorm=I=-12:TP=-1.5:LRA=7",
                          "-ar", "48000", "-ac", "2", str(dst)])
+    # animated clips (kind "clip" layers): 06_images/<ID>.mp4 -> served beside the stills
+    for f in d(proj, "images").glob("*.mp4"):
+        dst = pub / f.name
+        if not dst.exists() or dst.stat().st_mtime < f.stat().st_mtime:
+            shutil.copy2(f, dst)
+    # music beds: every file in 02_voice/music/ is loudness-normalised (-16 LUFS); the cue's "db" then sets it under the voice
+    mdir = d(proj, "voice") / "music"
+    if mdir.exists():
+        for f in mdir.iterdir():
+            if f.suffix.lower() in (".mp3", ".wav", ".m4a", ".ogg"):
+                dst = pub / f"music_{f.stem}.wav"
+                if not dst.exists() or dst.stat().st_mtime < f.stat().st_mtime:
+                    run([ffmpeg_exe(), "-v", "error", "-y", "-i", str(f), "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", "48000", "-ac", "2", str(dst)])
     props = ENGINE / "props.json"
     props.write_text('{"tl": ' + tl_path.read_text(encoding="utf-8") + "}", encoding="utf-8")
     out = d(proj, "render") / ("final.mp4" if final else "preview.mp4")

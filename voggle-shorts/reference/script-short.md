@@ -52,11 +52,12 @@ Source: a study of 9 short history Shorts from one channel. This file holds **pa
 11. **Name reveal:** famous names appear mid-story for a "wait, it's HIM?" moment (Newton at 0:08), or at the end as the twist (the Oklahoma State mascot).
 12. **Climax** is a fast run of fragments (shots, falls, the crowd's reaction).
 13. **Kicker: a one-line reframe or moral built on contrast.** For example: "He couldn't fix X, so he gave her Y." "The real gold wasn't in X. It was in Y." "Lost his whole family to the war and found a new one in the middle of it." The callback to the hook image is common.
-14. No CTA, no outro, no question at the end.
+14. No CTA, no outro, no question at the end. The kicker may also be a dry ironic punchline ("…and seven years later NASA sent him to walk on the moon.") instead of a moral.
+15. **Register:** conversational and punchy. Plain words, contractions, an occasional "you'd think…" aside to the viewer, and a mild swear when it's genuinely funny, all allowed.
 
 ## Topic range to rotate across 100 videos
 
-Revenge or justice · underdog hero (child, orphan, servant) · love or sacrifice · famous genius's dumb mistake · rags-to-power betrayal · clever trick or loophole · collective or town story · wartime survival · business genius. Eras span ancient to the 1980s. The format gives one clear emotion per video, named by the title emoji.
+Revenge or justice · underdog hero (child, orphan, servant) · love or sacrifice · famous genius's dumb mistake · rags-to-power betrayal · clever trick or loophole · collective or town story · wartime survival · business genius. Eras span ancient to the 2010s, and stories can be history, sport, science, space, medicine or nature and animal stories (animal faces get hand-placed eyes). The format gives one clear emotion per video, named by the title emoji.
 
 ## Script template (short format, ~90 s, ~260 words)
 

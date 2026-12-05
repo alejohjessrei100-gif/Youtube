@@ -46,6 +46,9 @@ def main():
         for L in s["layers"]:
             if L.get("kind") == "route":
                 continue
+            if L.get("kind") == "clip":   # animated clip: 06_images/<ID>.mp4 (no still / face data needed)
+                missing.update(f"{s['id']}: {L['asset']}.mp4" for _ in [0] if not (d(proj, "images") / f"{L['asset']}.mp4").exists())
+                continue
             names = [L["asset"]] + [sw["asset"] for sw in L.get("swaps", [])] + list((L.get("flipbook") or {}).get("assets", []))
             for a in names:
                 need = [f"{a}.png"] + ([f"{a}__fg.png", f"{a}__bg.png"] if L.get("split") else [])

@@ -1,6 +1,6 @@
 # Long format script rules (~160 s, reference style)
 
-Derived from the Pirates/Spy reference analysis (analysis/reports/05_story_script.md). Overview in blueprint.md §2.
+Derived from the Pirates/Spy reference analysis. Overview in blueprint.md §2. These rules are a default, not a cage: see the loosened register notes in blueprint.md §2 (casual phrasing, a "you'd think…" aside, quoted dialogue, ironic punchline endings).
 
 ## Reusable rules
 
@@ -8,7 +8,7 @@ Derived from the Pirates/Spy reference analysis (analysis/reports/05_story_scrip
 2. **Sentences:** 28–33 sentences. Mean 16–19 words, median 16–19, range 5–40. About 15–25 % should be punches of 8 words or fewer, and about 40 % long sentences over 20 words.
 3. **Punch placement:** every reversal is a sentence of 8 words or fewer that directly follows a sentence of 15 words or more.
 4. **Hook:**
-   - Sentence 1 is in medias res: "The [noun/role] [past-tense action]…", with no question and no "you".
+   - Sentence 1 is in medias res: "The [noun/role] [past-tense action]…", with no question (a "you'd think…" aside later in the story is fine).
    - The protagonist is unnamed in sentence 1.
    - It includes 1 concrete number or place.
    - The first "But" comes at 3–7 s, and the full paradox is stated by 15 s (≤ 10 % of runtime, ≤ 60 words).
@@ -22,7 +22,7 @@ Derived from the Pirates/Spy reference analysis (analysis/reports/05_story_scrip
 10. **Third-party complication:** 65–80 % of runtime brings in an authority or third party who blocks, delays or misreads the hero.
 11. **Twist payoff:** at 90–96 % of runtime, one more ironic turn, introduced with "..." ("one small mercy...", "...and Hitler signed off on it personally").
 12. **Kicker:**
-    - One sentence of 9–25 words starting with "And".
+    - One sentence of 9–25 words. It usually starts with "And", but a dry ironic punchline ("…and seven years later NASA sent him to walk on the moon.") works as well.
     - It is either an identity reveal or a callback, said as an understatement.
     - Full stop, no CTA, no question.
     - Shown on a protagonist close-up reaction.

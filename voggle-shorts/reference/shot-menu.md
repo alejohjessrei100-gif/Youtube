@@ -1,6 +1,6 @@
 # Shot rules and shot menu
 
-From analysis/reports/03_shots_camera.md. Pick a template (T1–T19) for every shot in the beat table.
+Derived from the shot analysis of the reference videos. Pick a template (T1–T19) for every shot in the beat table.
 
 ## Reusable rules
 
@@ -15,7 +15,7 @@ From analysis/reports/03_shots_camera.md. Pick a template (T1–T19) for every s
 9. **Zoom punch:** on punch words, a +15-25% push in **0.8-1.2 s** (>= 15%/s), or a straight punch-in cut to a 1.3-1.6x tighter framing of the same set-up. Use 1 per 8-10 s.
 10. **Pull-outs and pans** total no more than 10% of shots. Pans move 8-13% of the frame width per shot.
 11. **Location changes** use a **whip or zoom-blur transition of 4-8 frames** (directional blur, about 0.2-0.3 s) on about 7% of shots, always into an ELS/LS establishing view.
-12. **In-image motion:** about 70% stills (with a 2D move and pose swaps), 15-20% short animated clips of 1-3 s for physical verbs (walk, fall, gallop, throw, wave, drink, papers flying, animal flapping), 10-15% light motion.
+12. **In-image motion:** about 70% stills (with a 2D move and pose swaps), 15-20% short animated clips of 1-3 s (a `kind: "clip"` layer, see beats-format.md) for physical verbs (walk, fall, gallop, throw, wave, drink, papers flying, animal flapping), 10-15% light motion.
 13. **Pose swaps:** generate 2-3 variants of each character still with the same background and light, and swap them on stressed words every 1-1.5 s.
 14. **2D face swaps** (eyes and mouth) change on emotion beats, about every 1-2 s in character shots. They are not lip-synced.
 15. **Composition:** single subjects centred (x 45-55%), with eyes at **28-38% of frame height**. Headroom 5-15% of height (3-8% in MCU). Faces never enter the 44-56% caption band. The caption may sit over the torso or an object.

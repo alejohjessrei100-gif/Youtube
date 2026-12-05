@@ -34,7 +34,7 @@ export type Anim = {
 
 export type Layer = {
   asset: string;
-  kind: 'bg' | 'full' | 'insert' | 'char' | 'prop' | 'route';
+  kind: 'bg' | 'full' | 'insert' | 'char' | 'prop' | 'route' | 'clip';
   character?: string;
   x?: number; // centre x, fraction of frame width
   y?: number; // bottom y (feet / base), fraction of frame height
@@ -55,6 +55,7 @@ export type Layer = {
   base?: [number, number]; // split subject's base (bottom-centre of its mask): pivot so it stays grounded
   sway?: number; // 0..2 continuous sway/breathing of a split subject (default 1, scaled by shot energy)
   route?: {points: [number, number][]; t0: number; t1: number; pins?: {at: [number, number]; t: number; r?: number; color?: string; dot?: string}[]; icon?: string; color?: string; width?: number};
+  clip?: {from?: number; rate?: number; dur?: number}; // kind 'clip': 06_images/<asset>.mp4, played from the shot start (from = seconds into the file, rate = speed, dur = seconds of footage; the last frame holds after it)
   split?: boolean; // plate has <asset>__fg (subject) and <asset>__bg (cleaned background) - moved independently
 };
 
@@ -109,6 +110,8 @@ export type Timeline = {
   height: number;
   duration: number;
   audio: string;
+  music?: {src: string; t: number; dur: number; vol: number; loop?: boolean; fadeIn?: number; fadeOut?: number; keys?: {t: number; db: number}[]; duck?: number}[]; // music beds: linear gain, optional gain keys (dB) and ducking (dB) while the narrator speaks
+  speech?: [number, number][]; // merged spoken intervals (s), used for ducking
   sfx?: {src: string; t: number; dur: number; vol: number}[]; // diegetic SFX one-shots (start s, max length s, linear gain)
   shots: Shot[];
   captions: {text: string; start: number; end: number}[];
