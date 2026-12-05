@@ -1,0 +1,531 @@
+{
+ "title": "How Enemy Soldiers Stopped A War For A Football Match 🥹",
+ "world": "The Western Front near Ypres, Flanders, on Christmas Eve 1914: flat frozen farmland, muddy trenches reinforced with sandbags and timber planks, coils of barbed wire, shell craters, bare broken trees, hoar frost and light snow. British soldiers wear muddy khaki wool greatcoats, wool service caps or knitted wool caps, puttees and heavy boots. German soldiers wear grey-green wool greatcoats and plain grey soft field caps, with NO insignia, NO badges, NO flags, NO eagles, NO crosses and NO symbols or emblems of any kind anywhere. No modern objects, no text or lettering anywhere. Faces are young, tired, unshaven or windburnt, ordinary men.",
+ "look": "Clean, vivid colours, clear cold air, no dust haze; crisp frost, blue dusk, warm lantern and candle glow; sharp outlines against simple backgrounds; theatrical body language; photoreal cinematic period drama.",
+ "characters": {
+  "C1": {
+   "name": "British soldier (hero)",
+   "kit": "a 22-year-old British private, lean build, fair freckled skin, short sandy-brown hair, clean-shaven, open friendly face with a slightly crooked nose; a muddy khaki wool greatcoat with the collar turned up, a hand-knitted red wool scarf, a khaki wool cap, wrapped khaki puttees and scuffed brown boots. Signature colours: khaki and a bright red scarf."
+  },
+  "C2": {
+   "name": "German soldier",
+   "kit": "a 24-year-old German private, stocky build, fair ruddy skin, short dark-blond hair, clean-shaven, round cheerful face; a muddy grey-green wool greatcoat with turned-up collar and plain buttons, a plain grey soft field cap, a dark blue hand-knitted scarf, brown leather belt and boots, no insignia of any kind. Signature colours: grey-green and a dark blue scarf."
+  },
+  "C3": {
+   "name": "British general",
+   "kit": "a 60-year-old British general, tall and stiff, pink face, thick white walrus moustache, grey eyebrows; a plain khaki officer's tunic with a brown leather Sam Browne belt and a plain peaked cap, NO medals and NO insignia. Signature colours: khaki and a pink face."
+  }
+ },
+ "scene_lines": {
+  "S01": "A British soldier climbs out of his trench.",
+  "S02": "No rifle. Just a football.",
+  "S03": "Ahead, fifty yards of frozen mud.",
+  "S04": "Beyond it, German guns.",
+  "S05": "If he's wrong, he's dead before the ball lands.",
+  "S06": "It's Christmas Eve, 1914.",
+  "S07": "Everyone swore the war would be over by Christmas.",
+  "S08": "It isn't.",
+  "S09": "At midnight, something drifts across the mud.",
+  "S10": "Singing.",
+  "S11": "The Germans are singing \"Silent Night.\"",
+  "S12": "The British answer with carols.",
+  "S13": "You'd think someone would shoot.",
+  "S14": "Nobody does.",
+  "S15": "\"Tommy! You no shoot, we no shoot!\"",
+  "S16": "At dawn, men climb out.",
+  "S17": "Then handshakes.",
+  "S18": "Cigarettes, chocolate, even",
+  "S19": "buttons are swapped.",
+  "S20": "Then a ball appears.",
+  "S21": "Nobody knows whose.",
+  "S22": "Coats become goalposts.",
+  "S23": "No referees, no rules.",
+  "S24": "Hundreds of men kicking a ball through the mud.",
+  "S25": "One soldier remembers the final score.",
+  "S26": "Germany three, Britain two.",
+  "S27": "Nobody argues about offside.",
+  "S28": "Nobody has the bloody energy.",
+  "S29": "All along the front,",
+  "S30": "as many as one hundred thousand men",
+  "S31": "lay down their weapons.",
+  "S32": "Then the generals find out. No more games.",
+  "S33": "The war lasts four more years.",
+  "S34": "The truce lasts one day.",
+  "S35": "Not one general could stop the war for a day.",
+  "S36": "A football did it by lunchtime."
+ },
+ "round1": [
+  {
+   "id": "C1_REF",
+   "kind": "ref",
+   "character": "C1"
+  },
+  {
+   "id": "C2_REF",
+   "kind": "ref",
+   "character": "C2"
+  },
+  {
+   "id": "C3_REF",
+   "kind": "ref",
+   "character": "C3"
+  }
+ ],
+ "round2": [
+  {
+   "id": "S01_FULL",
+   "kind": "full",
+   "desc": "C1_REF climbs out of a muddy trench onto frozen ground, one knee on the lip, the football under one arm, empty hands, no rifle, looking straight ahead; plain frosty field and misty sky behind him, nobody else.",
+   "attach": [
+    "C1_REF"
+   ],
+   "camera": "slight low angle, from the knees up, 50 mm lens look",
+   "light": "cold blue dusk light, a little warm lantern glow",
+   "used_in": [
+    "S01"
+   ]
+  },
+  {
+   "id": "S02_INS",
+   "kind": "insert",
+   "desc": "an old brown leather football with visible laces and panel stitching resting on frozen mud with frost on the laces, a muddy gloved hand just reaching in from the edge",
+   "camera": "close-up, slightly high angle, macro lens look",
+   "light": "cold blue dusk light",
+   "used_in": [
+    "S02"
+   ]
+  },
+  {
+   "id": "S03_FULL",
+   "kind": "full",
+   "desc": "Extreme wide view of an empty frozen no man's land at dusk: churned frozen mud, craters, rolls of barbed wire, a few broken tree stumps, low mist; distant trench lines on both horizons; no people.",
+   "attach": [],
+   "camera": "eye level, very wide, deep focus",
+   "light": "cold blue dusk light, a little warm lantern glow",
+   "used_in": [
+    "S03"
+   ]
+  },
+  {
+   "id": "S04_FULL",
+   "kind": "full",
+   "desc": "View across no man's land at a German trench line: sandbags and timber, a row of rifle muzzles poking over the top, a few small dark silhouettes of caps behind them, barbed wire in the foreground; no faces visible.",
+   "attach": [],
+   "camera": "low angle, wide, 35 mm lens look",
+   "light": "cold grey dusk light",
+   "used_in": [
+    "S04"
+   ]
+  },
+  {
+   "id": "S05A_FULL",
+   "kind": "full",
+   "desc": "C1_REF stands alone in the open on frozen mud, the football held tight against his chest in both arms, shoulders hunched, eyes wide, breath steaming; plain misty field behind him, nobody else.",
+   "attach": [
+    "C1_REF"
+   ],
+   "camera": "eye level, from the knees up, 50 mm lens look",
+   "light": "cold blue dusk light",
+   "used_in": [
+    "S05"
+   ]
+  },
+  {
+   "id": "S05B_FULL",
+   "kind": "full",
+   "edit_of": "S05A_FULL",
+   "change": "he has thrown the football high into the air with both arms and is looking up at it, the ball high above his head, mouth closed; same place, framing and light",
+   "used_in": [
+    "S05",
+    "S20"
+   ]
+  },
+  {
+   "id": "S06_FULL",
+   "kind": "full",
+   "desc": "High wide aerial view of zigzag British and German trench lines across snowy fields at Christmas Eve dusk, a thin strip of frozen no man's land between them, smoke from a few small fires; tiny dark figures.",
+   "attach": [],
+   "camera": "high aerial, wide, deep focus",
+   "light": "cold blue dusk light with a few warm lantern dots",
+   "used_in": [
+    "S06"
+   ]
+  },
+  {
+   "id": "S07A_FULL",
+   "kind": "full",
+   "desc": "C1_REF sits on a wooden ammunition box in a narrow muddy trench, a blanket over his shoulders, cheerfully raising a steaming tin mug as if making a confident toast, grinning; timber-lined trench wall behind him, nobody else.",
+   "attach": [
+    "C1_REF"
+   ],
+   "camera": "eye level, from the knees up, 50 mm lens look",
+   "light": "warm lantern light from the left, cold blue dusk from above",
+   "used_in": [
+    "S07"
+   ]
+  },
+  {
+   "id": "S07B_FULL",
+   "kind": "full",
+   "edit_of": "S07A_FULL",
+   "change": "he now sags forward, shoulders slumped, the mug hanging loosely from one hand, head tilted down, eyes rolled up, deeply fed up; same trench, framing and light",
+   "used_in": [
+    "S08"
+   ]
+  },
+  {
+   "id": "S09_FULL",
+   "kind": "full",
+   "desc": "Extreme wide night view across a frozen no man's land under a huge moon, mist hanging low, silent and still, tiny faint candle glows far away on the horizon; no people.",
+   "attach": [],
+   "camera": "eye level, very wide, deep focus",
+   "light": "cold blue moonlight",
+   "used_in": [
+    "S09"
+   ]
+  },
+  {
+   "id": "S10_FULL",
+   "kind": "full",
+   "desc": "C2_REF at the edge of a German trench at night, head tilted up toward the sky, eyes closed, mouth gently open, singing softly; a single candle on a sandbag beside him lights his face; dark timber trench wall behind him, nobody else.",
+   "attach": [
+    "C2_REF"
+   ],
+   "camera": "eye level, chest-up, 85 mm lens look",
+   "light": "cold blue moonlight with warm candle glow",
+   "used_in": [
+    "S10"
+   ]
+  },
+  {
+   "id": "S11_FULL",
+   "kind": "full",
+   "desc": "C2_REF and two other German soldiers (plain grey caps, grey-green greatcoats, no insignia) huddled together in a trench at night, heads up, singing with open mouths, small candles lit along the sandbags, their breath steaming.",
+   "attach": [
+    "C2_REF"
+   ],
+   "camera": "eye level, waist-up, 50 mm lens look",
+   "light": "cold blue moonlight with warm candle glow",
+   "used_in": [
+    "S11"
+   ]
+  },
+  {
+   "id": "S12_FULL",
+   "kind": "full",
+   "desc": "C1_REF and two other British soldiers (khaki greatcoats, wool caps) huddled together in a trench at night, singing with open mouths, one holding a small harmonica, a candle in a tin on a sandbag lighting their faces, breath steaming.",
+   "attach": [
+    "C1_REF"
+   ],
+   "camera": "eye level, waist-up, 50 mm lens look",
+   "light": "cold blue moonlight with warm candle glow",
+   "used_in": [
+    "S12"
+   ]
+  },
+  {
+   "id": "S13_INS",
+   "kind": "insert",
+   "desc": "a mud-caked gloved hand resting on the wooden stock of a rifle on a sandbag, a finger near the trigger, frost on the metal, blurred trench behind",
+   "camera": "close-up, slightly high angle, macro lens look",
+   "light": "cold blue moonlight",
+   "used_in": [
+    "S13"
+   ]
+  },
+  {
+   "id": "S14_FULL",
+   "kind": "full",
+   "desc": "C2_REF stands in a trench at night lowering his rifle to his side, his head tilted as if listening, calm and thoughtful, one hand relaxing on the strap; dark timber trench wall behind him, nobody else.",
+   "attach": [
+    "C2_REF"
+   ],
+   "camera": "eye level, chest-up, 85 mm lens look",
+   "light": "cold blue moonlight with warm candle glow",
+   "used_in": [
+    "S14"
+   ]
+  },
+  {
+   "id": "S15A_FULL",
+   "kind": "full",
+   "desc": "C2_REF stands on the lip of a trench at night cupping both hands around his mouth and shouting across no man's land, leaning forward, mouth wide open; misty dark field behind him, nobody else.",
+   "attach": [
+    "C2_REF"
+   ],
+   "camera": "slight low angle, from the knees up, 50 mm lens look",
+   "light": "cold blue moonlight with warm candle glow",
+   "used_in": [
+    "S15"
+   ]
+  },
+  {
+   "id": "S15B_FULL",
+   "kind": "full",
+   "edit_of": "S15A_FULL",
+   "change": "he now waves one arm high over his head, smiling wide, the other hand on his hip, friendly; same place, framing and light",
+   "used_in": [
+    "S15"
+   ]
+  },
+  {
+   "id": "S16_FULL",
+   "kind": "full",
+   "desc": "Wide dawn view of soldiers from both sides climbing slowly out of their trenches into the middle of a snowy no man's land, dozens of tiny figures in khaki and grey-green walking toward each other with empty hands, long golden shadows on the frost.",
+   "attach": [],
+   "camera": "high angle, wide, deep focus",
+   "light": "warm golden dawn light low from the side, frosty air",
+   "used_in": [
+    "S16"
+   ]
+  },
+  {
+   "id": "S17_FULL",
+   "kind": "full",
+   "desc": "C1_REF (left) and C2_REF (right) shake hands warmly in the middle of frozen no man's land, both smiling, standing side by side facing the camera; a few small distant soldiers behind them; empty hands, no rifles.",
+   "attach": [
+    "C1_REF",
+    "C2_REF"
+   ],
+   "camera": "eye level, from the knees up, 50 mm lens look",
+   "light": "warm golden dawn light low from the side, frosty air",
+   "used_in": [
+    "S17"
+   ]
+  },
+  {
+   "id": "S18_INS",
+   "kind": "insert",
+   "desc": "two hands exchanging a small battered tin of cigarettes and a bar of chocolate in a paper wrapper (no text), one in a khaki sleeve and one in a grey-green sleeve, frosty ground blurred behind",
+   "camera": "close-up, slightly high angle, macro lens look",
+   "light": "warm golden dawn light",
+   "used_in": [
+    "S18"
+   ]
+  },
+  {
+   "id": "S19_INS",
+   "kind": "insert",
+   "desc": "an open palm holding two plain brass coat buttons next to a folded handkerchief, another hand in a grey-green sleeve reaching to take one, frost on the sleeve",
+   "camera": "close-up, slightly high angle, macro lens look",
+   "light": "warm golden dawn light",
+   "used_in": [
+    "S19"
+   ]
+  },
+  {
+   "id": "S21_FULL",
+   "kind": "full",
+   "desc": "C1_REF (left) and C2_REF (right) stand facing each other in a frozen field, both shrugging with palms turned up and eyebrows raised, looking puzzled; plain frosty field and soft mist behind them, nobody else.",
+   "attach": [
+    "C1_REF",
+    "C2_REF"
+   ],
+   "camera": "eye level, from the knees up, 50 mm lens look",
+   "light": "warm golden dawn light low from the side, frosty air",
+   "used_in": [
+    "S21"
+   ]
+  },
+  {
+   "id": "S22_FULL",
+   "kind": "full",
+   "desc": "Two heavy greatcoats laid flat on frozen ground, a metre apart, as goalposts, with a worn leather football between them in the foreground; soft blurred soldiers standing around in the background.",
+   "attach": [],
+   "camera": "low angle, medium wide, 35 mm lens look",
+   "light": "warm golden dawn light low from the side, frosty air",
+   "used_in": [
+    "S22"
+   ]
+  },
+  {
+   "id": "S23_FULL",
+   "kind": "full",
+   "desc": "High angle wide shot of a chaotic crowd of soldiers in khaki and grey-green chasing a football across a frozen field, a mix of both sides in the same scrum, mud and snow flying, small figures, no one standing still.",
+   "attach": [],
+   "camera": "high angle, wide, deep focus",
+   "light": "warm golden dawn light low from the side, frosty air",
+   "used_in": [
+    "S23"
+   ]
+  },
+  {
+   "id": "S24A_FULL",
+   "kind": "full",
+   "desc": "C1_REF mid-kick in a frozen muddy field, one leg swinging at the football, arms out for balance, mud flying, grinning; C2_REF (right, behind him) chasing with arms out, laughing; plain frosty field behind them.",
+   "attach": [
+    "C1_REF",
+    "C2_REF"
+   ],
+   "camera": "low angle, full body, 35 mm lens look",
+   "light": "warm golden dawn light low from the side, frosty air",
+   "used_in": [
+    "S24"
+   ]
+  },
+  {
+   "id": "S24B_FULL",
+   "kind": "full",
+   "edit_of": "S24A_FULL",
+   "change": "C1_REF has slipped and is sliding on his back through the mud with his arms flung out and the ball bouncing away, laughing; C2_REF is bent over laughing with his hands on his knees; same field, framing and light",
+   "used_in": [
+    "S24"
+   ]
+  },
+  {
+   "id": "S25_FULL",
+   "kind": "full",
+   "desc": "C1_REF sits on an upturned crate in a dim dugout writing a letter on a small sheet of paper with a stub of pencil (no readable writing), a candle in a tin beside him, a soft smile on his face; timber dugout wall behind him, nobody else.",
+   "attach": [
+    "C1_REF"
+   ],
+   "camera": "eye level, from the knees up, 50 mm lens look",
+   "light": "warm candle light from the right, dark background",
+   "used_in": [
+    "S25"
+   ]
+  },
+  {
+   "id": "S26_INS",
+   "kind": "insert",
+   "desc": "a rough wooden plank with chalk tally marks scratched on it, three marks in one column and two marks in another column, a stub of chalk resting beside it, no numbers or letters",
+   "camera": "close-up, slightly high angle, macro lens look",
+   "light": "warm golden dawn light",
+   "used_in": [
+    "S26"
+   ]
+  },
+  {
+   "id": "S27_FULL",
+   "kind": "full",
+   "desc": "C2_REF (left) points one finger down at a line scratched in the frozen mud, mouth open in mock outrage; C1_REF (right) stands beside him with his hands raised in an innocent shrug; plain frosty field behind them.",
+   "attach": [
+    "C1_REF",
+    "C2_REF"
+   ],
+   "camera": "eye level, from the knees up, 50 mm lens look",
+   "light": "warm golden dawn light low from the side, frosty air",
+   "used_in": [
+    "S27"
+   ]
+  },
+  {
+   "id": "S28_FULL",
+   "kind": "full",
+   "desc": "C1_REF (left) and C2_REF (right) lie sprawled on their backs on frozen muddy ground, exhausted, chests heaving, breath steaming, the football resting between them, both staring up at the sky; shot from the feet end with their faces toward the camera.",
+   "attach": [
+    "C1_REF",
+    "C2_REF"
+   ],
+   "camera": "low angle, full body, 35 mm lens look",
+   "light": "warm golden dawn light low from the side, frosty air",
+   "used_in": [
+    "S28"
+   ]
+  },
+  {
+   "id": "S29_FULL",
+   "kind": "full",
+   "desc": "High wide aerial view of a long snaking line of trenches across a snowy landscape at dawn, a thin strip of no man's land, hundreds of tiny figures gathering in the middle at several places along the line.",
+   "attach": [],
+   "camera": "high aerial, very wide, deep focus",
+   "light": "warm golden dawn light low from the side, frosty air",
+   "used_in": [
+    "S29"
+   ]
+  },
+  {
+   "id": "S30_FULL",
+   "kind": "full",
+   "desc": "High angle view of a huge crowd of soldiers in khaki and grey-green mingling together in the middle of a frozen field, talking, shaking hands, sharing cigarettes, packed shoulder to shoulder, small figures.",
+   "attach": [],
+   "camera": "high angle, wide, deep focus",
+   "light": "warm golden dawn light low from the side, frosty air",
+   "used_in": [
+    "S30"
+   ]
+  },
+  {
+   "id": "S31_FULL",
+   "kind": "full",
+   "desc": "A huge heap of rifles lying on the snowy ground in the foreground, abandoned, with a line of soldiers in khaki and grey-green standing quietly behind it in the mist with empty hands.",
+   "attach": [],
+   "camera": "low angle, medium wide, 35 mm lens look",
+   "light": "warm golden dawn light low from the side, frosty air",
+   "used_in": [
+    "S31"
+   ]
+  },
+  {
+   "id": "S32A_FULL",
+   "kind": "full",
+   "desc": "C3_REF stands at a large map table in a stately headquarters room holding a telegram, reading it, his face stern and shocked, eyes narrowed; maps, a brass lamp and a window with snow behind him, nobody else.",
+   "attach": [
+    "C3_REF"
+   ],
+   "camera": "slight low angle, from the knees up, 50 mm lens look",
+   "light": "warm lamp light from the left, cold window light from the right",
+   "used_in": [
+    "S32"
+   ]
+  },
+  {
+   "id": "S32B_FULL",
+   "kind": "full",
+   "edit_of": "S32A_FULL",
+   "change": "he now slams a fist onto the map table, the telegram crumpled in the other fist, leaning forward and shouting, face red; same room, framing and light",
+   "used_in": [
+    "S32"
+   ]
+  },
+  {
+   "id": "S33_FULL",
+   "kind": "full",
+   "desc": "Wide shot of a ruined desolate battlefield: shell craters full of black water, stripped splintered tree stumps, tangled barbed wire, mud and grey sky, nothing alive; bleak and empty.",
+   "attach": [],
+   "camera": "eye level, very wide, deep focus",
+   "light": "flat cold grey overcast light",
+   "used_in": [
+    "S33"
+   ]
+  },
+  {
+   "id": "S34_FULL",
+   "kind": "full",
+   "desc": "A single worn leather football lying alone on frozen mud at dusk between two lines of footprints, an empty field behind it, soft blue light and a pink glow on the horizon; no people.",
+   "attach": [],
+   "camera": "very low angle, wide, shallow depth of field",
+   "light": "soft blue dusk with a pink glow",
+   "used_in": [
+    "S34"
+   ]
+  },
+  {
+   "id": "S35_FULL",
+   "kind": "full",
+   "desc": "C3_REF sits at a huge desk covered in maps with both hands rubbing his forehead, exhausted and defeated, shoulders sagging; a window with falling snow behind him, nobody else.",
+   "attach": [
+    "C3_REF"
+   ],
+   "camera": "eye level, from the waist up, 50 mm lens look",
+   "light": "cold window light from the right, dim lamp",
+   "used_in": [
+    "S35"
+   ]
+  },
+  {
+   "id": "S36_FULL",
+   "kind": "full",
+   "desc": "C1_REF stands smugly at a frosty field at dawn with the football tucked under one arm, chin raised, looking straight toward the camera; C2_REF (behind him, slightly to the right) grins and holds up two fingers behind his head; nobody else.",
+   "attach": [
+    "C1_REF",
+    "C2_REF"
+   ],
+   "camera": "eye level, from the knees up, 50 mm lens look",
+   "light": "warm golden dawn light low from the side, frosty air",
+   "used_in": [
+    "S36"
+   ]
+  }
+ ]
+}

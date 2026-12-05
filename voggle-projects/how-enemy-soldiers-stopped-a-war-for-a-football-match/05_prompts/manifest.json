@@ -1,0 +1,293 @@
+{
+  "assets": [
+    {
+      "id": "C1_REF",
+      "kind": "ref",
+      "used_in": []
+    },
+    {
+      "id": "C2_REF",
+      "kind": "ref",
+      "used_in": []
+    },
+    {
+      "id": "C3_REF",
+      "kind": "ref",
+      "used_in": []
+    },
+    {
+      "id": "S01_FULL",
+      "kind": "full",
+      "used_in": [
+        "S01"
+      ]
+    },
+    {
+      "id": "S02_INS",
+      "kind": "insert",
+      "used_in": [
+        "S02"
+      ]
+    },
+    {
+      "id": "S03_FULL",
+      "kind": "full",
+      "used_in": [
+        "S03"
+      ]
+    },
+    {
+      "id": "S04_FULL",
+      "kind": "full",
+      "used_in": [
+        "S04"
+      ]
+    },
+    {
+      "id": "S05A_FULL",
+      "kind": "full",
+      "used_in": [
+        "S05"
+      ]
+    },
+    {
+      "id": "S05B_FULL",
+      "kind": "full",
+      "used_in": [
+        "S05",
+        "S20"
+      ]
+    },
+    {
+      "id": "S06_FULL",
+      "kind": "full",
+      "used_in": [
+        "S06"
+      ]
+    },
+    {
+      "id": "S07A_FULL",
+      "kind": "full",
+      "used_in": [
+        "S07"
+      ]
+    },
+    {
+      "id": "S07B_FULL",
+      "kind": "full",
+      "used_in": [
+        "S08"
+      ]
+    },
+    {
+      "id": "S09_FULL",
+      "kind": "full",
+      "used_in": [
+        "S09"
+      ]
+    },
+    {
+      "id": "S10_FULL",
+      "kind": "full",
+      "used_in": [
+        "S10"
+      ]
+    },
+    {
+      "id": "S11_FULL",
+      "kind": "full",
+      "used_in": [
+        "S11"
+      ]
+    },
+    {
+      "id": "S12_FULL",
+      "kind": "full",
+      "used_in": [
+        "S12"
+      ]
+    },
+    {
+      "id": "S13_INS",
+      "kind": "insert",
+      "used_in": [
+        "S13"
+      ]
+    },
+    {
+      "id": "S14_FULL",
+      "kind": "full",
+      "used_in": [
+        "S14"
+      ]
+    },
+    {
+      "id": "S15A_FULL",
+      "kind": "full",
+      "used_in": [
+        "S15"
+      ]
+    },
+    {
+      "id": "S15B_FULL",
+      "kind": "full",
+      "used_in": [
+        "S15"
+      ]
+    },
+    {
+      "id": "S16_FULL",
+      "kind": "full",
+      "used_in": [
+        "S16"
+      ]
+    },
+    {
+      "id": "S17_FULL",
+      "kind": "full",
+      "used_in": [
+        "S17"
+      ]
+    },
+    {
+      "id": "S18_INS",
+      "kind": "insert",
+      "used_in": [
+        "S18"
+      ]
+    },
+    {
+      "id": "S19_INS",
+      "kind": "insert",
+      "used_in": [
+        "S19"
+      ]
+    },
+    {
+      "id": "S21_FULL",
+      "kind": "full",
+      "used_in": [
+        "S21"
+      ]
+    },
+    {
+      "id": "S22_FULL",
+      "kind": "full",
+      "used_in": [
+        "S22"
+      ]
+    },
+    {
+      "id": "S23_FULL",
+      "kind": "full",
+      "used_in": [
+        "S23"
+      ]
+    },
+    {
+      "id": "S24A_FULL",
+      "kind": "full",
+      "used_in": [
+        "S24"
+      ]
+    },
+    {
+      "id": "S24B_FULL",
+      "kind": "full",
+      "used_in": [
+        "S24"
+      ]
+    },
+    {
+      "id": "S25_FULL",
+      "kind": "full",
+      "used_in": [
+        "S25"
+      ]
+    },
+    {
+      "id": "S26_INS",
+      "kind": "insert",
+      "used_in": [
+        "S26"
+      ]
+    },
+    {
+      "id": "S27_FULL",
+      "kind": "full",
+      "used_in": [
+        "S27"
+      ]
+    },
+    {
+      "id": "S28_FULL",
+      "kind": "full",
+      "used_in": [
+        "S28"
+      ]
+    },
+    {
+      "id": "S29_FULL",
+      "kind": "full",
+      "used_in": [
+        "S29"
+      ]
+    },
+    {
+      "id": "S30_FULL",
+      "kind": "full",
+      "used_in": [
+        "S30"
+      ]
+    },
+    {
+      "id": "S31_FULL",
+      "kind": "full",
+      "used_in": [
+        "S31"
+      ]
+    },
+    {
+      "id": "S32A_FULL",
+      "kind": "full",
+      "used_in": [
+        "S32"
+      ]
+    },
+    {
+      "id": "S32B_FULL",
+      "kind": "full",
+      "used_in": [
+        "S32"
+      ]
+    },
+    {
+      "id": "S33_FULL",
+      "kind": "full",
+      "used_in": [
+        "S33"
+      ]
+    },
+    {
+      "id": "S34_FULL",
+      "kind": "full",
+      "used_in": [
+        "S34"
+      ]
+    },
+    {
+      "id": "S35_FULL",
+      "kind": "full",
+      "used_in": [
+        "S35"
+      ]
+    },
+    {
+      "id": "S36_FULL",
+      "kind": "full",
+      "used_in": [
+        "S36"
+      ]
+    }
+  ]
+}

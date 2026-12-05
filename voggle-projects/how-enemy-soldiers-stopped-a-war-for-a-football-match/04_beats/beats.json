@@ -1,0 +1,1310 @@
+{
+ "protagonist": "C1",
+ "everyoneFaces": true,
+ "minFaceW": 0.023,
+ "shots": [
+  {
+   "id": "S01",
+   "w": 0,
+   "template": "T1",
+   "grade": "COOL",
+   "camera": {
+    "move": "dolly_face",
+    "from": 1.0,
+    "to": 1.15,
+    "until": {
+     "w": 5
+    },
+    "faceY": 0.32
+   },
+   "layers": [
+    {
+     "asset": "S01_FULL",
+     "kind": "full",
+     "split": true,
+     "character": "C1",
+     "faces": [
+      {
+       "face": 0,
+       "exprs": [
+        {
+         "w": 0,
+         "eyes": "E1",
+         "mouth": "M4",
+         "gaze": [
+          0.4,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "dof": 0
+  },
+  {
+   "id": "S02",
+   "w": 8,
+   "template": "T9",
+   "grade": "COOL",
+   "camera": {
+    "move": "push",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "pulses": [
+     {
+      "w": 12
+     }
+    ]
+   },
+   "layers": [
+    {
+     "asset": "S02_INS",
+     "kind": "insert",
+     "split": false
+    }
+   ],
+   "dof": 0
+  },
+  {
+   "id": "S03",
+   "w": 13,
+   "template": "T2",
+   "grade": "COOL",
+   "camera": {
+    "move": "pan_r",
+    "amount": 0.08
+   },
+   "layers": [
+    {
+     "asset": "S03_FULL",
+     "kind": "full",
+     "split": false
+    }
+   ],
+   "dof": 0
+  },
+  {
+   "id": "S04",
+   "w": 19,
+   "template": "T1",
+   "grade": "COOL",
+   "camera": {
+    "move": "push",
+    "amount": 0.08,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "pulses": [
+     {
+      "w": 22
+     }
+    ]
+   },
+   "layers": [
+    {
+     "asset": "S04_FULL",
+     "kind": "full",
+     "split": false
+    }
+   ],
+   "dof": 0
+  },
+  {
+   "id": "S05",
+   "w": 23,
+   "template": "T5",
+   "grade": "COOL",
+   "camera": {
+    "move": "creep",
+    "amount": 0.03,
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "tilt": 1.2,
+    "pulses": [
+     {
+      "w": 27
+     }
+    ]
+   },
+   "layers": [
+    {
+     "asset": "S05A_FULL",
+     "kind": "full",
+     "split": true,
+     "character": "C1",
+     "faces": [
+      {
+       "face": 0,
+       "exprs": [
+        {
+         "w": 23,
+         "eyes": "E2",
+         "mouth": "M4",
+         "gaze": [
+          0.2,
+          0.2
+         ]
+        },
+        {
+         "w": 26,
+         "eyes": "E1",
+         "mouth": "M10",
+         "gaze": [
+          0,
+          -0.8
+         ]
+        }
+       ]
+      }
+     ],
+     "swaps": [
+      {
+       "w": 26,
+       "asset": "S05B_FULL",
+       "blur": true,
+       "zoom": 1.12
+      }
+     ]
+    }
+   ],
+   "dof": 0
+  },
+  {
+   "id": "S06",
+   "w": 32,
+   "template": "T2",
+   "grade": "COOL",
+   "camera": {
+    "move": "pull",
+    "amount": 0.05
+   },
+   "layers": [
+    {
+     "asset": "S06_FULL",
+     "kind": "full",
+     "split": false
+    }
+   ],
+   "dof": 0,
+   "transition": "whip"
+  },
+  {
+   "id": "S07",
+   "w": 36,
+   "template": "T3",
+   "grade": "WARM",
+   "camera": {
+    "move": "creep",
+    "amount": 0.03,
+    "focus": [
+     0.5,
+     0.35
+    ]
+   },
+   "layers": [
+    {
+     "asset": "S07A_FULL",
+     "kind": "full",
+     "split": true,
+     "character": "C1",
+     "faces": [
+      {
+       "face": 0,
+       "exprs": [
+        {
+         "w": 36,
+         "eyes": "E6",
+         "mouth": "M6",
+         "gaze": [
+          0.3,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "dof": 0
+  },
+  {
+   "id": "S08",
+   "w": 45,
+   "template": "T6",
+   "grade": "COOL",
+   "camera": {
+    "move": "punch",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "layers": [
+    {
+     "asset": "S07B_FULL",
+     "kind": "full",
+     "split": true,
+     "character": "C1",
+     "faces": [
+      {
+       "face": 0,
+       "exprs": [
+        {
+         "w": 45,
+         "eyes": "E5",
+         "mouth": "M3",
+         "gaze": [
+          0,
+          0.4
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "dof": 0
+  },
+  {
+   "id": "S09",
+   "w": 47,
+   "template": "T2",
+   "grade": "NIGHT",
+   "camera": {
+    "move": "pan_l",
+    "amount": 0.06
+   },
+   "layers": [
+    {
+     "asset": "S09_FULL",
+     "kind": "full",
+     "split": false
+    }
+   ],
+   "dof": 0,
+   "transition": "whip"
+  },
+  {
+   "id": "S10",
+   "w": 54,
+   "template": "T5",
+   "grade": "NIGHT",
+   "camera": {
+    "move": "creep",
+    "amount": 0.02,
+    "focus": [
+     0.5,
+     0.35
+    ]
+   },
+   "layers": [
+    {
+     "asset": "S10_FULL",
+     "kind": "full",
+     "split": true,
+     "character": "C2",
+     "faces": [
+      {
+       "face": 0,
+       "exprs": [
+        {
+         "w": 54,
+         "eyes": "E7",
+         "mouth": "M10"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "dof": 0
+  },
+  {
+   "id": "S11",
+   "w": 55,
+   "template": "T7",
+   "grade": "NIGHT",
+   "camera": {
+    "move": "creep",
+    "amount": 0.03,
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "layers": [
+    {
+     "asset": "S11_FULL",
+     "kind": "full",
+     "split": false,
+     "character": "C2",
+     "faces": [
+      {
+       "face": "*",
+       "exprs": [
+        {
+         "w": 55,
+         "eyes": "E7",
+         "mouth": "M10"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "dof": 0
+  },
+  {
+   "id": "S12",
+   "w": 61,
+   "template": "T7",
+   "grade": "NIGHT",
+   "camera": {
+    "move": "creep",
+    "amount": 0.03,
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "layers": [
+    {
+     "asset": "S12_FULL",
+     "kind": "full",
+     "split": false,
+     "character": "C1",
+     "faces": [
+      {
+       "face": "*",
+       "exprs": [
+        {
+         "w": 61,
+         "eyes": "E7",
+         "mouth": "M10"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "dof": 0
+  },
+  {
+   "id": "S13",
+   "w": 66,
+   "template": "T9",
+   "grade": "NIGHT",
+   "camera": {
+    "move": "push",
+    "amount": 0.1,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "layers": [
+    {
+     "asset": "S13_INS",
+     "kind": "insert",
+     "split": false
+    }
+   ],
+   "dof": 0
+  },
+  {
+   "id": "S14",
+   "w": 71,
+   "template": "T5",
+   "grade": "NIGHT",
+   "camera": {
+    "move": "creep",
+    "amount": 0.025,
+    "focus": [
+     0.5,
+     0.35
+    ]
+   },
+   "layers": [
+    {
+     "asset": "S14_FULL",
+     "kind": "full",
+     "split": true,
+     "character": "C2",
+     "faces": [
+      {
+       "face": 0,
+       "exprs": [
+        {
+         "w": 71,
+         "eyes": "E1",
+         "mouth": "M1",
+         "gaze": [
+          0.2,
+          -0.5
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "dof": 0
+  },
+  {
+   "id": "S15",
+   "w": 73,
+   "template": "T16",
+   "grade": "NIGHT",
+   "camera": {
+    "move": "punch",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "pulses": [
+     {
+      "w": 77
+     }
+    ]
+   },
+   "layers": [
+    {
+     "asset": "S15A_FULL",
+     "kind": "full",
+     "split": true,
+     "character": "C2",
+     "faces": [
+      {
+       "face": 0,
+       "exprs": [
+        {
+         "w": 73,
+         "eyes": "E6",
+         "mouth": "M9",
+         "gaze": [
+          0.6,
+          0
+         ]
+        },
+        {
+         "w": 77,
+         "eyes": "E1",
+         "mouth": "M6",
+         "gaze": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ],
+     "swaps": [
+      {
+       "w": 77,
+       "asset": "S15B_FULL"
+      }
+     ]
+    }
+   ],
+   "dof": 0,
+   "gradeFlip": {
+    "w": 77,
+    "to": "WARM"
+   }
+  },
+  {
+   "id": "S16",
+   "w": 80,
+   "template": "T2",
+   "grade": "WARM",
+   "camera": {
+    "move": "pan_r",
+    "amount": 0.07
+   },
+   "layers": [
+    {
+     "asset": "S16_FULL",
+     "kind": "full",
+     "split": false,
+     "faces": [
+      {
+       "face": "*",
+       "exprs": [
+        {
+         "w": 80,
+         "eyes": "E1",
+         "mouth": "M1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "dof": 0,
+   "transition": "whip"
+  },
+  {
+   "id": "S17",
+   "w": 85,
+   "template": "T3",
+   "grade": "WARM",
+   "camera": {
+    "move": "push",
+    "amount": 0.06,
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "pulses": [
+     {
+      "w": 86
+     }
+    ]
+   },
+   "layers": [
+    {
+     "asset": "S17_FULL",
+     "kind": "full",
+     "split": true,
+     "character": "C1",
+     "faces": [
+      {
+       "face": 0,
+       "exprs": [
+        {
+         "w": 85,
+         "eyes": "E6",
+         "mouth": "M6"
+        }
+       ]
+      },
+      {
+       "face": 1,
+       "exprs": [
+        {
+         "w": 85,
+         "eyes": "E1",
+         "mouth": "M6"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "dof": 0
+  },
+  {
+   "id": "S18",
+   "w": 87,
+   "template": "T9",
+   "grade": "WARM",
+   "camera": {
+    "move": "push",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "pulses": [
+     {
+      "w": 88
+     }
+    ]
+   },
+   "layers": [
+    {
+     "asset": "S18_INS",
+     "kind": "insert",
+     "split": false
+    }
+   ],
+   "dof": 0
+  },
+  {
+   "id": "S19",
+   "w": 90,
+   "template": "T9",
+   "grade": "WARM",
+   "camera": {
+    "move": "push",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "layers": [
+    {
+     "asset": "S19_INS",
+     "kind": "insert",
+     "split": false
+    }
+   ],
+   "dof": 0
+  },
+  {
+   "id": "S20",
+   "w": 93,
+   "template": "T3",
+   "grade": "WARM",
+   "camera": {
+    "move": "creep",
+    "amount": 0.03,
+    "focus": [
+     0.5,
+     0.35
+    ]
+   },
+   "layers": [
+    {
+     "asset": "S05B_FULL",
+     "kind": "full",
+     "split": true,
+     "character": "C1",
+     "faces": [
+      {
+       "face": 0,
+       "exprs": [
+        {
+         "w": 93,
+         "eyes": "E1",
+         "mouth": "M6",
+         "gaze": [
+          0,
+          -0.8
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "dof": 0
+  },
+  {
+   "id": "S21",
+   "w": 97,
+   "template": "T5",
+   "grade": "WARM",
+   "camera": {
+    "move": "creep",
+    "amount": 0.025,
+    "focus": [
+     0.5,
+     0.35
+    ]
+   },
+   "layers": [
+    {
+     "asset": "S21_FULL",
+     "kind": "full",
+     "split": true,
+     "character": "C1",
+     "faces": [
+      {
+       "face": 0,
+       "exprs": [
+        {
+         "w": 97,
+         "eyes": "E1",
+         "mouth": "M4",
+         "gaze": [
+          0.3,
+          -0.2
+         ]
+        }
+       ]
+      },
+      {
+       "face": 1,
+       "exprs": [
+        {
+         "w": 97,
+         "eyes": "E1",
+         "mouth": "M4",
+         "gaze": [
+          -0.3,
+          -0.2
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "dof": 0
+  },
+  {
+   "id": "S22",
+   "w": 100,
+   "template": "T11",
+   "grade": "WARM",
+   "camera": {
+    "move": "creep",
+    "amount": 0.03,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "layers": [
+    {
+     "asset": "S22_FULL",
+     "kind": "full",
+     "split": false,
+     "faces": [
+      {
+       "face": "*",
+       "exprs": [
+        {
+         "w": 100,
+         "eyes": "E1",
+         "mouth": "M2"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "dof": 0
+  },
+  {
+   "id": "S23",
+   "w": 103,
+   "template": "T7",
+   "grade": "WARM",
+   "camera": {
+    "move": "creep",
+    "amount": 0.03,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "layers": [
+    {
+     "asset": "S23_FULL",
+     "kind": "full",
+     "split": false,
+     "faces": [
+      {
+       "face": "*",
+       "exprs": [
+        {
+         "w": 103,
+         "eyes": "E6",
+         "mouth": "M6"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "dof": 0
+  },
+  {
+   "id": "S24",
+   "w": 107,
+   "template": "T3",
+   "grade": "WARM",
+   "camera": {
+    "move": "creep",
+    "amount": 0.025,
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "layers": [
+    {
+     "asset": "S24A_FULL",
+     "kind": "full",
+     "split": true,
+     "character": "C1",
+     "faces": [
+      {
+       "face": 0,
+       "exprs": [
+        {
+         "w": 107,
+         "eyes": "E6",
+         "mouth": "M6"
+        },
+        {
+         "w": 113,
+         "eyes": "E7",
+         "mouth": "M6"
+        }
+       ]
+      },
+      {
+       "face": 1,
+       "exprs": [
+        {
+         "w": 107,
+         "eyes": "E6",
+         "mouth": "M6"
+        },
+        {
+         "w": 113,
+         "eyes": "E7",
+         "mouth": "M6"
+        }
+       ]
+      }
+     ],
+     "swaps": [
+      {
+       "w": 113,
+       "asset": "S24B_FULL",
+       "blur": true,
+       "zoom": 1.12
+      }
+     ]
+    }
+   ],
+   "dof": 0
+  },
+  {
+   "id": "S25",
+   "w": 116,
+   "template": "T5",
+   "grade": "WARM",
+   "camera": {
+    "move": "creep",
+    "amount": 0.025,
+    "focus": [
+     0.5,
+     0.35
+    ]
+   },
+   "layers": [
+    {
+     "asset": "S25_FULL",
+     "kind": "full",
+     "split": true,
+     "character": "C1",
+     "faces": [
+      {
+       "face": 0,
+       "exprs": [
+        {
+         "w": 116,
+         "eyes": "E1",
+         "mouth": "M2",
+         "gaze": [
+          0.2,
+          0.3
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "dof": 0
+  },
+  {
+   "id": "S26",
+   "w": 122,
+   "template": "T9",
+   "grade": "WARM",
+   "camera": {
+    "move": "push",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "pulses": [
+     {
+      "w": 123
+     }
+    ]
+   },
+   "layers": [
+    {
+     "asset": "S26_INS",
+     "kind": "insert",
+     "split": false
+    }
+   ],
+   "dof": 0
+  },
+  {
+   "id": "S27",
+   "w": 126,
+   "template": "T5",
+   "grade": "WARM",
+   "camera": {
+    "move": "creep",
+    "amount": 0.025,
+    "focus": [
+     0.5,
+     0.35
+    ]
+   },
+   "layers": [
+    {
+     "asset": "S27_FULL",
+     "kind": "full",
+     "split": true,
+     "character": "C1",
+     "faces": [
+      {
+       "face": 0,
+       "exprs": [
+        {
+         "w": 126,
+         "eyes": "E4",
+         "mouth": "M9",
+         "gaze": [
+          0.5,
+          0.4
+         ]
+        }
+       ]
+      },
+      {
+       "face": 1,
+       "exprs": [
+        {
+         "w": 126,
+         "eyes": "E1",
+         "mouth": "M4",
+         "gaze": [
+          -0.3,
+          -0.2
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "dof": 0
+  },
+  {
+   "id": "S28",
+   "w": 130,
+   "template": "T3",
+   "grade": "WARM",
+   "camera": {
+    "move": "creep",
+    "amount": 0.025,
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "tilt": 1.0
+   },
+   "layers": [
+    {
+     "asset": "S28_FULL",
+     "kind": "full",
+     "split": true,
+     "character": "C1",
+     "faces": [
+      {
+       "face": 0,
+       "exprs": [
+        {
+         "w": 130,
+         "eyes": "E7",
+         "mouth": "M5"
+        }
+       ]
+      },
+      {
+       "face": 1,
+       "exprs": [
+        {
+         "w": 130,
+         "eyes": "E7",
+         "mouth": "M5"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "dof": 0
+  },
+  {
+   "id": "S29",
+   "w": 135,
+   "template": "T2",
+   "grade": "WARM",
+   "camera": {
+    "move": "pull",
+    "amount": 0.05
+   },
+   "layers": [
+    {
+     "asset": "S29_FULL",
+     "kind": "full",
+     "split": false
+    }
+   ],
+   "dof": 0
+  },
+  {
+   "id": "S30",
+   "w": 139,
+   "template": "T7",
+   "grade": "WARM",
+   "camera": {
+    "move": "creep",
+    "amount": 0.03,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "layers": [
+    {
+     "asset": "S30_FULL",
+     "kind": "full",
+     "split": false,
+     "faces": [
+      {
+       "face": "*",
+       "exprs": [
+        {
+         "w": 139,
+         "eyes": "E1",
+         "mouth": "M6"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "dof": 0
+  },
+  {
+   "id": "S31",
+   "w": 146,
+   "template": "T10",
+   "grade": "WARM",
+   "camera": {
+    "move": "push",
+    "amount": 0.06,
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "pulses": [
+     {
+      "w": 148
+     }
+    ]
+   },
+   "layers": [
+    {
+     "asset": "S31_FULL",
+     "kind": "full",
+     "split": false,
+     "faces": [
+      {
+       "face": "*",
+       "exprs": [
+        {
+         "w": 146,
+         "eyes": "E1",
+         "mouth": "M1"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "dof": 0
+  },
+  {
+   "id": "S32",
+   "w": 150,
+   "template": "T16",
+   "grade": "COOL",
+   "camera": {
+    "move": "push",
+    "amount": 0.06,
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "pulses": [
+     {
+      "w": 155
+     }
+    ]
+   },
+   "layers": [
+    {
+     "asset": "S32A_FULL",
+     "kind": "full",
+     "split": true,
+     "character": "C3",
+     "faces": [
+      {
+       "face": 0,
+       "exprs": [
+        {
+         "w": 150,
+         "eyes": "E4",
+         "mouth": "M3",
+         "gaze": [
+          0,
+          0.5
+         ]
+        },
+        {
+         "w": 155,
+         "eyes": "E4",
+         "mouth": "M9"
+        }
+       ]
+      }
+     ],
+     "swaps": [
+      {
+       "w": 155,
+       "asset": "S32B_FULL",
+       "blur": true,
+       "zoom": 1.1
+      }
+     ]
+    }
+   ],
+   "dof": 0,
+   "gradeFlip": {
+    "w": 155,
+    "to": "ANGER"
+   }
+  },
+  {
+   "id": "S33",
+   "w": 158,
+   "template": "T15",
+   "grade": "MONO",
+   "camera": {
+    "move": "static",
+    "drift": 0.01
+   },
+   "layers": [
+    {
+     "asset": "S33_FULL",
+     "kind": "full",
+     "split": false
+    }
+   ],
+   "dof": 0
+  },
+  {
+   "id": "S34",
+   "w": 164,
+   "template": "T18",
+   "grade": "COOL",
+   "camera": {
+    "move": "static",
+    "drift": 0.008
+   },
+   "layers": [
+    {
+     "asset": "S34_FULL",
+     "kind": "full",
+     "split": false
+    }
+   ],
+   "dof": 0
+  },
+  {
+   "id": "S35",
+   "w": 169,
+   "template": "T5",
+   "grade": "COOL",
+   "camera": {
+    "move": "creep",
+    "amount": 0.025,
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "layers": [
+    {
+     "asset": "S35_FULL",
+     "kind": "full",
+     "split": true,
+     "character": "C3",
+     "faces": [
+      {
+       "face": 0,
+       "exprs": [
+        {
+         "w": 169,
+         "eyes": "E5",
+         "mouth": "M3",
+         "gaze": [
+          0,
+          0.5
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "dof": 0
+  },
+  {
+   "id": "S36",
+   "w": 179,
+   "template": "T19",
+   "grade": "WARM",
+   "camera": {
+    "move": "static",
+    "drift": 0.006
+   },
+   "layers": [
+    {
+     "asset": "S36_FULL",
+     "kind": "full",
+     "split": true,
+     "character": "C1",
+     "faces": [
+      {
+       "face": 0,
+       "exprs": [
+        {
+         "w": 179,
+         "eyes": "E3",
+         "mouth": "M2",
+         "gaze": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "face": 1,
+       "exprs": [
+        {
+         "w": 179,
+         "eyes": "E6",
+         "mouth": "M6"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "dof": 0
+  }
+ ]
+}
