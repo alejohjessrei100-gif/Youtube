@@ -1,0 +1,233 @@
+{
+ "source": "Mixkit (mixkit.co) free sound effects and music, Mixkit License",
+ "music": [
+  {
+   "file": "underscore_759.mp3",
+   "t": 0,
+   "db": -14,
+   "fade_in": 1.5,
+   "fade_out": 3,
+   "duck": -3,
+   "keys": [
+    {
+     "w": 0,
+     "db": -17
+    },
+    {
+     "w": 93,
+     "db": -14
+    },
+    {
+     "w": 152,
+     "db": -19
+    },
+    {
+     "w": 179,
+     "db": -14
+    }
+   ]
+  }
+ ],
+ "cues": [
+  {
+   "id": "wind1",
+   "file": "wind_winter.mp3",
+   "w": 0,
+   "dt": -0.2,
+   "dur": 5,
+   "db": -20
+  },
+  {
+   "id": "climb",
+   "file": "cloth_rustle.mp3",
+   "w": 3,
+   "dt": 0,
+   "dur": 0.9,
+   "db": -14
+  },
+  {
+   "id": "ball",
+   "file": "bag_drop.mp3",
+   "w": 12,
+   "dt": 0,
+   "dur": 1.2,
+   "db": -14
+  },
+  {
+   "id": "wind2",
+   "file": "wind_winter.mp3",
+   "w": 14,
+   "dt": 0,
+   "dur": 5,
+   "db": -21
+  },
+  {
+   "id": "heart",
+   "file": "heartbeat.mp3",
+   "w": 26,
+   "dt": 0,
+   "dur": 1.2,
+   "db": -12
+  },
+  {
+   "id": "bell",
+   "file": "church_bell.mp3",
+   "w": 33,
+   "dt": 0,
+   "dur": 3,
+   "db": -18
+  },
+  {
+   "id": "sing",
+   "file": "folk_music.mp3",
+   "w": 54,
+   "dt": 0,
+   "dur": 7.5,
+   "db": -19
+  },
+  {
+   "id": "murmur",
+   "file": "crowd_murmur.mp3",
+   "w": 62,
+   "dt": 0,
+   "dur": 4,
+   "db": -22
+  },
+  {
+   "id": "tense",
+   "file": "tension_roll.mp3",
+   "w": 70,
+   "dt": 0,
+   "dur": 3,
+   "db": -17
+  },
+  {
+   "id": "shout",
+   "file": "crowd_murmur.mp3",
+   "w": 73,
+   "dt": 0,
+   "dur": 3,
+   "db": -20
+  },
+  {
+   "id": "steps1",
+   "file": "steps_snow.mp3",
+   "w": 80,
+   "dt": 0,
+   "dur": 3,
+   "db": -15
+  },
+  {
+   "id": "hands",
+   "file": "cloth_rustle.mp3",
+   "w": 86,
+   "dt": 0,
+   "dur": 0.9,
+   "db": -14
+  },
+  {
+   "id": "swap",
+   "file": "pop_click.mp3",
+   "w": 90,
+   "dt": 0,
+   "dur": 0.6,
+   "db": -16
+  },
+  {
+   "id": "appear",
+   "file": "pop.mp3",
+   "w": 94,
+   "dt": 0,
+   "dur": 0.5,
+   "db": -14
+  },
+  {
+   "id": "goal",
+   "file": "wood_hit.mp3",
+   "w": 100,
+   "dt": 0,
+   "dur": 0.45,
+   "db": -12
+  },
+  {
+   "id": "kick1",
+   "file": "bag_drop.mp3",
+   "w": 110,
+   "dt": 0,
+   "dur": 1.2,
+   "db": -13
+  },
+  {
+   "id": "laugh1",
+   "file": "crowd_laugh.mp3",
+   "w": 115,
+   "dt": 0,
+   "dur": 4,
+   "db": -19
+  },
+  {
+   "id": "cheer",
+   "file": "crowd_cheer.mp3",
+   "w": 122,
+   "dt": 0,
+   "dur": 3.5,
+   "db": -17
+  },
+  {
+   "id": "laugh2",
+   "file": "crowd_laugh.mp3",
+   "w": 126,
+   "dt": 0,
+   "dur": 4,
+   "db": -19
+  },
+  {
+   "id": "drop",
+   "file": "bag_drop.mp3",
+   "w": 146,
+   "dt": 0,
+   "dur": 1.2,
+   "db": -13
+  },
+  {
+   "id": "found",
+   "file": "horror_hit.mp3",
+   "w": 152,
+   "dt": 0,
+   "dur": 2.2,
+   "db": -16
+  },
+  {
+   "id": "stop",
+   "file": "wood_hit.mp3",
+   "w": 155,
+   "dt": 0,
+   "dur": 0.45,
+   "db": -12
+  },
+  {
+   "id": "wind3",
+   "file": "wind_winter.mp3",
+   "w": 163,
+   "dt": 0,
+   "dur": 5,
+   "db": -21
+  },
+  {
+   "id": "tick",
+   "file": "clock_tick.mp3",
+   "w": 166,
+   "dt": 0,
+   "dur": 2,
+   "db": -18
+  },
+  {
+   "id": "end",
+   "file": "chime.mp3",
+   "w": 181,
+   "dt": 0,
+   "dur": 1.7,
+   "db": -14
+  }
+ ]
+}

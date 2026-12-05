@@ -43,5 +43,4 @@
 
 ## Checks
 
-- warning: S01: dolly_face needs a main face on S01_FULL
 - warning: 3 sentence starts without a cut: Just, You, No
