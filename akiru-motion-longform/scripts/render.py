@@ -41,6 +41,8 @@ def tup(v):
 import importlib.util as _iu
 _spec=_iu.spec_from_file_location('extras',os.path.join(os.path.dirname(os.path.abspath(__file__)),'extras.py'))
 X=_iu.module_from_spec(_spec); _spec.loader.exec_module(X)
+_fspec=_iu.spec_from_file_location('fx',os.path.join(os.path.dirname(os.path.abspath(__file__)),'fx.py'))
+FX=_iu.module_from_spec(_fspec); _fspec.loader.exec_module(FX)
 PAGES=[]; DASHES=[]; SHAKES=[]; BG_XF=[]; VARS={}; CUT_BASE={}
 PLAN_PATH = '.'
 PLAN = META = ITEMS = TRACKS = BG = DARK = HUD_KEYS = SFX = HUDS = None
@@ -50,8 +52,10 @@ DUR = 0.0; NF = 0
 WORK = '/tmp/sev_work'
 _cache = {}
 
-def key_green(path, out):
-    """Chroma-key a creature photographed on a flat green background -> cropped RGBA PNG."""
+def key_green(path, out, despill=True):
+    """Chroma-key a creature photographed on a flat green background -> cropped RGBA PNG.
+    despill=True also runs the equivalent of ffmpeg `despill=type=green:mix=0.5` over the whole subject
+    (green is capped at the average of red and blue). Pass False for subjects that really are green (a frog)."""
     im = cv2.imread(path)
     if im is None: raise SystemExit('cannot read ' + path)
     b, g, r = [im[:, :, i].astype(np.float32) for i in range(3)]
@@ -76,6 +80,7 @@ def key_green(path, out):
     band = cv2.dilate(bgmask, np.ones((25, 25), np.uint8)) > 0          # fur/hair wisps next to the background keep a green cast
     alpha = np.where(band & (ex > 0.12 * m), alpha * (1 - np.clip((ex - 0.12 * m) / (0.3 * m), 0, 0.85)), alpha)
     g2 = g - spill * np.where((alpha < 0.999) | (ex > 0.25 * m) | band, 1, 0.0) * 0.95   # also despill green fringes inside the body (mouth, between teeth)
+    if despill: g2 = np.minimum(g2, 0.5 * r + 0.5 * b)
     rgb = np.dstack([r, g2, b]).clip(0, 255)
     rgba = np.dstack([rgb, alpha * 255]).astype(np.uint8)
     ys, xs = np.where(alpha > 0.05)
@@ -98,7 +103,7 @@ def add_eye(im, cx, cy, r, dx=0.0, dy=0.0):
 
 def load_plan(path):
     global PLAN_PATH, BG_XF, PLAN, META, ITEMS, TRACKS, BG, DARK, HUD_KEYS, SFX, HUDS, NET, DUR, NF, WORK
-    X.init(sys.modules[__name__])
+    X.init(sys.modules[__name__]); FX.init(sys.modules[__name__])
     base = os.path.dirname(os.path.abspath(path))
     PLAN = json.load(open(path))
     META = PLAN['meta']
@@ -116,7 +121,7 @@ def load_plan(path):
     for key, spec in PLAN['cutouts'].items():
         if 'flip_of' in spec: continue
         png = os.path.join(WORK, f'cut_{key}.png')
-        key_green(rp(spec['src']), png)
+        key_green(rp(spec['src']), png, spec.get('despill', True))
         im = Image.open(png).convert('RGBA')
         CUT_BASE[key] = im.copy()
         if spec.get('eyes') and spec.get('blink', True):
@@ -337,6 +342,7 @@ def get_sprite(it, t):
     k = it['k']
     if k in X.SPRITE_KINDS: return X.get_sprite(it, t)
     if k in X.X2.SPRITE_KINDS: return X.X2.get_sprite(it, t)
+    if k in FX.SPRITE_KINDS: return FX.get_sprite(it, t)
     if k == 'label': return cached(('l', it['text'], it['bg'], it['size'], it.get('icon')), lambda: sprite_label(it['text'], it['bg'], it['fg'], it['size'], it.get('icon')))
     if k == 'big': return cached(('b', it['text'], it['fill'], it['size']), lambda: sprite_bigtext(it['text'], it['fill'], it['size']))
     if k == 'cal': return cached(('c', it['word'], it['num']), lambda: sprite_calendar(it['word'], it['num']))
@@ -524,12 +530,14 @@ def render_frame(t):
         tg = tr.get('tangle')
         if tg and t > tg['t']: amp, rate, ramp = tg.get('amp', 26), tg.get('rate', 1.6), tg.get('rot', 7)
         y += amp * math.sin(2 * math.pi * rate * t + tr['t0'])
+        iy, isc = FX.idle(tr, t); y += iy; w *= isc
         rot += ramp * math.sin(2 * math.pi * rate * t + tr['t0'] + 1.0)
         ck = X.pose_key(tr['c'], t)
         base = CUT[ck]
         if ck in VARS: base = VARS[ck][X.eye_state(tr, t)]
         w = max(8, w)
         spr = base.resize((int(w), int(w * base.size[1] / base.size[0])), Image.BILINEAR)
+        spr = FX.thermal(spr, tr['thermal']) if tr.get('thermal') else FX.tint(spr, t, tr.get('tint', META.get('tint', 0.13)))
         if tr.get('swim'): spr = X.swim_warp(spr, t - tr['t0'], tr['swim'])
         if tr.get('feather'): spr = X.feather_edges(spr, tr['feather'])
         if abs(rot) > 0.05: spr = spr.rotate(rot, resample=Image.BICUBIC, expand=True)
@@ -542,8 +550,10 @@ def render_frame(t):
                 sx = x + w * 0.45
                 d.line([sx, y + dy, sx + ln, y + dy], fill=(255, 255, 255, 150), width=5)
             canvas.alpha_composite(ov)
+        if tr.get('shadow'): FX.contact_shadow(canvas, x, y, spr.size[0], spr.size[1], tr.get('shadow_alpha', 0.35), fade=al)
         paste_clip(canvas, spr, x, y)
     draw_net(canvas, t)
+    FX.draw_sensors(canvas, t)
     for dd in DASHES:
         if dd['t0'] <= t <= dd['t1']: X.draw_dash(canvas, dd, t)
     for it in ITEMS:
@@ -557,7 +567,8 @@ def render_frame(t):
         shake = 0
         sh = it.get('shake')
         if it['k'] == 'gauge' and sh and sh[0] <= t < sh[1]: shake = 8 * math.sin(60 * t)
-        paste(canvas, spr, it['x'] + shake, it['y'] + bob, sc, rot)
+        ix, iy = FX.follow_xy(it, t) if it.get('follow') else (it['x'], it['y'])
+        paste(canvas, spr, ix + shake, iy + bob, sc, rot)
         if it['k'] == 'map':
             pu = clamp((t - it['t0'] - 0.5) / 0.5)
             if pu > 0:
@@ -567,7 +578,8 @@ def render_frame(t):
         h0, h1 = seg['in'], seg['out']
         if h0 <= t <= h1 + 0.4:
             sl = smooth((t - h0) / 0.5) * (1 - smooth((t - h1) / 0.3))
-            paste(canvas, hud_sprite(t, seg), 1665, 95 - 130 * (1 - sl), 1.0, 0, ss=True)
+            v5 = seg.get('mode') not in ('fight', 'era', 'classic')
+            paste(canvas, FX.hud_v5(t, seg) if v5 else hud_sprite(t, seg), 1665, 95 + (FX.hud_offset_y(seg) if v5 else 0) - 190 * (1 - sl), 1.0, 0, ss=True)
     tl = title_layer(t)
     if tl: canvas.alpha_composite(tl, (0, 270))
     fr = np.array(canvas.convert('RGB'))

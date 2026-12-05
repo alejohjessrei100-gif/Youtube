@@ -99,6 +99,15 @@ for i, it in enumerate(R.ITEMS):
     if k in ('stamp', 'counter', 'credit') and k != 'counter' and not it.get('text'): errs.append(nm + ': needs text')
 for p in R.PAGES:
     if p.get('mode') == 'blur' and (p['t1'] - p['t0']) < 0.5: warns.append('blur page shorter than 0.5 s')
+    if p.get('mode') in ('cream', 'wood'): warns.append(f"{p['mode']} page at {p['t0']:.1f}s: v5 forbids flat slideshow breaks; float text over a background, map or sensor POV")
+# v5: a sensor POV in the first 15 s, a dark map transition before every run
+SEN = R.PLAN.get('sensors', [])
+if SEN and not any(s['t0'] < 15 for s in SEN): warns.append('no sensor POV (drone/trailcam/dashcam/sonar/phone) in the first 15 s')
+if R.PLAN.get('sensors') is not None:
+    for s in SEN:
+        if s.get('kind') not in ('drone_hud', 'trailcam_hud', 'dashcam_hud', 'sonar_hud', 'phone_cam'): errs.append(f"sensor at {s['t0']}: unknown kind {s.get('kind')!r}")
+for it in R.ITEMS:
+    if it.get('kind') == 'bubble': warns.append(f"bubble at {it['t0']:.1f}s: v5 drops engagement slides; keep the comment prompt as a floating tag")
 # pacing against the reference videos (5 survival explainers: 16-26 full-frame changes/min, median shot 2-3.3 s, holds > 10 s only on explainer pages)
 if dur > 20:
     per_min = len(cuts) / dur * 60

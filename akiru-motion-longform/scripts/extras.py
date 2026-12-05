@@ -200,6 +200,8 @@ def draw_pages(canvas, t):
         key = ('page', mode)
         if mode == 'blur':
             X2.apply_blur(canvas, pg, fade); continue
+        if mode == 'darkmap':
+            R.FX.page_darkmap(canvas, pg, t - t0, fade); continue
         if mode in X2.PAGE_MODES: bgim = R.cached(key, lambda: X2.page_bg(mode))
         elif mode == 'space': bgim = R.cached(key, _space)
         else: bgim = R.cached(key, _grid_paper)

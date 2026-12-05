@@ -184,3 +184,27 @@ Small outlined caption for source/credit ("Illustration", "Photo: Wikimedia"). B
 
 ## Real sound effects (Mixkit) — added after v4
 `sfx` list: `{"kind":"file","file":"stamp","t":12.3,"gain":0.8,"dur":0.6,"start":0}` plays `sfx/<file>.wav`. Item key `"sfx":"camera"` (+ `sfx_dur`, `sfx_gain`) replaces that item's auto-pop. `meta`: `sfx_real` (default true: auto-pops and old kinds use real samples), `sfx_gain` (default 0.45), `sfx_dir` (default `../sfx`). Library and licence: `sfx/SFX_GUIDE.md`.
+
+## v5 visual & compositing upgrade (`scripts/fx.py`)
+- **Despill.** Every green-screen cutout is despilled (`g = min(g, 0.5r + 0.5b)`, like ffmpeg `despill=type=green:mix=0.5`). Set `"despill": false` on a cutout spec for green subjects (frogs, leaves).
+- **Ambient tint.** All tracks get a 10–15% tint toward the background colour (`meta.tint`, default 0.13). Per track: `"tint": 0.25` (cold or night scenes), `0` for none.
+- **Contact shadow.** `"shadow": true` on a track (`walk()` and `stand()` set it) draws a feathered ellipse with alpha 0.35 under the feet.
+- **Thermal.** `"thermal": "hot"` makes a white-hot silhouette; `"cold"` makes a dark grey one. Use them in drone/thermal POVs.
+- **Idle motion.** Static tracks without `wob` bob and breathe automatically. Use `"idle": false` for sinking or dead creatures.
+- **Sensors.** `PLAN.sensors` is a list of `{kind, t0, t1, ...}`, where kind is one of:
+  - `drone_hud` (`tag`, `alt`, `hdg`, `lat`, `lon`, `zoom`, `thermal`)
+  - `trailcam_hud` (`cam`, `clock`, `date`, `temp`, `label`; green night vision)
+  - `dashcam_hud` (`speed` keys, `gps`, `date`, `clock`)
+  - `sonar_hud` (`depth` keys, `kn`, `blips`, `temp`)
+  - `phone_cam` (a vertical frame-in-frame with handheld shake, `label`)
+
+  A sensor POV must appear in the first 15 s.
+- **HUD v5.** The default `hud` is a dark pill, "YOU · CREATURE", with a monospace clock and a pulsing dot.
+  - `states: [[t, "SURVIVING"|"CATCH"|"STOPPED"], ...]` sets the pulse colour: green, amber or red. STOPPED also freezes the clock.
+  - `record: {text, beat}` adds a "RECORD TO BEAT" micro-pill, which flashes gold "NEW RECORD!" from `beat`.
+- **New item kinds.**
+  - `you`: a red circle + arrow + "YOU" pill (`r`, `side` tl/tr/bl/br, `follow` a track cutout, `fx`/`fy`).
+  - `tag`: a tilted bold rectangular label card (`text` with `\n`, `bg`, `fg`, `size`, `rot`).
+- **Page mode `darkmap`.** A 2.5 s dark navy map transition between runs: `bbox`, `route` (dashed), `pin` (drops at 1.1 s), `label`, `run` pill, `sub`, typed GPS readout.
+- **Motion rule.** Background holds longer than 4.8 s are auto-split into ~3.6 s Ken Burns chunks with alternating styles (see `proj_predino/build_plan.py`).
+- **No more cream or wood engagement slides.** `check_plan` warns on them and on `bubble` items.

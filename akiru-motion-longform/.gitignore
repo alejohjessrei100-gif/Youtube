@@ -13,3 +13,4 @@ proj_predino/transcribe.log
 proj_predino/work/
 proj_predino/render.log
 proj_predino/*_1080p.mp4
+proj_predino/*.mp4

@@ -44,6 +44,13 @@ These rules OVERRIDE anything older in SKILL.md, PROMPT_1_SCRIPT_CHAT.md and ear
   - It ticks during false hope, then freezes and turns red (`red_at`) on the punchline.
 - **Record to Beat:** a leaderboard update after every run, using the `table` item, plus a full Halfway Scoreboard card.
 - **Pacing:** cut or animate every 3–5 s. Use real-photo modern locations, a `regionmap` pin on the exact fossil dig site for every run, and googly-eyed cutouts.
+- **v5 visuals (mandatory):**
+  - No flat cream or beige slides: every text card floats over an active background, a dark map or a sensor POV.
+  - A sensor POV (drone, trailcam, dashcam, sonar or phone) appears within the first 15 s.
+  - Use a 2.5 s `darkmap` transition (pin drop + dashed route + GPS) before every run.
+  - Put a contact shadow under grounded cutouts, despill all keyed cutouts, and keep the ambient tint around 13%.
+  - Put a `you` circle on wide shots, and use tilted `tag` cards for RUN n, era/year and rival names.
+  - The thumbnail uses the same googly-eyed cutout as the video, at exactly 1280x720 and under 2 MB.
 - **Images:** a 15-minute video needs roughly 6–8 creatures × (3–4 poses + 4–6 backgrounds), so plan about 80–110 images per episode.
 
 ## 5. Channel level (the owner decides)
