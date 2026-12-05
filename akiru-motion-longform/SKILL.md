@@ -5,6 +5,8 @@ description: Make "How long would [prehistoric animal] survive in today's world?
 
 # Survival explainer video
 
+> **Read `references/channel_rules_v5.md` first.** It is mandatory for every long-form video and overrides anything below that conflicts: 13–18 min multi-creature gauntlet, second-person narration, the 6-beat chapter, only one survivor, no comment slide in the first 60 s, and modern-collision thumbnails.
+
 Turns a script + voiceover + supplied/generated still images into a finished survival explainer using the existing Python renderer: photo backgrounds, creature cutouts with cartoon googly eyes, a flat 2D sticker layer (labels, calendar tear-offs, stopwatch, map card with pin, rotating globe, bite gauge, scoreboard, speech bubbles, ruler, fishing net) and a top-right "YOU · ANIMAL" survival clock that counts up in simulated minutes (and turns red only if the animal dies). Keep the existing engine and its supported features; improve the creative direction, shot planning, asset prompts, timing, composition and sound design. Do not replace the renderer or introduce an external animation service unless the user explicitly asks.
 
 ## Visual direction: three looks, one engine
