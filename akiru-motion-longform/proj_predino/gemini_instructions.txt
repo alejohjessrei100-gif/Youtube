@@ -1,0 +1,126 @@
+INSTRUCTIONS FOR GEMINI: IMAGE GENERATION FOR "HOW LONG WOULD PRE-DINOSAUR MONSTERS SURVIVE TODAY?"
+
+You are generating the artwork for a YouTube documentary-style video. Follow these rules exactly.
+
+HOW TO WORK
+- Generate the images ONE AT A TIME, in the order listed. One image per reply.
+- After each image, write its file name (for example: "1. dimetrodon_walk") so I can save it with that name.
+- Then wait for me to say "next" before making the next image. If I say "redo", make that same image again.
+- Never put text, captions, watermarks, logos or borders inside any image.
+- Keep the same animal looking the same everywhere it appears (all the Dimetrodon images show one animal, all the Scutosaurus images show one animal, and so on). Use the descriptions to keep them consistent.
+- These are real fossil animals: follow the descriptions closely and keep them scientifically believable. None of them are dinosaurs, so do not make them look like dinosaurs.
+- Everything must look like one consistent nature documentary: photorealistic, vivid saturated colors, sharp detail.
+
+PART 1: CUTOUTS (55 images)
+- Every cutout sits on a flat, pure, bright green screen background (#00FF00). The green must be one even color with no gradient, no shadow and no floor, so I can remove it cleanly.
+- The whole animal or object must be fully inside the frame, with empty green space around it. Nothing cut off at the edges.
+- The animal's real eye must be clearly visible and open (I add cartoon googly eyes on top later), except the sleeping Lystrosaurus.
+- Do not use green anywhere on the subject itself.
+
+Make each image 1024x1024, photorealistic nature-documentary style, vivid saturated colors, sharp detail, soft even daylight. Every image: the whole subject fully in frame with space around it, isolated on a flat pure green screen background (#00FF00), no shadow on the ground, no ground, no text, no other objects.
+
+1. dimetrodon_walk: an adult Dimetrodon (Permian synapsid, about 4 m long, tall sail on its back held up by long spines, sprawling legs, big skull with sharp teeth), walking, side view facing right, full body.
+2. dimetrodon_ambush: the same Dimetrodon lying flat and low, belly on the ground, head slightly raised, staring forward, three-quarter front view.
+3. dimetrodon_bask: the same Dimetrodon standing still with its sail fully raised and lit warm by sunlight, side view facing left.
+4. dimetrodon_jaws: the same Dimetrodon with its mouth wide open showing its teeth, three-quarter view facing right.
+5. dimetrodon_skeleton: a fossil skeleton of Dimetrodon in a museum-style mount, cream-colored bones, side view, full skeleton with the sail spines.
+6. feral_hog: a big black-and-brown Texas feral hog with small tusks, side view facing left, full body.
+7. hog_group: a group of five feral hogs walking together, side view facing left, full bodies.
+8. helicopter: a small black-and-white Robinson-style helicopter flying, side view facing left, one door open, full helicopter.
+9. alligator: an American alligator lying still with only a slight smile, three-quarter view, full body.
+10. diplocaulus_swim: an adult Diplocaulus (Permian amphibian about 1 m long, flat body, short legs, wide boomerang-shaped head), swimming, seen from above, full body.
+11. diplocaulus_front: the same Diplocaulus seen from the front and slightly above, the boomerang head filling the width, small eyes on top, mouth closed.
+12. diplocaulus_side: the same Diplocaulus resting on mud, side view facing right, full body (keep a thin patch of brown mud under it).
+13. largemouth_bass: a largemouth bass with its mouth wide open, side view facing right.
+14. great_blue_heron: a great blue heron standing on one leg, side view facing left.
+15. raccoon: a raccoon standing on its hind legs holding its front paws up, looking curious, front view.
+16. catfish: a channel catfish, side view facing right, whiskers visible.
+17. frog: a common American bullfrog sitting, three-quarter front view.
+18. weigeltisaurus_glide: a Weigeltisaurus (Permian gliding reptile the size of a squirrel, lizard-like body, crested head, long thin wings of skin stretched over bony rods on both sides), gliding with wings fully open, seen from above at an angle.
+19. weigeltisaurus_perch: the same Weigeltisaurus clinging to a vertical piece of tree bark with its wings folded along its sides, side view (keep the piece of bark).
+20. weigeltisaurus_shock: the same Weigeltisaurus mid-glide seen from the front, wings open, mouth slightly open, eyes wide.
+21. draco_lizard: a Draco flying lizard gliding with its orange patterned wings open, seen from above.
+22. house_cat: an orange tabby cat crouched and staring upward, ready to pounce, three-quarter view.
+23. beetle: a shiny brown European beetle, three-quarter top view.
+24. scutosaurus_walk: an adult Scutosaurus (Permian pareiasaur, about 3 m long, heavy barrel body covered in bony armor bumps, short thick legs, wide head with spiky cheek bosses), walking, side view facing right, full body.
+25. scutosaurus_eat: the same Scutosaurus eating leafy willow branches, three-quarter front view.
+26. scutosaurus_front: the same Scutosaurus seen straight from the front, looking at the camera, calm.
+27. scutosaurus_ice: the same Scutosaurus standing on a slab of white river ice that is cracking under its feet, side view facing left (keep the ice slab).
+28. moose: a bull moose standing, side view facing right, full body.
+29. brown_bear: a Eurasian brown bear walking, side view facing left, full body.
+30. snowmobile: a person in a dark snowsuit and helmet riding a snowmobile, side view facing right.
+31. inostrancevia_walk: an adult Inostrancevia (Permian gorgonopsian predator, over 3 m long, lean muscular body, long skull, two long saber teeth hanging down from the upper jaw), walking, side view facing right, full body.
+32. inostrancevia_roar: the same Inostrancevia with its jaws open very wide showing both saber teeth, three-quarter front view.
+33. inostrancevia_cross: the same Inostrancevia mid-stride, head turned to look straight at the camera with a surprised expression, side view facing left.
+34. inostrancevia_skull: a fossil skull of Inostrancevia with its long saber teeth, side view, cream bone.
+35. moose_calf: a young moose calf, side view facing left.
+36. russian_truck: a large orange Russian KAMAZ truck seen from the front, headlights on, full truck.
+37. dashcam: a small black car dashcam mounted on a windshield suction mount, red recording light on, three-quarter view.
+38. drone: a black quadcopter drone flying, three-quarter view, small camera underneath.
+39. helicoprion_swim: an adult Helicoprion (Permian ratfish relative, long sleek grey body like a big shark-shaped ratfish, large eyes, a spiral whorl of triangular teeth inside the lower jaw visible as a row of teeth along the jaw), swimming, side view facing right, full body.
+40. helicoprion_bite: the same Helicoprion with its mouth open showing the spiral of teeth in the lower jaw, three-quarter front view.
+41. helicoprion_whorl: a fossil spiral tooth whorl of Helicoprion, like a curled saw blade of triangular teeth, flat on a piece of grey rock (keep the rock).
+42. spotted_ratfish: a spotted ratfish with huge reflective eyes and white spots, side view facing right.
+43. squid: a red Humboldt squid swimming, side view facing left.
+44. orca: an adult orca swimming, side view facing left, full body, tall dorsal fin.
+45. orca_pod: three orcas swimming together in a row, side view facing left.
+46. great_white: a great white shark swimming away fast, side view facing left, tail big in frame.
+47. lystrosaurus_walk: an adult Lystrosaurus (pig-sized Triassic dicynodont, stocky body, short legs, short beak-like snout with two small tusks), walking, side view facing right, full body.
+48. lystrosaurus_eat: the same Lystrosaurus chewing a mouthful of green grass, three-quarter front view.
+49. lystrosaurus_burrow: the same Lystrosaurus poking its head out of a round burrow hole in a small mound of red-brown dirt, front view (keep the mound).
+50. lystrosaurus_sleep: the same Lystrosaurus curled up asleep with its eyes closed, side view.
+51. lystrosaurus_proud: the same Lystrosaurus standing tall and looking straight at the camera, front view, as if posing.
+52. springhare: a South African springhare standing on its hind legs, side view facing right.
+53. jackal: a black-backed jackal digging with its front paws, side view facing left.
+54. farm_dog: a brown farm dog barking, side view facing left.
+55. sheep: a white Dorper sheep with a black head, side view facing right.
+
+PART 2: BACKGROUNDS (41 images)
+- Each background is a wide 16:9 image, 1376x768, photorealistic, vivid saturated colors, sharp detail, like a frame from a nature documentary or a real photo of the place.
+- No animals and no people in the backgrounds unless the description asks for them (I add the animals later), no text, no signs with readable writing.
+- Leave some open space in the lower middle of each scene, so an animal can be placed there.
+
+56. bg_thermal_ranch: a black-and-white thermal camera view from a helicopter at night looking down at a Texas ranch: white-hot glowing feral hogs on a dark grey field, a dirt road, small crosshair in the middle, grainy.
+57. bg_ranch_night: a Texas cattle ranch at night under a full moon, mesquite trees, a wire fence, a windmill silhouette, deep blue light.
+58. bg_texas_redbeds: north Texas red dirt badlands with eroded red rock, mesquite bushes, an oil pumpjack in the distance, bright blue sky.
+59. bg_permian_swamp: an early Permian floodplain 280 million years ago: wide shallow swamp, tree ferns, horsetails, red mud banks, hazy morning sun, no animals.
+60. bg_stock_pond: a muddy Texas stock pond at dusk with cattle tracks on the bank, mesquite and an orange sky.
+61. bg_culvert: a big round corrugated drainage pipe under a dirt ranch road in winter, frost on the grass, dark inside the pipe.
+62. bg_texas_spring: a green Texas ranch on a sunny spring morning with wildflowers, red dirt patches, low hills.
+63. bg_heli_door_view: the view out of an open helicopter door flying low over a Texas ranch in daylight, rotor shadow on the ground, fields and fences below.
+64. bg_pond_underwater: under the water of a murky green-brown pond, mud bottom, reeds, sun rays from above.
+65. bg_pond_bank: the grassy muddy bank of a Texas pond, reeds, a cattle trough, morning light.
+66. bg_chytrid_micro: a microscope view of round fungal spores and threads on a skin surface, false-colored in blue and purple, scientific look.
+67. bg_permian_pond: a Permian pond 280 million years ago with red mud banks and ferns, calm water, no animals.
+68. bg_german_forest: a sunny pine and beech forest in northern Germany in June, tall trunks, ferns on the ground.
+69. bg_permian_sea: a late Permian shallow sea coast 255 million years ago, dry conifer trees on a rocky shore, low hazy sun, no animals.
+70. bg_copper_shale: a slab of black shiny shale rock in an old German quarry with thin layers, hammer marks.
+71. bg_german_garden: a row of German back gardens with a wooden fence, a hedge, apple trees, half-timbered house behind.
+72. bg_german_town: the edge of a small German town: a street with parked cars, red tiled roofs, trees, sunny.
+73. bg_bus_stop: a modern glass bus shelter on a German street, the clean glass perfectly reflecting a leafy green tree and blue sky, no people.
+74. bg_dvina_summer: the wide Northern Dvina river near Arkhangelsk in summer: sandy bank, willow bushes, wooden village houses on the far side, pale northern sky.
+75. bg_dvina_autumn: the same Northern Dvina riverbank in October: yellow birches, grey sky, cold wind on the water.
+76. bg_permian_russia: the late Permian river plain of northern Russia 255 million years ago: wide braided river, sandbanks, seed ferns, warm haze, no animals.
+77. bg_ice_road: a frozen wide Russian river in winter with a road of ice marked by small fir trees and signs, cars driving across, snow-covered banks, low sun.
+78. bg_thin_ice: a close view of thin cracking grey river ice with dark open water showing through the cracks, light snow.
+79. bg_taiga: a huge dark northern Russian forest of spruce and birch, early autumn, a narrow animal path.
+80. bg_m8_highway: a two-lane Russian highway through birch and spruce forest, a kilometer post, grey sky, wet asphalt.
+81. bg_dashcam_pov: the view through a truck windshield from the driver's seat on a forest highway in Russia, dashboard edge visible at the bottom, the empty road ahead.
+82. bg_search_forest: a Russian forest clearing with a police SUV and hunters' cars parked by a dirt track, drizzle, no people visible.
+83. bg_idaho_mine: a phosphate mine in the mountains of southeast Idaho: terraced grey rock cut, a big dump truck far away, sagebrush, blue sky.
+84. bg_ct_scanner: a university lab with a large industrial CT scanner, a computer screen showing a grey 3D scan, bright clean lighting.
+85. bg_oregon_coast: the Oregon coast: dark sea stacks, cliffs with pine trees, grey-blue Pacific waves.
+86. bg_deep_pacific: deep dark blue Pacific water, faint light from far above, floating specks, nothing else.
+87. bg_boat_above: looking up from underwater at the dark hull of a fishing boat on the surface, sunlight around it.
+88. bg_farallones: the rocky Farallon Islands off California with crashing waves and seabirds, overcast.
+89. bg_karoo: the Karoo in South Africa: wide dry plateau, flat-topped red-brown hills, low bushes, a windmill and a sheep fence, bright sun.
+90. bg_karoo_night: the Karoo at night under a sky full of stars, silhouettes of hills and a windmill.
+91. bg_burrow_cutaway: a cross-section of red-brown earth showing a round underground burrow tunnel and chamber, grass on top, cutaway like a nature diagram but photographic.
+92. bg_karoo_drought: the Karoo in drought: cracked dry earth, dead grass, an empty dam, hot white sky.
+93. bg_lucerne_field: a bright green irrigated lucerne field on a Karoo farm, hills behind, late afternoon.
+94. bg_great_dying: the end-Permian world 252 million years ago: dark red sky, volcanic fissures glowing on the horizon, ash, dead trees, no animals.
+95. bg_antarctica_dig: a 1960s style field camp in the Transantarctic Mountains: orange tents, snow, rocky brown cliffs, deep blue sky.
+96. bg_toy_aisle: a bright toy store aisle with shelves full of plastic dinosaur toys and boxes, colorful, no readable text, no people.
+
+WHEN YOU ARE DONE
+I will save every image with its file name (cutouts as name.jpg, backgrounds as bg_name.jpg), zip them and upload the zip.
