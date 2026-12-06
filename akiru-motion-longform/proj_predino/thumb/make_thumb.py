@@ -1,6 +1,8 @@
 """Thumbnail for "How Long Would Pre-Dinosaur Monsters Survive Today?" in the ERA SHIFT look: bright, big googly eyes,
 2-3 words (white + yellow punchline) with a heavy black outline, bottom-right corner kept clear for the timestamp.
-A "NOT A DINOSAUR": the googly-eyed Dimetrodon standing in a toy-store dinosaur aisle."""
+A "NOT A DINOSAUR": the googly-eyed Dimetrodon standing in a toy-store dinosaur aisle.
+B "BRAKE!!": dashcam POV, a roaring Inostrancevia right in front of the windshield on a Russian highway.
+C "WHAT IS THAT?": Helicoprion opening its buzzsaw jaw under a fishing boat while a great white flees."""
 import sys, os
 sys.path.insert(0, '../../scripts')
 from render import key_green, add_eye
@@ -55,4 +57,33 @@ add_eye(bg, DX + 822 * sd, DY + 255 * sd, 27, 0.45, 0)
 word(bg, 40, 30, 'NOT A', 120, (255, 255, 255))
 word(bg, 40, 150, 'DINOSAUR', 132, (255, 222, 30))
 save(bg, 'A')
-import os as _o; print(_o.path.getsize('thumbnail_A.jpg'), Image.open('thumbnail_A.jpg').size)
+
+def mono(s): return ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf', s)
+
+# ---------------------------------------------------------------- B: BRAKE!!
+bg = backdrop('bg_dashcam_pov.jpg', zoom=1.05, cx=0.5, cy=0.6, color=1.2)
+ino, si = cut('inostrancevia_roar', 780, flip=True)        # faces left, jaws open at the glass
+IX, IY = 230, 110
+place(bg, ino, IX, IY)
+iw = Image.open(TMP + 'inostrancevia_roar.png').width
+add_eye(bg, IX + (iw - 761) * si, IY + 33 * si, 22, -0.5, 0.2)
+# dashcam overlay, same language as the video's dashcam_hud
+d = ImageDraw.Draw(bg)
+d.ellipse([30, 30, 52, 52], fill=(235, 40, 40)); d.text((62, 27), 'REC  FRONT CAM', font=mono(26), fill=(255, 255, 255), stroke_width=2, stroke_fill=(0, 0, 0))
+d.text((30, 670), '2026/10/02  11:00:03', font=mono(26), fill=(255, 255, 255), stroke_width=2, stroke_fill=(0, 0, 0))
+word(bg, 1250, 30, 'BRAKE!!', 150, (255, 222, 30), anchor='ra')
+save(bg, 'B')
+
+# ---------------------------------------------------------------- C: WHAT IS THAT?
+bg = backdrop('bg_boat_above.jpg', zoom=1.1, cx=0.5, cy=0.35, color=1.25)
+gw, sg = cut('great_white', 380)                          # faces left: fleeing out of frame
+place(bg, gw, 20, 520)
+add_eye(bg, 20 + 126 * sg, 520 + 193 * sg, 10, -0.6, 0)
+hel, sh_ = cut('helicoprion_bite', 830)
+HX, HY = 370, 120
+place(bg, hel, HX, HY)
+add_eye(bg, HX + 602 * sh_, HY + 202 * sh_, 30, -0.4, 0.2)
+word(bg, 40, 30, 'WHAT IS', 120, (255, 255, 255))
+word(bg, 40, 150, 'THAT?', 140, (255, 222, 30))
+save(bg, 'C')
+for t in 'ABC': print(t, os.path.getsize(f'thumbnail_{t}.jpg'), Image.open(f'thumbnail_{t}.jpg').size)

@@ -1,9 +1,15 @@
 # How Long Would Pre-Dinosaur Monsters Survive Today?: YouTube metadata
 
-## Title
-**How Long Would Pre-Dinosaur Monsters Survive Today?** (51 characters)
+## Titles + thumbnails (A/B/C test: upload all three pairs to YouTube "Test & Compare")
+Each title pairs with its thumbnail; the thumbnail text adds a reaction the title doesn't say. No survival times in any title.
 
-Thumbnail: `thumb/thumbnail_A.jpg` ("NOT A DINOSAUR", 1280x720, 406 KB).
+| | Title | Thumbnail | Text | Scene |
+|---|---|---|---|---|
+| **A** | How Long Would Pre-Dinosaur Monsters Survive Today? (51) | `thumb/thumbnail_A.jpg` | NOT A DINOSAUR | Dimetrodon in a toy-store dinosaur aisle |
+| **B** | Monsters Older Than Dinosaurs vs. the Modern World (50) | `thumb/thumbnail_B.jpg` | BRAKE!! | Dashcam POV: a roaring Inostrancevia in front of the windshield |
+| **C** | Could Pre-Dinosaur Monsters Survive Today's World? (50) | `thumb/thumbnail_C.jpg` | WHAT IS THAT? | Helicoprion's buzzsaw jaw under a fishing boat, a great white fleeing |
+
+YouTube's Test & Compare only swaps thumbnails. To test the matching titles too, start with A + thumbnail A. After about 7 days, switch to pair B, then pair C, and compare CTR and average view duration for each window in Studio.
 
 ## Description
 
